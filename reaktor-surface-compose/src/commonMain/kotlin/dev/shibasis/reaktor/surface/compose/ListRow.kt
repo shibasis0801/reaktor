@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -77,7 +78,9 @@ private fun PressRow(
         propagateMinConstraints = true,
     ) {
         val state = machine.state.forced()
-        appearance.Content(properties, state, LocalThemeSnapshot.current, rememberFeedback(state.pressed, state.focusVisible), ListRowSlots(leading, headline, supporting, trailing))
+        CompositionLocalProvider(LocalPressInteractions provides source) {
+            appearance.Content(properties, state, LocalThemeSnapshot.current, rememberFeedback(state.pressed, state.focusVisible), ListRowSlots(leading, headline, supporting, trailing))
+        }
     }
 }
 

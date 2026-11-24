@@ -62,8 +62,8 @@ private class PressInteractions(
 }
 
 /**
- * The presses, focus and hover of the Surface control an appearance is drawing (a [Button], an item
- * of [Tabs], a [RadioGroup] or a [NavigationBar]), for an appearance that answers them with an
+ * The presses, focus and hover of the Surface control an appearance is drawing (a [Button], a
+ * [ListRow], an item of [Tabs], a [RadioGroup] or a [NavigationBar]), for an appearance that answers them with an
  * indication of its own, such as a ripple, rather than through [ComposeFeedback]. A press's position
  * is relative to the control's whole bounds. Null outside such a control.
  */

@@ -49,6 +49,25 @@ class PressInteractionsTest {
     }
 
     @Test
+    fun aListRowsAppearanceHearsItsPresses() = runComposeUiTest {
+        val looks = Appearances(
+            Appearance.ListRow provides object : ListRowAppearance {
+                @Composable
+                override fun Content(properties: PressProperties, state: PressState, theme: ThemeSnapshot, feedback: ComposeFeedback, slots: ListRowSlots) {
+                    Listening()
+                    slots.headline()
+                }
+            },
+        )
+        setContent {
+            CompositionLocalProvider(LocalAppearances provides looks) { ListRow({}, Modifier.testTag("nani")) { BasicText("Nani") } }
+        }
+        onNodeWithTag("nani").performClick()
+        waitForIdle()
+        assertTrue(seen.any { it is PressInteraction.Press } && seen.any { it is PressInteraction.Release }, "$seen")
+    }
+
+    @Test
     fun aTabsAppearanceHearsItsPresses() = runComposeUiTest {
         val looks = Appearances(
             Appearance.Tab provides object : ItemAppearance {
