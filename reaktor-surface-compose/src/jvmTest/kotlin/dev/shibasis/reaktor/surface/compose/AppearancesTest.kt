@@ -60,6 +60,18 @@ class AppearancesTest {
     }
 
     @Test
+    fun everyKeyIsAClassOfItsOwnSoAnUnreadOneCanBeDropped() {
+        // A web build keeps every field of an object it keeps; as fields, reading one key kept every
+        // Bare default. Only the singleton's own instance may remain a field.
+        val fields = Appearance::class.java.declaredFields.map { it.name }.filterNot { it.startsWith("$") } // the Compose compiler's own
+        assertEquals(listOf("INSTANCE"), fields)
+        val keys = Appearance::class.java.declaredClasses.map { it.getField("INSTANCE").get(null) as AppearanceKey<*> }
+        assertEquals(43, keys.size)
+        assertEquals(keys.size, keys.map { it.name }.toSet().size)
+        assertSame(BareDatePicker, Appearance.DatePicker.default)
+    }
+
+    @Test
     fun aMismatchNamesBothThemes() {
         val mismatch = ThemeMismatch("Machine Signal", "human-signal-light")
         assertEquals("A Machine Signal appearance was drawn under the theme 'human-signal-light'", mismatch.message)

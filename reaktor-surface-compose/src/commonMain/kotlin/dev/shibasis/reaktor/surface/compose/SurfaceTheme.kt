@@ -18,7 +18,7 @@ object BareTheme : ThemeSnapshot {
     override val id = "bare"
 }
 
-class AppearanceKey<A : Any>(val name: String, val default: A) {
+open class AppearanceKey<A : Any>(val name: String, val default: A) {
     infix fun provides(appearance: A): AppearanceEntry<A> = AppearanceEntry(this, appearance)
     override fun toString() = "AppearanceKey($name)"
 }
@@ -36,50 +36,54 @@ class Appearances internal constructor(private val entries: Map<AppearanceKey<*>
     override fun hashCode(): Int = entries.hashCode()
 }
 
+// Each key is an object of its own, not a field of this one. A web build drops a class nothing
+// reads, but never a field of a class it keeps, so as fields the first key read kept all of them,
+// every Bare default and all the code those defaults draw: a page drawing four components
+// carried the rest (about 210 KB of script, 40 KB compressed).
 object Appearance {
-    val Button = AppearanceKey<ButtonAppearance>("button", BareButton)
-    val Switch = AppearanceKey<SwitchAppearance>("switch", BareSwitch)
-    val Radio = AppearanceKey<ItemAppearance>("radio", BareRadio)
-    val Tab = AppearanceKey<ItemAppearance>("tab", BareTab)
-    val Chip = AppearanceKey<ItemAppearance>("chip", BareChip)
-    val MenuPanel = AppearanceKey<PanelAppearance>("menuPanel", BarePanel)
-    val MenuItem = AppearanceKey<ButtonAppearance>("menuItem", BareButton)
-    val Dialog = AppearanceKey<PanelAppearance>("dialog", BarePanel)
-    val Sheet = AppearanceKey<PanelAppearance>("sheet", BarePanel)
-    val Field = AppearanceKey<FieldAppearance>("field", BareField)
-    val Toast = AppearanceKey<ToastAppearance>("toast", BareToast)
-    val Checkbox = AppearanceKey<CheckboxAppearance>("checkbox", BareCheckbox)
-    val Progress = AppearanceKey<ProgressAppearance>("progress", BareProgress)
-    val ListRow = AppearanceKey<ListRowAppearance>("listRow", BareListRow)
-    val Separator = AppearanceKey<SeparatorAppearance>("separator", BareSeparator)
-    val Tooltip = AppearanceKey<TooltipAppearance>("tooltip", BareTooltip)
-    val Popover = AppearanceKey<PanelAppearance>("popover", BarePanel)
-    val Command = AppearanceKey<CommandAppearance>("command", BareCommand)
-    val StateView = AppearanceKey<StateViewAppearance>("stateView", BareStateView)
-    val Badge = AppearanceKey<BadgeAppearance>("badge", BareBadge)
-    val Sparkline = AppearanceKey<SparklineAppearance>("sparkline", BareSparkline)
-    val Bars = AppearanceKey<BarsAppearance>("bars", BareBars)
-    val RangeBar = AppearanceKey<RangeBarAppearance>("rangeBar", BareRangeBar)
-    val Row = AppearanceKey<RowAppearance>("row", BareRow)
-    val Splitter = AppearanceKey<SplitterAppearance>("splitter", BareSplitter)
-    val DocumentTab = AppearanceKey<ItemAppearance>("documentTab", BareTab)
-    val TabClose = AppearanceKey<ButtonAppearance>("tabClose", BareTabClose)
-    val TableRow = AppearanceKey<RowAppearance>("tableRow", BareRow)
-    val TableHeader = AppearanceKey<TableHeaderAppearance>("tableHeader", BareTableHeader)
-    val Scrollbar = AppearanceKey<ScrollbarAppearance>("scrollbar", BareScrollbar)
-    val Island = AppearanceKey<IslandAppearance>("island", BareIsland)
-    val Text = AppearanceKey<TextAppearance>("text", BareText)
-    val Icon = AppearanceKey<IconAppearance>("icon", BareIcon)
-    val Bar = AppearanceKey<BarAppearance>("bar", BareBar)
-    val Section = AppearanceKey<SectionAppearance>("section", BareSection)
-    val Property = AppearanceKey<PropertyAppearance>("property", BareProperty)
-    val Metric = AppearanceKey<MetricAppearance>("metric", BareMetric)
-    val Finding = AppearanceKey<FindingAppearance>("finding", BareFinding)
-    val NavigationBar = AppearanceKey<NavigationBarAppearance>("navigationBar", BareNavigationBar)
-    val NavigationItem = AppearanceKey<ItemAppearance>("navigationItem", BareNavigationItem)
-    val DatePicker = AppearanceKey<DatePickerAppearance>("datePicker", BareDatePicker)
-    val Slider = AppearanceKey<SliderAppearance>("slider", BareSlider)
-    val PullToRefresh = AppearanceKey<PullToRefreshAppearance>("pullToRefresh", BarePullToRefresh)
+    object Button : AppearanceKey<ButtonAppearance>("button", BareButton)
+    object Switch : AppearanceKey<SwitchAppearance>("switch", BareSwitch)
+    object Radio : AppearanceKey<ItemAppearance>("radio", BareRadio)
+    object Tab : AppearanceKey<ItemAppearance>("tab", BareTab)
+    object Chip : AppearanceKey<ItemAppearance>("chip", BareChip)
+    object MenuPanel : AppearanceKey<PanelAppearance>("menuPanel", BarePanel)
+    object MenuItem : AppearanceKey<ButtonAppearance>("menuItem", BareButton)
+    object Dialog : AppearanceKey<PanelAppearance>("dialog", BarePanel)
+    object Sheet : AppearanceKey<PanelAppearance>("sheet", BarePanel)
+    object Field : AppearanceKey<FieldAppearance>("field", BareField)
+    object Toast : AppearanceKey<ToastAppearance>("toast", BareToast)
+    object Checkbox : AppearanceKey<CheckboxAppearance>("checkbox", BareCheckbox)
+    object Progress : AppearanceKey<ProgressAppearance>("progress", BareProgress)
+    object ListRow : AppearanceKey<ListRowAppearance>("listRow", BareListRow)
+    object Separator : AppearanceKey<SeparatorAppearance>("separator", BareSeparator)
+    object Tooltip : AppearanceKey<TooltipAppearance>("tooltip", BareTooltip)
+    object Popover : AppearanceKey<PanelAppearance>("popover", BarePanel)
+    object Command : AppearanceKey<CommandAppearance>("command", BareCommand)
+    object StateView : AppearanceKey<StateViewAppearance>("stateView", BareStateView)
+    object Badge : AppearanceKey<BadgeAppearance>("badge", BareBadge)
+    object Sparkline : AppearanceKey<SparklineAppearance>("sparkline", BareSparkline)
+    object Bars : AppearanceKey<BarsAppearance>("bars", BareBars)
+    object RangeBar : AppearanceKey<RangeBarAppearance>("rangeBar", BareRangeBar)
+    object Row : AppearanceKey<RowAppearance>("row", BareRow)
+    object Splitter : AppearanceKey<SplitterAppearance>("splitter", BareSplitter)
+    object DocumentTab : AppearanceKey<ItemAppearance>("documentTab", BareTab)
+    object TabClose : AppearanceKey<ButtonAppearance>("tabClose", BareTabClose)
+    object TableRow : AppearanceKey<RowAppearance>("tableRow", BareRow)
+    object TableHeader : AppearanceKey<TableHeaderAppearance>("tableHeader", BareTableHeader)
+    object Scrollbar : AppearanceKey<ScrollbarAppearance>("scrollbar", BareScrollbar)
+    object Island : AppearanceKey<IslandAppearance>("island", BareIsland)
+    object Text : AppearanceKey<TextAppearance>("text", BareText)
+    object Icon : AppearanceKey<IconAppearance>("icon", BareIcon)
+    object Bar : AppearanceKey<BarAppearance>("bar", BareBar)
+    object Section : AppearanceKey<SectionAppearance>("section", BareSection)
+    object Property : AppearanceKey<PropertyAppearance>("property", BareProperty)
+    object Metric : AppearanceKey<MetricAppearance>("metric", BareMetric)
+    object Finding : AppearanceKey<FindingAppearance>("finding", BareFinding)
+    object NavigationBar : AppearanceKey<NavigationBarAppearance>("navigationBar", BareNavigationBar)
+    object NavigationItem : AppearanceKey<ItemAppearance>("navigationItem", BareNavigationItem)
+    object DatePicker : AppearanceKey<DatePickerAppearance>("datePicker", BareDatePicker)
+    object Slider : AppearanceKey<SliderAppearance>("slider", BareSlider)
+    object PullToRefresh : AppearanceKey<PullToRefreshAppearance>("pullToRefresh", BarePullToRefresh)
 }
 
 fun Appearances(vararg entries: AppearanceEntry<*>): Appearances =
@@ -135,7 +139,9 @@ val Appearances.progress: ProgressAppearance get() = this[Appearance.Progress]
 val Appearances.listRow: ListRowAppearance get() = this[Appearance.ListRow]
 
 val LocalThemeSnapshot = staticCompositionLocalOf<ThemeSnapshot> { BareTheme }
-val LocalAppearances = staticCompositionLocalOf { Appearances() }
+// Empty rather than `Appearances()`, which names fourteen Bare defaults and so keeps them in a web
+// build. Lookups are the same: an absent key falls back to its default.
+val LocalAppearances = staticCompositionLocalOf { Appearances(emptyMap()) }
 val LocalReducedMotion = staticCompositionLocalOf { false }
 
 data class SurfaceEnvironment(
