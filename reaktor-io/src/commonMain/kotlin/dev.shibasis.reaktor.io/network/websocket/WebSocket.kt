@@ -89,7 +89,8 @@ open class WebSocket(
     suspend fun connect() = withContext {
         if (connection.value is ConnectionState.Open ||
             connection.value is ConnectionState.Connecting) {
-            Logger.e("Invalid Connection State: ${connection.value}")
+            // The state by its name: a connecting one holds the address, and an address can carry a token.
+            Logger.e("Invalid Connection State: ${connection.value::class.simpleName}")
             return@withContext
         }
 
