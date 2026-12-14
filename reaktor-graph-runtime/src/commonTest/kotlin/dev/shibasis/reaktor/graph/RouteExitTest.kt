@@ -64,6 +64,38 @@ class RouteExitTest {
         root.close()
     }
 
+    /** A session with no routes over the screens (`ProcessGraph`'s shape): it cannot place anything, and must not swallow what the screens can. */
+    @Test fun aGraphUnderOneWithNoRoutesStillReachesItsOwnScreensAndTabs() {
+        Reaktor.web()
+        val session = Graph(label = "session")
+        val screens = Graph(parentGraph = session, label = "screens")
+        val left = Graph(parentGraph = screens, label = "left")
+        val right = Graph(parentGraph = screens, label = "right")
+        val container = ContainerNode(screens, "/tabs", arrayListOf(left, right)).also { screens.attach(it) }
+        val profileRoute = screens.Route("/profile") { Profile() }
+        val inboxRoute = left.Route("/inbox") { Inbox() }
+        val threadRoute = right.Route("/thread") { Thread() }
+        screens.addRoot(container.route, Payload())
+        left.addRoot(inboxRoute, Payload())
+        right.addRoot(threadRoute, Payload())
+        left.autoWire(right)
+        right.autoWire(left)
+        screens.autoWire()
+
+        // Up, to a screen over the tabs, and back to the tab it was opened from.
+        inboxRoute.routeBinding.impl.run { profile.push(Payload()) }
+        assertSame(profileRoute, screens.currentRoute)
+        profileRoute.routeBinding.impl.back()
+        assertSame(container.route, screens.currentRoute)
+        assertSame(left, container.activeGraph)
+
+        // Across, to another tab.
+        inboxRoute.routeBinding.impl.run { thread.push(Payload()) }
+        assertSame(right, container.activeGraph)
+        assertSame(threadRoute, right.currentRoute)
+        session.close()
+    }
+
     @Test fun anExitReadBeforeWiringNamesWhatIsMissing() {
         val failure = assertFailsWith<IllegalStateException> { Inbox().thread }
         assertEquals("No Thread route is wired to thread, an exit of Inbox", failure.message)

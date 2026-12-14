@@ -222,7 +222,10 @@ open class Graph(
             is Forward<*, *> -> {
                 val edge = navCommand.entry.edge
                 if (edge.isCrossGraph) {
-                    handleCrossGraphForward(navCommand)
+                    if (!handleCrossGraphForward(navCommand)) {
+                        val destination = edge.destinationGraph
+                        Logger.w("Cross-graph navigation failed: no container found for graph '${destination.label}' (${destination.id}).")
+                    }
                 } else {
                     navigationImpl.dispatch(navCommand)
                 }
@@ -235,12 +238,15 @@ open class Graph(
         }
     }
 
-    private fun restoreSourceGraph(source: Graph) {
-        if (parentGraph != null) {
-            parentGraph.restoreSourceGraph(source)
-            return
-        }
-        containerPathTo(source)?.forEach { (container, child) ->
+    /**
+     * The topmost ancestor that can reach [source] restores it, so every container on the way is
+     * switched. An ancestor that only shares ports (a session with no routes over the screens) cannot,
+     * and leaves it to the graph below it.
+     */
+    private fun restoreSourceGraph(source: Graph): Boolean {
+        if (parentGraph?.restoreSourceGraph(source) == true) return true
+        val path = containerPathTo(source) ?: return false
+        path.forEach { (container, child) ->
             val owner = container.graph
             val entries = owner.backStack.entries.value
             val previous = entries.indexOfLast { it.edge.end == container.route }
@@ -251,25 +257,19 @@ open class Graph(
             }
             container.activate(child)
         }
+        return true
     }
 
-    private fun handleCrossGraphForward(navCommand: Forward<*, *>) {
-        // Bubble up to the parent that owns the container
-        if (parentGraph != null) {
-            parentGraph.dispatch(navCommand as NavCommand)
-            return
-        }
+    /** As [restoreSourceGraph]: the topmost ancestor that can reach the destination handles the command. */
+    private fun handleCrossGraphForward(navCommand: Forward<*, *>): Boolean {
+        if (parentGraph?.handleCrossGraphForward(navCommand) == true) return true
 
         val destGraph = navCommand.entry.edge.destinationGraph
         if (destGraph === this) {
             navigationImpl.dispatch(navCommand)
-            return
+            return true
         }
-        val path = containerPathTo(destGraph)
-        if (path == null) {
-            Logger.w("Cross-graph navigation failed: no container found for graph '${destGraph.label}' (${destGraph.id}).")
-            return
-        }
+        val path = containerPathTo(destGraph) ?: return false
         val source = navCommand.entry.edge.sourceGraph
         if (navCommand is Replace<*, *> && source.backStack.entries.value.size > 1 &&
             source.currentRoute == navCommand.entry.edge.start) {
@@ -280,6 +280,7 @@ open class Graph(
             container.activate(child)
         }
         destGraph.navigationImpl.dispatch(if (navCommand is Replace<*, *>) Push(navCommand.entry) else navCommand)
+        return true
     }
 
     private fun pushContainerEntry(
