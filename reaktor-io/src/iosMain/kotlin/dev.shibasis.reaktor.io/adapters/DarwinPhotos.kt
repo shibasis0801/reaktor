@@ -15,6 +15,7 @@ import platform.PhotosUI.PHPickerFilter
 import platform.PhotosUI.PHPickerResult
 import platform.PhotosUI.PHPickerViewController
 import platform.PhotosUI.PHPickerViewControllerDelegateProtocol
+import platform.UIKit.UIAdaptivePresentationControllerDelegateProtocol
 import platform.UIKit.UIApplication
 import platform.UIKit.UIImage
 import platform.UIKit.UIImageJPEGRepresentation
@@ -23,7 +24,9 @@ import platform.UIKit.UIImagePickerControllerDelegateProtocol
 import platform.UIKit.UIImagePickerControllerOriginalImage
 import platform.UIKit.UIImagePickerControllerSourceType
 import platform.UIKit.UINavigationControllerDelegateProtocol
+import platform.UIKit.UIPresentationController
 import platform.UIKit.UIViewController
+import platform.UIKit.presentationController
 import platform.darwin.NSObject
 import platform.darwin.dispatch_async
 import platform.darwin.dispatch_get_main_queue
@@ -51,7 +54,10 @@ class DarwinPhotos : PhotoPicker, CameraCapture {
             }
             val callbacks = ChooserDelegate(::finish)
             delegate = callbacks
-            PHPickerViewController(configuration).apply { this.delegate = callbacks }
+            PHPickerViewController(configuration).apply {
+                this.delegate = callbacks
+                presentationController?.delegate = callbacks
+            }
         } else {
             sheet(UIImagePickerControllerSourceType.UIImagePickerControllerSourceTypePhotoLibrary)
         }
@@ -71,6 +77,7 @@ class DarwinPhotos : PhotoPicker, CameraCapture {
         return UIImagePickerController().apply {
             sourceType = source
             this.delegate = callbacks
+            presentationController?.delegate = callbacks
         }
     }
 
@@ -93,8 +100,15 @@ class DarwinPhotos : PhotoPicker, CameraCapture {
         pending = null
     }
 
-    /** The modern chooser: it stays up until dismissed, and hands back a provider to load from. */
-    private class ChooserDelegate(private val done: (PickedPhoto?) -> Unit) : NSObject(), PHPickerViewControllerDelegateProtocol {
+    /**
+     * The modern chooser: it stays up until dismissed, and hands back a provider to load from. Its
+     * close button counts as choosing nothing, but a swipe down is told only to the delegate of the
+     * presentation, so this is both.
+     */
+    private class ChooserDelegate(private val done: (PickedPhoto?) -> Unit) :
+        NSObject(), PHPickerViewControllerDelegateProtocol, UIAdaptivePresentationControllerDelegateProtocol {
+        override fun presentationControllerDidDismiss(presentationController: UIPresentationController) = done(null)
+
         override fun picker(picker: PHPickerViewController, didFinishPicking: List<*>) {
             picker.dismissViewControllerAnimated(true, completion = null)
             val provider: NSItemProvider? = (didFinishPicking.firstOrNull() as? PHPickerResult)?.itemProvider
@@ -110,9 +124,12 @@ class DarwinPhotos : PhotoPicker, CameraCapture {
         }
     }
 
-    /** The camera, and the library before iOS 14. */
+    /** The camera, and the library before iOS 14, where a swipe down is told as it is to [ChooserDelegate]. */
     private class SheetDelegate(private val done: (PickedPhoto?) -> Unit) :
-        NSObject(), UIImagePickerControllerDelegateProtocol, UINavigationControllerDelegateProtocol {
+        NSObject(), UIImagePickerControllerDelegateProtocol, UINavigationControllerDelegateProtocol,
+        UIAdaptivePresentationControllerDelegateProtocol {
+        override fun presentationControllerDidDismiss(presentationController: UIPresentationController) = done(null)
+
         override fun imagePickerController(picker: UIImagePickerController, didFinishPickingMediaWithInfo: Map<Any?, *>) {
             picker.dismissViewControllerAnimated(true, completion = null)
             val image = didFinishPickingMediaWithInfo[UIImagePickerControllerOriginalImage] as? UIImage

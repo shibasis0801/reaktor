@@ -41,9 +41,12 @@ import platform.PhotosUI.PHPickerFilter
 import platform.PhotosUI.PHPickerResult
 import platform.PhotosUI.PHPickerViewController
 import platform.PhotosUI.PHPickerViewControllerDelegateProtocol
+import platform.UIKit.UIAdaptivePresentationControllerDelegateProtocol
 import platform.UIKit.UIImage
 import platform.UIKit.UIImageJPEGRepresentation
+import platform.UIKit.UIPresentationController
 import platform.UIKit.UIViewController
+import platform.UIKit.presentationController
 import platform.UniformTypeIdentifiers.UTType
 import platform.darwin.NSObject
 import platform.darwin.dispatch_async
@@ -73,7 +76,13 @@ class DarwinGalleryAdapter(
         }
         val picker = PHPickerViewController(configuration = config)
 
-        val delegate = object : NSObject(), PHPickerViewControllerDelegateProtocol {
+        val delegate = object : NSObject(), PHPickerViewControllerDelegateProtocol, UIAdaptivePresentationControllerDelegateProtocol {
+            // A swipe down is told only to the presentation's delegate, never to the picker's.
+            override fun presentationControllerDidDismiss(presentationController: UIPresentationController) {
+                pickerDelegate = null
+                if (cont.isActive) cont.resume(null)
+            }
+
             override fun picker(picker: PHPickerViewController, didFinishPicking: List<*>) {
                 picker.dismissViewControllerAnimated(true, completion = null)
                 pickerDelegate = null
@@ -97,6 +106,7 @@ class DarwinGalleryAdapter(
         }
         pickerDelegate = delegate
         picker.delegate = delegate
+        picker.presentationController?.delegate = delegate
         presenter.presentViewController(picker, animated = true, completion = null)
 
         cont.invokeOnCancellation {
@@ -136,7 +146,13 @@ class DarwinGalleryAdapter(
         }
         val picker = PHPickerViewController(configuration = config)
 
-        val delegate = object : NSObject(), PHPickerViewControllerDelegateProtocol {
+        val delegate = object : NSObject(), PHPickerViewControllerDelegateProtocol, UIAdaptivePresentationControllerDelegateProtocol {
+            // A swipe down is told only to the presentation's delegate, never to the picker's.
+            override fun presentationControllerDidDismiss(presentationController: UIPresentationController) {
+                pickerDelegate = null
+                if (cont.isActive) cont.resume(null)
+            }
+
             override fun picker(picker: PHPickerViewController, didFinishPicking: List<*>) {
                 picker.dismissViewControllerAnimated(true, completion = null)
                 pickerDelegate = null
@@ -158,6 +174,7 @@ class DarwinGalleryAdapter(
         }
         pickerDelegate = delegate
         picker.delegate = delegate
+        picker.presentationController?.delegate = delegate
         presenter.presentViewController(picker, animated = true, completion = null)
 
         cont.invokeOnCancellation {
