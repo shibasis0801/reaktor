@@ -788,30 +788,6 @@ abstract class PackageSealedMacDmgTask : DefaultTask() {
         }
     }
 
-    private fun deleteTreeNoFollow(root: java.nio.file.Path) {
-        if (!Files.exists(root, java.nio.file.LinkOption.NOFOLLOW_LINKS)) return
-        Files.walkFileTree(
-            root,
-            object : java.nio.file.SimpleFileVisitor<java.nio.file.Path>() {
-                override fun visitFile(
-                    file: java.nio.file.Path,
-                    attrs: java.nio.file.attribute.BasicFileAttributes,
-                ): java.nio.file.FileVisitResult {
-                    Files.deleteIfExists(file)
-                    return java.nio.file.FileVisitResult.CONTINUE
-                }
-
-                override fun postVisitDirectory(
-                    dir: java.nio.file.Path,
-                    exc: java.io.IOException?,
-                ): java.nio.file.FileVisitResult {
-                    Files.deleteIfExists(dir)
-                    return java.nio.file.FileVisitResult.CONTINUE
-                }
-            },
-        )
-    }
-
     private fun repackSignedJarsInApp(appDir: File, identity: String, keychain: String?) {
         val jarsDir = File(appDir, "Contents/app")
         val jars = jarsDir.listFiles { file -> file.isFile && file.extension == "jar" }?.sortedBy(File::getName).orEmpty()
@@ -1077,3 +1053,27 @@ private fun xmlEscape(value: String): String = value
     .replace("<", "&lt;")
     .replace(">", "&gt;")
     .replace("\"", "&quot;")
+
+internal fun deleteTreeNoFollow(root: java.nio.file.Path) {
+    if (!Files.exists(root, java.nio.file.LinkOption.NOFOLLOW_LINKS)) return
+    Files.walkFileTree(
+        root,
+        object : java.nio.file.SimpleFileVisitor<java.nio.file.Path>() {
+            override fun visitFile(
+                file: java.nio.file.Path,
+                attrs: java.nio.file.attribute.BasicFileAttributes,
+            ): java.nio.file.FileVisitResult {
+                Files.deleteIfExists(file)
+                return java.nio.file.FileVisitResult.CONTINUE
+            }
+
+            override fun postVisitDirectory(
+                dir: java.nio.file.Path,
+                exc: java.io.IOException?,
+            ): java.nio.file.FileVisitResult {
+                Files.deleteIfExists(dir)
+                return java.nio.file.FileVisitResult.CONTINUE
+            }
+        },
+    )
+}

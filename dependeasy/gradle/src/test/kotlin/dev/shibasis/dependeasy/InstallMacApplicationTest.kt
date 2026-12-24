@@ -1,6 +1,7 @@
 package dev.shibasis.dependeasy
 
 import dev.shibasis.dependeasy.desktop.InstallMacApplication
+import dev.shibasis.dependeasy.desktop.deleteTreeNoFollow
 import org.gradle.testfixtures.ProjectBuilder
 import org.junit.jupiter.api.condition.EnabledOnOs
 import org.junit.jupiter.api.condition.OS
@@ -48,5 +49,25 @@ class InstallMacApplicationTest {
         install.destinationDirectory.set(destination)
         assertFailsWith<IllegalArgumentException> { install.installApplication() }
         assertEquals("keep", previous.readText())
+    }
+
+    @Test fun `deleteTreeNoFollow removes staging symlink without touching symlink target directory`() {
+        val targetDir = directory.resolve("ExternalTarget").apply { mkdirs() }
+        val sentinel = targetDir.resolve("KeepApp.app/Contents/Info.plist").apply {
+            parentFile.mkdirs()
+            writeText("must-survive")
+        }
+        val staging = directory.resolve("dmg-staging").apply { mkdirs() }
+        staging.resolve("Hangar.app/Contents/Info.plist").apply {
+            parentFile.mkdirs()
+            writeText("staged")
+        }
+        Files.createSymbolicLink(staging.toPath().resolve("Applications"), targetDir.toPath())
+
+        deleteTreeNoFollow(staging.toPath())
+
+        assertFalse(staging.exists())
+        assertTrue(targetDir.isDirectory)
+        assertEquals("must-survive", sentinel.readText())
     }
 }
