@@ -1,0 +1,43 @@
+{
+    "name": "reaktor-auth",
+    "version": "1.0.0",
+    "description": "",
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "default": "./dist/index.js"
+        }
+    },
+    "scripts": {
+        "compile": "../../../gradlew :reaktor-auth:buildTypeScriptCompile"
+    },
+    "dependencies": {
+        "reaktor-reaktor-auth": "link:../build/dependeasy/kotlin/library"
+    },
+    "devDependencies": {
+        "@types/react": "^19.2.2",
+        "karakum": "1.0.0-alpha.112",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "typescript": "6.0.3",
+        "typescript-native": "npm:typescript@7.0.2"
+    },
+    "peerDependencies": {
+        "react": ">=18"
+    },
+    "packageManager": "pnpm@12.10.1",
+    "dependeasy": {
+        "generatedScripts": [
+            "compile"
+        ],
+        "generatedLinks": {
+            "dependencies": [
+                "reaktor-reaktor-auth"
+            ]
+        }
+    }
+}

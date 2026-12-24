@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+        The phone makers' own autostart and background screens, which openKeepAliveSettings opens.
+        Android 11+ hides other apps' activities from a lookup unless their packages are named here.
+    -->
+    <queries>
+        <package android:name="com.miui.securitycenter" />
+        <package android:name="com.coloros.safecenter" />
+        <package android:name="com.oplus.safecenter" />
+        <package android:name="com.vivo.permissionmanager" />
+        <package android:name="com.iqoo.secure" />
+        <package android:name="com.huawei.systemmanager" />
+        <package android:name="com.hihonor.systemmanager" />
+    </queries>
+
+    <application>
+        <!--
+            Bound by the system once the user grants notification access in Settings. Exported
+            because the system binds it; protected by BIND_NOTIFICATION_LISTENER_SERVICE, which
+            only the system holds, so no other app can bind it or feed it notifications.
+
+            The label is what Settings → Notification access shows under the app's name. An app
+            replaces it with tools:replace="android:label".
+        -->
+        <service
+            android:name=".ReaktorNotificationListenerService"
+            android:exported="true"
+            android:label="Reads the alerts you allow"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

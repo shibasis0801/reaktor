@@ -1,0 +1,71 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>FunctionNaming:AuthService.kt:LogoutRequest.Companion$@OptIn(ExperimentalJsStatic::class) @JsStatic fun Create</ID>
+    <ID>FunctionNaming:AuthService.kt:MintPatRequest.Companion$@OptIn(ExperimentalJsStatic::class) @JsStatic fun Create</ID>
+    <ID>FunctionNaming:AuthService.kt:RefreshRequest.Companion$@OptIn(ExperimentalJsStatic::class) @JsStatic fun Create</ID>
+    <ID>FunctionNaming:AuthService.kt:VerifyPatRequest.Companion$@OptIn(ExperimentalJsStatic::class) @JsStatic fun Create</ID>
+    <ID>ImportOrdering:AuthService.kt:import dev.shibasis.reaktor.auth.AuthContextSnapshot import dev.shibasis.reaktor.auth.AuthGrantType import dev.shibasis.reaktor.auth.UserProvider import dev.shibasis.reaktor.core.network.StatusCode import dev.shibasis.reaktor.service.Request import dev.shibasis.reaktor.service.Response import dev.shibasis.reaktor.service.Environment import kotlinx.serialization.SerialName import kotlinx.serialization.Serializable import kotlinx.serialization.json.JsonElement import kotlinx.serialization.json.JsonObject import kotlin.js.ExperimentalJsStatic import kotlin.js.JsExport import kotlin.js.JsStatic import dev.shibasis.reaktor.auth.kernel.AuthDefaults import dev.shibasis.reaktor.service.Callers import dev.shibasis.reaktor.service.ServiceAccess import dev.shibasis.reaktor.service.contract.Idempotency import dev.shibasis.reaktor.service.contract.Service</ID>
+    <ID>ImportOrdering:RoleBasedAuth.kt:import dev.shibasis.reaktor.auth.kernel.AuthContext import dev.shibasis.reaktor.auth.kernel.AuthDefaults import dev.shibasis.reaktor.auth.kernel.AuthMethod import dev.shibasis.reaktor.auth.kernel.AuthProviderKind import dev.shibasis.reaktor.auth.kernel.IdentityStatus import dev.shibasis.reaktor.auth.kernel.MembershipStatus import dev.shibasis.reaktor.auth.kernel.PermissionRef import dev.shibasis.reaktor.auth.kernel.PlatformKind import dev.shibasis.reaktor.auth.kernel.PrincipalKind import dev.shibasis.reaktor.auth.kernel.PrincipalRef import dev.shibasis.reaktor.auth.kernel.PrincipalStatus import dev.shibasis.reaktor.auth.kernel.RoleRef import kotlinx.serialization.Contextual import kotlinx.serialization.Serializable import kotlinx.serialization.json.JsonElement import kotlinx.serialization.json.JsonArray import kotlinx.serialization.json.JsonObject import kotlin.js.JsExport import kotlin.time.Clock import kotlin.time.Instant</ID>
+    <ID>MaxLineLength:AuthService.kt:AuthService$open val accountDeletionOptions by post&lt;DeactivateAccountRequest, AccountDeletionOptions&gt;("/auth/account/deletion-options")</ID>
+    <ID>MaxLineLength:AuthService.kt:DeactivateAccountRequest$override fun toString</ID>
+    <ID>MaxLineLength:AuthService.kt:LoginRequest.Companion$operator</ID>
+    <ID>MaxLineLength:AuthorityRequests.kt:AuthorityResolveRequest$override fun toString</ID>
+    <ID>MaximumLineLength:AuthService.kt:AuthService$)</ID>
+    <ID>MaximumLineLength:AuthService.kt:DeactivateAccountRequest$"</ID>
+    <ID>MaximumLineLength:AuthService.kt:LoginRequest.Companion$=</ID>
+    <ID>MaximumLineLength:AuthorityRequests.kt:AuthorityResolveRequest$"</ID>
+    <ID>NoConsecutiveBlankLines:AuthService.kt: </ID>
+    <ID>RawStringStateField:RoleBasedAuth.kt:SigningKeyRecord$val status: String = "current"</ID>
+    <ID>RedundantPackagePrefix:AuthService.kt:AuthService : Service</ID>
+    <ID>SpacingAroundColon:AuthService.kt:AccountDeletionOptions$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:AnonymousAuthRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:DeactivateAccountRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:DeactivateAccountResponse$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse.Failure$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse.Failure.AppLoginFailure$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse.Failure.InvalidAppId$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse.Failure.InvalidIdToken$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse.Failure.PrincipalUnavailable$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse.Failure.RequiresUserProfile$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse.Failure.ServerError$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse.Failure.UnsupportedUserProvider$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LoginResponse.Success$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LogoutAllRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LogoutAllResponse$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LogoutRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:LogoutResponse$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:MeRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:MeResponse$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:MintPatRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:MintPatResponse$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:RefreshRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:RefreshResponse$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:TokenRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:TokenResponse$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:VerifyPatRequest$:</ID>
+    <ID>SpacingAroundColon:AuthService.kt:VerifyPatResponse$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:App$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:AuthAuditEvent$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:AuthIdentity$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:AuthPrincipal$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:AuthProviderAccount$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:AuthProviderClient$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:Context$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:Membership$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:Permission$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:PersonalAccessToken$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:PrincipalRole$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:RefreshToken$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:Role$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:RolePermission$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:ServiceAccount$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:Session$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:SigningKeyRecord$:</ID>
+    <ID>SpacingAroundColon:RoleBasedAuth.kt:Tenant$:</ID>
+    <ID>Wrapping:AuthService.kt:AuthService$(</ID>
+  </CurrentIssues>
+</SmellBaseline>

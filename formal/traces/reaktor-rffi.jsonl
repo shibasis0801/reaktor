@@ -1,0 +1,6 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"reaktor-rffi","spec":"SessionDrain","action":"Init","actor":"runtime","state":{"value":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"reaktor-rffi","spec":"SessionDrain","action":"Hello","actor":"runtime","state":{"value":1}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":2,"module":"reaktor-rffi","spec":"SessionDrain","action":"Receive","actor":"runtime","state":{"value":3}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":3,"module":"reaktor-rffi","spec":"SessionDrain","action":"Authenticate","actor":"runtime","state":{"value":5}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":4,"module":"reaktor-rffi","spec":"SessionDrain","action":"Drain","actor":"runtime","state":{"value":6}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":5,"module":"reaktor-rffi","spec":"SessionDrain","action":"Close","actor":"runtime","state":{"value":8}}

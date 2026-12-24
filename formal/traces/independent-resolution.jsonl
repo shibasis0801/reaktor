@@ -1,0 +1,4 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"reaktor-hitl","spec":"ChallengeLifecycle","action":"Init","actor":"requester","state":{"phase":"Pending","revision":0,"settlements":0,"settledBy":""}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"reaktor-hitl","spec":"ChallengeLifecycle","action":"Notify","actor":"push","state":{"phase":"Notified","revision":1,"settlements":0,"settledBy":""}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":2,"module":"reaktor-hitl","spec":"ChallengeLifecycle","action":"Claim","actor":"reviewer","args":{"expectedRevision":1,"now":29999},"state":{"phase":"Claimed","revision":2,"settlements":0,"settledBy":""}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":3,"module":"reaktor-hitl","spec":"ChallengeLifecycle","action":"Resolve","actor":"reviewer","args":{"expectedRevision":2,"now":29999},"state":{"phase":"Resolved","revision":3,"settlements":1,"settledBy":"reviewer"}}

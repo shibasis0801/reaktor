@@ -1,0 +1,141 @@
+package dev.shibasis.reaktor.tooling
+
+import dev.shibasis.reaktor.tooling.io.deleteTreeSafely
+import dev.shibasis.dependeasy.model.*
+
+import java.io.File
+import java.nio.file.Files
+import kotlinx.serialization.json.jsonObject
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertFailsWith
+import kotlin.test.assertNotNull
+import kotlin.test.assertTrue
+
+class JvmProjectDiscoverySealTest {
+    @Test
+    fun legacyPackageGradleReferencesCannotBypassDeclaredBuildNodes() = fixture { root, _ ->
+        val workspace = assertNotNull(JvmProjectDiscovery().discoverWorkspace(root))
+        assertTrue(workspace.catalog.tasks.none { it.provider == "gradle" })
+        assertFailsWith<IllegalArgumentException> {
+            workspace.prepare(TaskInvocation(TaskId("target/app/build")))
+        }
+    }
+
+    @Test
+    fun pnpmAliasesRetainRemoteEffectsAndUseTheManagedRuntime() = fixture { root, _ ->
+        File(root, "package.json").writeText("""{"name":"pnpm-fixture","packageManager":"pnpm@12.10.1","reaktor":{},"scripts":{"check":"pnpm run nested","nested":"TARGET_ENV=dev node tools/check.mjs karate tests/notificationServer"}}""")
+        File(root, "tools/check.mjs").apply { parentFile.mkdirs(); writeText("export const value = 1;") }
+        File(root, "tests/notificationServer/flow.feature").apply { parentFile.mkdirs(); writeText("Feature: fixture") }
+        val executable = File(root, "build/dependeasy/tools/javascript/bin/pnpm").apply {
+            parentFile.mkdirs(); writeText("fixture; never executed"); setExecutable(true)
+        }
+        val workspace = assertNotNull(JvmProjectDiscovery().discoverWorkspace(root))
+        val prepared = workspace.prepare(TaskInvocation(TaskId("npm/check"), arguments = listOf("--verbose")))
+        assertEquals(listOf(executable.canonicalPath, "run", "check", "--verbose"), prepared.request.argv)
+        assertTrue(prepared.request.environment.getValue("PATH").startsWith(executable.canonicalFile.parent))
+        assertEquals(SafetyClass.UnknownRemoteEffect, prepared.plan.safety.classification)
+        assertTrue(prepared.request.definitionSeal!!.files.any { it.name == "check.mjs" })
+        assertEquals(TaskKind.Custom, workspace.catalog.tasks.single { it.id.value == "npm/check" }.kind)
+        val names = listOf("status", "build", "deploy", "delete", "testflight", "migrate")
+        val scripts = names.joinToString(",") { name -> "\"$name\":\"node --version\"" }
+        File(root, "package.json").writeText("""{"name":"opaque","reaktor":{},"scripts":{$scripts}}""")
+        val opaqueNames = assertNotNull(JvmProjectDiscovery().discoverWorkspace(root))
+        for (name in names) {
+            val task = opaqueNames.catalog.tasks.single { it.id.value == "npm/$name" }
+            assertEquals(TaskKind.Custom, task.kind)
+            assertEquals(SafetyClass.UnknownRemoteEffect, task.safety.classification)
+            assertEquals(SafetyClass.UnknownRemoteEffect,
+                opaqueNames.prepare(TaskInvocation(task.id, arguments = listOf("--environment", "prod", "--delete", "fixture"))).plan.safety.classification)
+        }
+        File(root, "package.json").writeText("""{"name":"opaque-gradle","reaktor":{},"scripts":{"check":"./gradlew :workers:karateAuthProd","build":"./gradlew :workers:build"}}""")
+        val opaque = assertNotNull(JvmProjectDiscovery().discoverWorkspace(root))
+        for (name in listOf("check", "build")) {
+            val task = opaque.catalog.tasks.single { it.id.value == "npm/$name" }
+            assertEquals(SafetyClass.UnknownRemoteEffect, task.safety.classification)
+            assertTrue(task.unavailableReason.orEmpty().contains("canonical build node"))
+            assertFailsWith<IllegalStateException> { opaque.prepare(TaskInvocation(task.id)) }
+        }
+    }
+
+    @Test
+    fun pnpmWorkspaceDeployRequiresItsCanonicalBuildNode() = fixture { root, _ ->
+        worker(root)
+        File(root, "package.json").writeText("""{"name":"pnpm-workspace","packageManager":"pnpm@12.10.1","reaktor":{},"workspaces":["targets/worker"],"scripts":{"deploy":"pnpm --filter worker run deploy"}}""")
+        val workspace = assertNotNull(JvmProjectDiscovery().discoverWorkspace(root))
+        for (id in listOf("npm/deploy", "target/worker/npm/deploy")) {
+            val task = workspace.catalog.tasks.single { it.id.value == id }
+            assertEquals(SafetyClass.UnknownRemoteEffect, task.safety.classification)
+            assertTrue(task.unavailableReason.orEmpty().contains("canonical build node"))
+            assertTrue(assertFailsWith<IllegalStateException> { workspace.prepare(TaskInvocation(task.id)) }
+                .message.orEmpty().contains("canonical build node"))
+        }
+    }
+
+    @Test
+    fun pnpmYamlMembershipBindsWorkspaceNamesAndSealsItsDefinition() = fixture { root, _ ->
+        worker(root)
+        File(root, "package.json").writeText("""{"name":"pnpm-workspace","packageManager":"pnpm@12.10.1","reaktor":{},"scripts":{"check":"pnpm --filter worker run check"}}""")
+        val yaml = File(root, "pnpm-workspace.yaml").apply {
+            writeText("packages: ['targets/*', '!targets/excluded'] # Authored workspace membership\n")
+        }
+        File(root, "targets/excluded/package.json").apply { parentFile.mkdirs(); writeText("""{"name":"excluded"}""") }
+        File(root, "targets/worker/src/index.ts").writeText("export default {};")
+        assertEquals(listOf("targets/worker"), PackageWorkspaces.paths(root))
+        val workspace = assertNotNull(JvmProjectDiscovery().discoverWorkspace(root))
+        assertTrue(workspace.catalog.tasks.any { it.id.value == "target/worker/npm/deploy" })
+        val prepared = workspace.prepare(TaskInvocation(TaskId("npm/check")))
+        assertTrue(prepared.request.definitionSeal!!.files.any { it == yaml.canonicalFile })
+        assertTrue(prepared.request.definitionSeal!!.files.any { it == File(root, "targets/worker/package.json").canonicalFile })
+        yaml.writeText("packages: ['targets/*', 'packages/*']\n")
+        assertFailsWith<IllegalStateException> { workspace.prepare(TaskInvocation(TaskId("npm/check"))) }
+    }
+
+    @Test
+    fun registeredWorkerKeepsItsTargetIdAcrossLayouts() = fixture { root, _ ->
+        val repo = root.parentFile
+        repo.resolve(".git").mkdir()
+        repo.resolve(ExternalFolders.PolicyFile).writeText("""{"privateBuilds":["workspace"],"locations":{"workspace":{"worker/collector":["infra/collector","workspace/targets/collector"]}}}""")
+        val legacy = root.resolve("targets/collector").apply { mkdirs() }
+        legacy.resolve("wrangler.json").writeText("{}")
+        val current = repo.resolve("infra/collector")
+        fun target() = assertNotNull(JvmProjectDiscovery().discoverWorkspace(root)).catalog.targets.single { it.id == "target/collector" }
+        assertEquals("targets/collector", target().path)
+        current.mkdirs()
+        current.resolve("wrangler.json").writeText("{}")
+        assertEquals("../infra/collector", target().path)
+        assertTrue(legacy.deleteTreeSafely(within = root))
+        assertEquals("../infra/collector", target().path)
+    }
+
+    private fun worker(root: File) {
+        File(root, "package.json").writeText("""{"name":"worker-seal","reaktor":{},"workspaces":["targets/worker"]}""")
+        File(root, "targets/worker/package.json").apply { parentFile.mkdirs(); writeText("""{"name":"worker","scripts":{"deploy":"wrangler deploy","check":"node --version"}}""") }
+        File(root, "targets/worker/src/index.ts").apply { parentFile.mkdirs(); writeText("export default {};") }
+    }
+
+    private fun fixture(modules: Int = 2, block: (File, File) -> Unit) {
+        val parent = Files.createTempDirectory("reaktor-discovery-seal").toFile()
+        try {
+            val root = File(parent, "workspace").apply { mkdirs() }
+            val included = File(parent, "included").apply { mkdirs() }
+            File(root, "package.json").writeText("""{"name":"seal-fixture","reaktor":{"targets":{"app":{"gradle":":module0","build":"build"},"other":{"gradle":":module0","build":"build"}}}}""")
+            File(root, wrapperName).writeText("fixture wrapper; tests never execute this file\n")
+            File(root, "settings.gradle.kts").writeText(
+                "includeBuild(\"../included\")\n" + (0 until modules).joinToString("\n") { "include(\":module$it\")" },
+            )
+            File(root, "build.gradle.kts").writeText("// Fixture build\n")
+            File(root, "gradle.properties").writeText("fixture=true\n")
+            File(root, "buildSrc/Rules.kt").apply { parentFile.mkdirs(); writeText("// Fixture build logic\n") }
+            File(included, "build.gradle.kts").writeText("// Fixture included build\n")
+            root.resolve(BuildModelReader.RelativePath).apply {
+                parentFile.mkdirs()
+                writeText(BuildModelReader.encode(BuildModel(producer = Producer(version = "fixture"),
+                    builds = listOf(BuildIdentity("seal-fixture", "."), BuildIdentity("included", "../included")), nodes = emptyList())))
+            }
+            block(root, included)
+        } finally { parent.deleteTreeSafely(within = java.io.File(System.getProperty("java.io.tmpdir"))) }
+    }
+
+    private val wrapperName = if (System.getProperty("os.name").startsWith("Windows")) "gradlew.bat" else "gradlew"
+}

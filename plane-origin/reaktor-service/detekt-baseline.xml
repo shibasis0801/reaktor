@@ -1,0 +1,978 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>BinaryExpressionWrapping:Activity.kt:CallAttributes.ambient() + parent?.attributes.orEmpty() + context[CallAttributes]?.values.orEmpty() + identity</ID>
+    <ID>BinaryExpressionWrapping:AirportPlaces.kt:AirportPlaces$Files.isRegularFile(cache) &amp;&amp; Files.getLastModifiedTime(cache).toInstant().plus(maxAge).isAfter(now())</ID>
+    <ID>BinaryExpressionWrapping:AirportPlaces.kt:Sizes.indexOf(row.at("type")).let { if (it &lt; 0) Sizes.size else it } * 2 + if (row.at("scheduled_service") == "yes") 0 else 1</ID>
+    <ID>BinaryExpressionWrapping:AirportPlaces.kt:it &lt; 0</ID>
+    <ID>BinaryExpressionWrapping:AirportPlaces.kt:row.at("longitude_deg").toDoubleOrNull()?.takeIf { it in -180.0..180.0 } ?: return@mapNotNull null</ID>
+    <ID>BinaryExpressionWrapping:AirportPlaces.kt:row.at("scheduled_service") == "yes"</ID>
+    <ID>BinaryExpressionWrapping:Broker.kt:Broker$(failure as? Unavailable)?.retryAfter ?: Duration.ZERO</ID>
+    <ID>BinaryExpressionWrapping:Broker.kt:Broker$envelope.attempt &gt;= channel.maxAttempts</ID>
+    <ID>BinaryExpressionWrapping:Broker.kt:Broker$envelope.key?.let { partition(it, current.size) } ?: turn.getAndIncrement().mod(current.size)</ID>
+    <ID>BinaryExpressionWrapping:Broker.kt:Broker$failure is Rejected || channel.delivery == Delivery.AtMostOnce || envelope.attempt &gt;= channel.maxAttempts</ID>
+    <ID>BinaryExpressionWrapping:Broker.kt:Broker$identity() + inbound + (session?.let { mapOf(ServiceCall.SessionAttribute to it) } ?: emptyMap())</ID>
+    <ID>BinaryExpressionWrapping:Broker.kt:Broker$session?.let { mapOf(ServiceCall.SessionAttribute to it) } ?: emptyMap()</ID>
+    <ID>BinaryExpressionWrapping:Broker.kt:Broker$settlement = Settlement.Retry(maxOf(backoff(envelope.attempt), (failure as? Unavailable)?.retryAfter ?: Duration.ZERO))</ID>
+    <ID>BinaryExpressionWrapping:ClientDescription.kt:ClientDescription.Companion$"Mobile" in agent</ID>
+    <ID>BinaryExpressionWrapping:ClientDescription.kt:ClientDescription.Companion$"Safari" to Regex("""Version/(\d+)[\d.]* (?:Mobile/\S+ )?Safari/""")</ID>
+    <ID>BinaryExpressionWrapping:ClientDescription.kt:ClientDescription.Companion$"Samsung Internet" to Regex("""SamsungBrowser/(\d+)""")</ID>
+    <ID>BinaryExpressionWrapping:ClientDescription.kt:ClientDescription.Companion$"iPad" in agent</ID>
+    <ID>BinaryExpressionWrapping:ClientDescription.kt:ClientDescription.Companion$"iPhone" in agent</ID>
+    <ID>BinaryExpressionWrapping:ClientDescription.kt:ClientDescription.Companion$Regex("""Android (\d+)""").find(agent)?.let { "Android ${it.groupValues[1]}" } ?: "Android"</ID>
+    <ID>BinaryExpressionWrapping:ClientDescription.kt:ClientDescription.Companion$Regex("""OS (\d+)_(\d+)""").find(agent)?.let { "iOS ${it.groupValues[1]}.${it.groupValues[2]}" } ?: "iOS"</ID>
+    <ID>BinaryExpressionWrapping:ClientHeaders.kt:origin.port == request.url.build().port</ID>
+    <ID>BinaryExpressionWrapping:ClientHeaders.kt:origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port</ID>
+    <ID>BinaryExpressionWrapping:CloudLocator.kt:CloudLocator$cluster &amp;&amp; (host.isNotEmpty() &amp;&amp; '.' !in host || host.endsWith(".svc") || host.endsWith(".svc.cluster.local"))</ID>
+    <ID>BinaryExpressionWrapping:CloudLocator.kt:CloudLocator$egress?.let(::text)?.let { runCatching { json.decodeFromString(FleetPlace.serializer(), it) }.getOrNull() } ?: return FleetPlace()</ID>
+    <ID>BinaryExpressionWrapping:CloudLocator.kt:CloudLocator$host.isNotEmpty() &amp;&amp; '.' !in host || host.endsWith(".svc") || host.endsWith(".svc.cluster.local")</ID>
+    <ID>BinaryExpressionWrapping:Compatibility.kt:Compatibility.Companion$issues += "$at: ${writer.name} is read as ${reader.name}"</ID>
+    <ID>BinaryExpressionWrapping:Compatibility.kt:Compatibility.Companion$issues += "$at: free text arrives where ${reader.name} expects one of ${reader.values}"</ID>
+    <ID>BinaryExpressionWrapping:Compatibility.kt:Compatibility.Companion$issues += "$at: the writer may send null where the reader needs a value"</ID>
+    <ID>BinaryExpressionWrapping:Compatibility.kt:Compatibility.Companion$issues += "${wanted.id}: a ${wanted.family} on the client and a ${offered.family} on the server"</ID>
+    <ID>BinaryExpressionWrapping:Compatibility.kt:Compatibility.Companion$issues += "${wanted.name}: the client expects a ${wanted.family}, the server offers a ${offered.family}"</ID>
+    <ID>BinaryExpressionWrapping:Compatibility.kt:Compatibility.Companion$issues += "${wanted.name}: the client sends ${wanted.method} ${wanted.route}, the server listens on ${offered.method} ${offered.route}"</ID>
+    <ID>BinaryExpressionWrapping:Compatibility.kt:Compatibility.Companion$reader.name != writer.name</ID>
+    <ID>BinaryExpressionWrapping:Compatibility.kt:Compatibility.Companion$wanted.family != offered.family</ID>
+    <ID>BinaryExpressionWrapping:Compatibility.kt:Compatibility.Companion$writer.nullable &amp;&amp; !reader.nullable</ID>
+    <ID>BinaryExpressionWrapping:ContractTest.kt:ContractTest$"mood" to "Happy"</ID>
+    <ID>BinaryExpressionWrapping:ContractTest.kt:ContractTest$"tags" to listOf("math", "engines")</ID>
+    <ID>BinaryExpressionWrapping:ContractTest.kt:ContractTest$hit == 1</ID>
+    <ID>BinaryExpressionWrapping:ContractTest.kt:ContractTest$it.name == "health"</ID>
+    <ID>BinaryExpressionWrapping:ContractTest.kt:ContractTest$object : Service("test.local") { val write by call&lt;Unit, Health&gt;(effect = effect) } over HttpLink("https://greeter.test", loopback(Served(GreeterServer())) { _, _ -&gt; attempts++; 504 }, retry = quick())</ID>
+    <ID>BinaryExpressionWrapping:ContractTest.kt:ContractTest.&lt;no name provided&gt;$seen += exchange.metadata["x-caller"]</ID>
+    <ID>BinaryExpressionWrapping:ContractTest.kt:GreeterServer$"Hello, ${request.name}" + (if (request.excited) "!" else "") + request.tags.joinToString("") { " #$it" }</ID>
+    <ID>BinaryExpressionWrapping:ContractTest.kt:RegistryServer$guest == "nobody"</ID>
+    <ID>BinaryExpressionWrapping:ContractTest.kt:it.key to listOf(it.value)</ID>
+    <ID>BinaryExpressionWrapping:Exchange.kt:Exchange$activityEffect ?: operation?.effect ?: if (family == Family.Deliver) Effect.ProductionReversibleWrite else Effect.UnknownRemoteEffect</ID>
+    <ID>BinaryExpressionWrapping:Exchange.kt:Exchange$family == Family.Deliver</ID>
+    <ID>BinaryExpressionWrapping:Exchange.kt:Side$this == Client</ID>
+    <ID>BinaryExpressionWrapping:Exchange.kt:exchangeOrNull() ?: error("This code is not running inside a reaktor service exchange")</ID>
+    <ID>BinaryExpressionWrapping:Fleet.kt:FleetReport$(latitude == null) == (longitude == null) &amp;&amp; (latitude ?: 0.0) in -90.0..90.0 &amp;&amp; (longitude ?: 0.0) in -180.0..180.0</ID>
+    <ID>BinaryExpressionWrapping:Fleet.kt:FleetReport$(longitude ?: 0.0) in -180.0..180.0</ID>
+    <ID>BinaryExpressionWrapping:Fleet.kt:FleetReport$-180.0..180.0</ID>
+    <ID>BinaryExpressionWrapping:Fleet.kt:FleetReport$it.length &lt;= 64 &amp;&amp; it.all(ClientDescription::allowed)</ID>
+    <ID>BinaryExpressionWrapping:Fleet.kt:FleetReport$key.matches(Timing) &amp;&amp; value.isFinite() &amp;&amp; value &gt;= 0</ID>
+    <ID>BinaryExpressionWrapping:Fleet.kt:FleetReport$timings.size &lt;= 16 &amp;&amp; timings.all { (key, value) -&gt; key.matches(Timing) &amp;&amp; value.isFinite() &amp;&amp; value &gt;= 0 }</ID>
+    <ID>BinaryExpressionWrapping:Fleet.kt:FleetReport$user.length &lt;= 128 &amp;&amp; user.matches(Text) &amp;&amp; listOf(device, os).all { it.length &lt;= 64 &amp;&amp; it.all(ClientDescription::allowed) }</ID>
+    <ID>BinaryExpressionWrapping:Fleet.kt:FleetReport$value &gt;= 0</ID>
+    <ID>BinaryExpressionWrapping:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$ServiceCall.ActivationAttribute to "activation-1"</ID>
+    <ID>BinaryExpressionWrapping:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$ServiceCall.GraphAttribute to "a".repeat(64)</ID>
+    <ID>BinaryExpressionWrapping:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$ServiceCall.NodeAttribute to "private?token=secret"</ID>
+    <ID>BinaryExpressionWrapping:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$metadata + (ServiceCall.NodeAttribute to "private?token=secret")</ID>
+    <ID>BinaryExpressionWrapping:HttpLink.kt:HttpLink$failure.answer = (carried.getOrNull() as? Response)?.also { it.applyTransportMetadata(headers, StatusCode(status)) }</ID>
+    <ID>BinaryExpressionWrapping:HttpTracing.kt:caller?.attributes.orEmpty() + metadata</ID>
+    <ID>BinaryExpressionWrapping:HttpTracing.kt:it in listOf("GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS")</ID>
+    <ID>BinaryExpressionWrapping:HttpTracing.kt:origin.port == request.url.build().port</ID>
+    <ID>BinaryExpressionWrapping:HttpTracing.kt:origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port</ID>
+    <ID>BinaryExpressionWrapping:HttpTracing.kt:request.method.value.uppercase().takeIf { it in listOf("GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS") } ?: "HTTP"</ID>
+    <ID>BinaryExpressionWrapping:HttpTracingTest.kt:HttpTracingTest$"private" to "private-value"</ID>
+    <ID>BinaryExpressionWrapping:HttpTracingTest.kt:HttpTracingTest$ServiceCall.GraphAttribute to "b".repeat(64)</ID>
+    <ID>BinaryExpressionWrapping:HttpTracingTest.kt:HttpTracingTest$TraceContext.parse(it.first)?.spanId == span.spanId &amp;&amp; it.second == "reaktor-session=session-$index"</ID>
+    <ID>BinaryExpressionWrapping:HttpTracingTest.kt:HttpTracingTest$Typed() over HttpLink("https://example.invalid", client).intercept(Spans("test-client", spans) { resources })</ID>
+    <ID>BinaryExpressionWrapping:HttpTracingTest.kt:HttpTracingTest$it.second == "reaktor-session=session-$index"</ID>
+    <ID>BinaryExpressionWrapping:HttpTracingTest.kt:HttpTracingTest$privateValue in encoded</ID>
+    <ID>BinaryExpressionWrapping:HttpTracingTest.kt:HttpTracingTest$resources + (ServiceCall.GraphAttribute to "b".repeat(64))</ID>
+    <ID>BinaryExpressionWrapping:HttpTracingTest.kt:HttpTracingTest$resources + (ownerKey to "owner-first") + ("private" to "private-value")</ID>
+    <ID>BinaryExpressionWrapping:HttpTracingTest.kt:HttpTracingTest$resources + (ownerKey to "owner-second") + ("private" to "private-value")</ID>
+    <ID>BinaryExpressionWrapping:Link.kt:Link$CallAttributes.ambient() + caller?.attributes.orEmpty() + context[CallAttributes]?.values.orEmpty()</ID>
+    <ID>BinaryExpressionWrapping:Link.kt:Link$CallAttributes.ambient() + caller?.attributes.orEmpty() + context[CallAttributes]?.values.orEmpty() + identity()</ID>
+    <ID>BinaryExpressionWrapping:Link.kt:Link$Clock.System.now() + (own ?: deadline)</ID>
+    <ID>BinaryExpressionWrapping:Link.kt:Link$family == Family.Stream</ID>
+    <ID>BinaryExpressionWrapping:Link.kt:Link$own ?: deadline</ID>
+    <ID>BinaryExpressionWrapping:Link.kt:Link$this[Metadata.Baggage] = "reaktor-session=$it"</ID>
+    <ID>BinaryExpressionWrapping:Outcome.kt:statusCode.code in 400..499</ID>
+    <ID>BinaryExpressionWrapping:Resilience.kt:Retry$(failure is Unavailable &amp;&amp; failure.status != 501) || (failure is OutcomeUnknown &amp;&amp; exchange.retriable)</ID>
+    <ID>BinaryExpressionWrapping:Resilience.kt:Retry$failure is OutcomeUnknown &amp;&amp; exchange.retriable</ID>
+    <ID>BinaryExpressionWrapping:RouteBinding.kt:bound != null &amp;&amp; descriptor.bare &amp;&amp; (body == null || body is JsonObject)</ID>
+    <ID>BinaryExpressionWrapping:RouteBinding.kt:fields[name]?.scalar() ?: throw IllegalArgumentException("Route $method $path needs '$name', which ${serializer.descriptor.serialName} does not carry as a value")</ID>
+    <ID>BinaryExpressionWrapping:RouteBinding.kt:name to (it as JsonPrimitive).content</ID>
+    <ID>BinaryExpressionWrapping:RouteBinding.kt:this == HttpMethod.PATCH</ID>
+    <ID>BinaryExpressionWrapping:RouteBinding.kt:this == HttpMethod.POST || this == HttpMethod.PUT || this == HttpMethod.PATCH</ID>
+    <ID>BinaryExpressionWrapping:RouteBinding.kt:tree as? JsonObject ?: if (bare) JsonObject(mapOf(parameters.single() to tree)) else JsonObject(emptyMap())</ID>
+    <ID>BinaryExpressionWrapping:RouteBinding.kt:value.toDoubleOrNull()?.let(::JsonPrimitive) ?: JsonPrimitive(value)</ID>
+    <ID>BinaryExpressionWrapping:RouteBinding.kt:values.size == 1 &amp;&amp; value.trimStart().startsWith("[")</ID>
+    <ID>BinaryExpressionWrapping:SchemaFingerprintTest.kt:"object" to buildSerialDescriptor("Singleton", StructureKind.OBJECT) { element("value", text, isOptional = true) }</ID>
+    <ID>BinaryExpressionWrapping:Served.kt:Served$find(method, path) ?: return failure(404, "${service.id} has no route for $method $path")</ID>
+    <ID>BinaryExpressionWrapping:Served.kt:Served.Companion$ContentType to Json</ID>
+    <ID>BinaryExpressionWrapping:Served.kt:Served.Companion$carried + (ContentType to Json)</ID>
+    <ID>BinaryExpressionWrapping:Shape.kt:SchemaShape.Companion$0 until target.elementsCount</ID>
+    <ID>BinaryExpressionWrapping:Shape.kt:SchemaShape.Companion$target.kind is PrimitiveKind || target.kind == SerialKind.CONTEXTUAL</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:&lt;no name provided&gt;$opened + 1</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:BinarySocketLink$frame.word2 == WsRffiWire.OK</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:BinarySocketLink$operation.requestBinary ?: throw ContractDrift("${operation.id} requires BinaryCodec for BinarySocketLink", 502)</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:BinarySocketLink$operation.responseBinary ?: throw ContractDrift("${operation.id} requires BinaryCodec for BinarySocketLink", 502)</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:SocketLink$again == null</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:SocketLink$waiting[id] = Pending(inbox, opening.takeIf { resubscribe }, socket.connection.value)</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:SocketSession$failure.message ?: "Unreadable message"</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:SocketSession$failure.message ?: "Unreadable request"</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:SocketSession$find(frame.operation) ?: return refusal(frame.id, 404, "Nothing here serves ${frame.operation}")</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:SocketSession$find(frame.operation) ?: return reply(SocketFrame.End(frame.id, 404, Reply.of(404, "Nothing here streams ${frame.operation}").body))</ID>
+    <ID>BinaryExpressionWrapping:Socket.kt:SocketSession$operation as? Stream&lt;Any?, Any?&gt; ?: return reply(SocketFrame.End(frame.id, 405, Reply.of(405, "${operation.id} is not a stream").body))</ID>
+    <ID>BinaryExpressionWrapping:Spans.kt:Spans$exchange.side == Side.Server</ID>
+    <ID>BinaryExpressionWrapping:TaggedWireTest.kt:LibraryServer$book == "dune"</ID>
+    <ID>BinaryExpressionWrapping:TaggedWireTest.kt:TaggedWireTest$it.status to json.decodeFromString(LibraryResponse.serializer(), it.body)</ID>
+    <ID>BinaryExpressionWrapping:Trace.kt:ServiceCall.Key$it.substringBefore('=').trim() == "reaktor-session"</ID>
+    <ID>BinaryExpressionWrapping:Wire.kt:Wire.Tagged$type to JsonPrimitive(listOf(family, variant(reply.status)).filter(String::isNotEmpty).joinToString("."))</ID>
+    <ID>BinaryExpressionWrapping:Wire.kt:mapOf(type to JsonPrimitive(descriptor.serialName)) + this</ID>
+    <ID>BinaryExpressionWrapping:Wire.kt:this is JsonObject &amp;&amp; descriptor.named &amp;&amp; type !in this</ID>
+    <ID>BinaryExpressionWrapping:Wire.kt:type to JsonPrimitive(descriptor.serialName)</ID>
+    <ID>BinaryExpressionWrapping:WireTest.kt:"X-Environment" to "PROD"</ID>
+    <ID>BinaryExpressionWrapping:WireTest.kt:WireTest$Chat() over HttpLink("https://chat.test", newServer(Served(NewChatServer(Desk())), seen), retry = null)</ID>
+    <ID>BinaryExpressionWrapping:WireTest.kt:WireTest$Chat() over HttpLink("https://chat.test", newServer(Served(NewChatServer(desk))), retry = Retry(backoff = listOf(1.milliseconds)))</ID>
+    <ID>BinaryExpressionWrapping:WireTest.kt:it.headers["Authorization"] == seen.headers["Authorization"]</ID>
+    <ID>BinaryExpressionWrapping:WireTest.kt:it.key to listOf(it.value)</ID>
+    <ID>BinaryExpressionWrapping:WireTest.kt:it.method == seen.method &amp;&amp; it.path == seen.path &amp;&amp; it.body == seen.body &amp;&amp; it.headers["Authorization"] == seen.headers["Authorization"]</ID>
+    <ID>BinaryExpressionWrapping:WireTest.kt:signedIn() + ("X-Environment" to "PROD")</ID>
+    <ID>BlankLineBetweenWhenConditions:Broker.kt:Broker$when (val settled = settle(listOf(lane), current, emptyMap())) { Settlement.Ack -&gt; return is Settlement.Retry -&gt; { delay(settled.after) current = current.next() } }</ID>
+    <ID>BlankLineBetweenWhenConditions:CloudLocator.kt:CloudLocator$when { cluster &amp;&amp; (host.isNotEmpty() &amp;&amp; '.' !in host || host.endsWith(".svc") || host.endsWith(".svc.cluster.local")) -&gt; observer.copy(zone = "", locatedBy = listOf(PlaceSource.Cluster)) region != null -&gt; FleetPlace(provider = "AWS", region = region, locatedBy = listOf(PlaceSource.Endpoint)) host.endsWith(".googleapis.com") -&gt; FleetPlace(provider = "GCP", region = "global", locatedBy = listOf(PlaceSource.Endpoint)) else -&gt; FleetPlace() }</ID>
+    <ID>BlankLineBetweenWhenConditions:Compatibility.kt:Compatibility.Companion$when (reader.kind) { "record", "object" -&gt; { val written = writer.fields.associateBy { it.name } reader.fields.forEach { field -&gt; val sent = written[field.name] when { sent != null -&gt; readable(field.type, sent.type, "$at.${field.name}", issues) !field.optional -&gt; issues += "$at.${field.name}: required by the reader, never written" } } } "enum" -&gt; (writer.values - reader.values.toSet()).takeIf { it.isNotEmpty() }?.let { issues += "$at: ${reader.name} cannot read $it" } "list", "map" -&gt; reader.elements.zip(writer.elements).forEachIndexed { index, (expected, sent) -&gt; readable(expected, sent, "$at[$index]", issues) } "sealed" -&gt; { val known = reader.variants.associateBy { it.name } writer.variants.forEach { variant -&gt; val expected = known[variant.name] if (expected == null) issues += "$at: ${reader.name} cannot read the variant ${variant.name}" else readable(expected, variant, "$at&lt;${variant.name.substringAfterLast('.')}&gt;", issues) } } }</ID>
+    <ID>BlankLineBetweenWhenConditions:Outcome.kt:when (this) { is CallFailure -&gt; this is HttpFailure -&gt; if (statusCode.code in 400..499) Rejected(statusCode.code, message ?: statusCode.name, cause = this) else OutcomeUnknown(message ?: statusCode.name, statusCode.code, this) else -&gt; OutcomeUnknown(message ?: this::class.simpleName ?: "failed", 500, this) }</ID>
+    <ID>BlankLineBetweenWhenConditions:Outcome.kt:when (this) { is Rejected -&gt; Reply.of(status, detail ?: "Rejected", if (discloseDetails) problem else null) is Unavailable -&gt; Reply.of(status, detail ?: "Unavailable", retryAfter = retryAfter) is OutcomeUnknown -&gt; Reply.of(status, detail ?: "Outcome unknown") is ContractDrift -&gt; Reply.of(502, detail ?: "Contract drift") is HttpFailure -&gt; Reply.of(statusCode.code, detail ?: statusCode.name) else -&gt; { Logger.e(if (discloseDetails) this else null) { "Unhandled failure serving $subject" } Reply.of(500, "Internal server error") } }</ID>
+    <ID>BlankLineBetweenWhenConditions:RouteBinding.kt:when (target.kind) { PrimitiveKind.BOOLEAN -&gt; value.toBooleanStrictOrNull()?.let(::JsonPrimitive) ?: JsonPrimitive(value) PrimitiveKind.BYTE, PrimitiveKind.SHORT, PrimitiveKind.INT, PrimitiveKind.LONG -&gt; value.toLongOrNull()?.let(::JsonPrimitive) ?: JsonPrimitive(value) PrimitiveKind.FLOAT, PrimitiveKind.DOUBLE -&gt; value.toDoubleOrNull()?.let(::JsonPrimitive) ?: JsonPrimitive(value) PrimitiveKind.STRING, PrimitiveKind.CHAR, SerialKind.ENUM, SerialKind.CONTEXTUAL -&gt; JsonPrimitive(value) else -&gt; runCatching { json.parseToJsonElement(value) }.getOrElse { JsonPrimitive(value) } }</ID>
+    <ID>BlankLineBetweenWhenConditions:RouteBinding.kt:when (target.kind) { StructureKind.LIST -&gt; JsonArray(values.flatMap { value -&gt; if (values.size == 1 &amp;&amp; value.trimStart().startsWith("[")) (json.parseToJsonElement(value) as JsonArray).toList() else listOf(scalar(value, target.getElementDescriptor(0))) }) else -&gt; scalar(values.last(), target) }</ID>
+    <ID>BlankLineBetweenWhenConditions:RouteBinding.kt:when (value) { is JsonNull -&gt; emptyList() is JsonPrimitive -&gt; listOf(name to value.content) is JsonArray -&gt; if (value.all { it is JsonPrimitive &amp;&amp; it !is JsonNull }) value.map { name to (it as JsonPrimitive).content } else listOf(name to value.toString()) is JsonObject -&gt; listOf(name to value.toString()) }</ID>
+    <ID>BlankLineBetweenWhenConditions:Shape.kt:SchemaShape.Companion$when (target.kind) { StructureKind.CLASS, StructureKind.OBJECT -&gt; SchemaShape(name, kind, nullable, fields = (0 until target.elementsCount).map { index -&gt; FieldShape(target.getElementName(index), target.isElementOptional(index), describe(target.getElementDescriptor(index), open)) }) StructureKind.LIST, StructureKind.MAP -&gt; SchemaShape(name, kind, nullable, elements = (0 until target.elementsCount).map { describe(target.getElementDescriptor(it), open) }) PolymorphicKind.SEALED -&gt; { val sealed = target.getElementDescriptor(1) SchemaShape(name, kind, nullable, variants = (0 until sealed.elementsCount).map { describe(sealed.getElementDescriptor(it), open) }) } else -&gt; SchemaShape(name, kind, nullable) }</ID>
+    <ID>BlankLineBetweenWhenConditions:Socket.kt:BinarySocketSession$when (frame.kind) { WsRffiWire.KIND_PING -&gt; sendBinary(WsRffiWire.encode(WsRffiWire.KIND_PONG, 0, frame.callId, 0)) WsRffiWire.KIND_CANCEL -&gt; { synchronized(lock) { inboundStreams.remove(frame.callId)?.close() activeCancel.remove(frame.callId) }?.invoke() } WsRffiWire.KIND_ITEM -&gt; { synchronized(lock) { inboundStreams[frame.callId] }?.trySend(frame.body) } WsRffiWire.KIND_END -&gt; { synchronized(lock) { inboundStreams.remove(frame.callId) }?.close() } WsRffiWire.KIND_ASK -&gt; { val op = findOp(frame.word2.toUInt()) as? Call&lt;Any?, Any?&gt; if (op == null || !op.hasBinaryCodec) { sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.ERR_UNKNOWN_OP)) return } val job = scope.launch { try { val req = op.requestBinary!!.decode(frame.body, 0, frame.body.size) val resp = op.invoke(req) sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.OK, op.responseBinary!!.encode(resp))) } catch (_: Throwable) { sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.ERR_REJECTED)) } finally { synchronized(lock) { activeCancel.remove(frame.callId) } } } synchronized(lock) { activeCancel[frame.callId] = { job.cancel() } } } WsRffiWire.KIND_OPEN -&gt; { val op = findOp(frame.word2.toUInt()) when (op) { is Stream&lt;*, *&gt; -&gt; { val sOp = op as Stream&lt;Any?, Any?&gt; val job = scope.launch { try { val req = sOp.requestBinary!!.decode(frame.body, 0, frame.body.size) sOp.invoke(req).collect { out -&gt; sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ITEM, 0, frame.callId, WsRffiWire.OK, sOp.responseBinary!!.encode(out))) } sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.OK)) } catch (_: Throwable) { sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.ERR_REJECTED)) } finally { synchronized(lock) { activeCancel.remove(frame.callId) } } } synchronized(lock) { activeCancel[frame.callId] = { job.cancel() } } } is ClientStream&lt;*, *&gt; -&gt; { val cOp = op as ClientStream&lt;Any?, Any?&gt; val ch = Buffer&lt;ByteArray&gt;(Buffer.UNLIMITED) synchronized(lock) { inboundStreams[frame.callId] = ch } val job = scope.launch { try { val inFlow = flow { for (b in ch) emit(cOp.requestBinary!!.decode(b, 0, b.size)) } val resp = cOp.invoke(inFlow) sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.OK, cOp.responseBinary!!.encode(resp))) } catch (_: Throwable) { sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.ERR_REJECTED)) } finally { synchronized(lock) { inboundStreams.remove(frame.callId) activeCancel.remove(frame.callId) } } } synchronized(lock) { activeCancel[frame.callId] = { job.cancel() } } } is BidiStream&lt;*, *&gt; -&gt; { val bOp = op as BidiStream&lt;Any?, Any?&gt; val ch = Buffer&lt;ByteArray&gt;(Buffer.UNLIMITED) synchronized(lock) { inboundStreams[frame.callId] = ch } val job = scope.launch { try { val inFlow = flow { for (b in ch) emit(bOp.requestBinary!!.decode(b, 0, b.size)) } bOp.invoke(inFlow).collect { out -&gt; sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ITEM, 0, frame.callId, WsRffiWire.OK, bOp.responseBinary!!.encode(out))) } sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.OK)) } catch (_: Throwable) { sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.ERR_REJECTED)) } finally { synchronized(lock) { inboundStreams.remove(frame.callId) activeCancel.remove(frame.callId) } } } synchronized(lock) { activeCancel[frame.callId] = { job.cancel() } } } else -&gt; sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.ERR_UNKNOWN_OP)) } } else -&gt; Unit }</ID>
+    <ID>BlankLineBetweenWhenConditions:Socket.kt:BinarySocketSession$when (op) { is Stream&lt;*, *&gt; -&gt; { val sOp = op as Stream&lt;Any?, Any?&gt; val job = scope.launch { try { val req = sOp.requestBinary!!.decode(frame.body, 0, frame.body.size) sOp.invoke(req).collect { out -&gt; sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ITEM, 0, frame.callId, WsRffiWire.OK, sOp.responseBinary!!.encode(out))) } sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.OK)) } catch (_: Throwable) { sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.ERR_REJECTED)) } finally { synchronized(lock) { activeCancel.remove(frame.callId) } } } synchronized(lock) { activeCancel[frame.callId] = { job.cancel() } } } is ClientStream&lt;*, *&gt; -&gt; { val cOp = op as ClientStream&lt;Any?, Any?&gt; val ch = Buffer&lt;ByteArray&gt;(Buffer.UNLIMITED) synchronized(lock) { inboundStreams[frame.callId] = ch } val job = scope.launch { try { val inFlow = flow { for (b in ch) emit(cOp.requestBinary!!.decode(b, 0, b.size)) } val resp = cOp.invoke(inFlow) sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.OK, cOp.responseBinary!!.encode(resp))) } catch (_: Throwable) { sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.ERR_REJECTED)) } finally { synchronized(lock) { inboundStreams.remove(frame.callId) activeCancel.remove(frame.callId) } } } synchronized(lock) { activeCancel[frame.callId] = { job.cancel() } } } is BidiStream&lt;*, *&gt; -&gt; { val bOp = op as BidiStream&lt;Any?, Any?&gt; val ch = Buffer&lt;ByteArray&gt;(Buffer.UNLIMITED) synchronized(lock) { inboundStreams[frame.callId] = ch } val job = scope.launch { try { val inFlow = flow { for (b in ch) emit(bOp.requestBinary!!.decode(b, 0, b.size)) } bOp.invoke(inFlow).collect { out -&gt; sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ITEM, 0, frame.callId, WsRffiWire.OK, bOp.responseBinary!!.encode(out))) } sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.OK)) } catch (_: Throwable) { sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.ERR_REJECTED)) } finally { synchronized(lock) { inboundStreams.remove(frame.callId) activeCancel.remove(frame.callId) } } } synchronized(lock) { activeCancel[frame.callId] = { job.cancel() } } } else -&gt; sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.ERR_UNKNOWN_OP)) }</ID>
+    <ID>BlankLineBetweenWhenConditions:Socket.kt:SocketLink$when (frame) { is SocketFrame.Deliver -&gt; { val message = json.decodeFromJsonElement(channel.message, frame.message) emit(Envelope(message, Metadata(frame.metadata), channel.keyOf(message))) } is SocketFrame.End -&gt; if (frame.status in 200..299) break else throw failed(frame, channel.id) else -&gt; Unit }</ID>
+    <ID>BlankLineBetweenWhenConditions:SpringContracts.kt:when (val opened = served.open(stream, request.inbound(arrival))) { is Opened.Refused -&gt; opened.outbound.respond().let { response -&gt; arrival.written?.let { TracedResponse(response, it) } ?: response } is Opened.Streaming -&gt; ServerResponse.ok().contentType(MediaType.TEXT_EVENT_STREAM) .bodyAndAwait(opened.elements.serverSentEvents()) }</ID>
+    <ID>CommentCrutch:Socket.kt:// ---- Binary RFFI/1 over WebSocket Transport (16-byte LE header, zero JSON, bit-compatible with @reaktor/ffi WsRffiTransport) ----</ID>
+    <ID>ComplexCondition:HttpTracing.kt:request.attributes.getOrNull(RawHttpTracing) == true || !runCatching { owns(caller) }.getOrDefault(false) || caller != null &amp;&amp; propagated == caller.trace</ID>
+    <ID>ComplexCondition:RouteBinding.kt:bound != null &amp;&amp; descriptor.bare &amp;&amp; (body == null || body is JsonObject)</ID>
+    <ID>ComplexCondition:Served.kt:LocalLink$fastPath || (own != null &amp;&amp; own.isFastHandler &amp;&amp; served.compiledChain().isEmpty)</ID>
+    <ID>ComplexCondition:Served.kt:Served$own.isFastHandler &amp;&amp; compiled.isEmpty &amp;&amp; metadata.isEmpty() &amp;&amp; attributes.isEmpty()</ID>
+    <ID>CyclomaticComplexMethod:ClientDescription.kt:ClientDescription.Companion$fun fromUserAgent: ClientDescription?</ID>
+    <ID>CyclomaticComplexMethod:Compatibility.kt:Compatibility.Companion$fun readable</ID>
+    <ID>CyclomaticComplexMethod:Fleet.kt:FleetReport$fun validated: FleetReport</ID>
+    <ID>CyclomaticComplexMethod:HttpTracing.kt:fun installHttpTracing: () -&gt; Unit</ID>
+    <ID>CyclomaticComplexMethod:Link.kt:Link$private suspend fun &lt;In, R&gt; outgoing: Exchange&lt;In, R&gt;</ID>
+    <ID>CyclomaticComplexMethod:Outcome.kt:internal fun Throwable.reply: Reply</ID>
+    <ID>CyclomaticComplexMethod:Resilience.kt:Retry$override suspend fun &lt;In, R&gt; intercept: R</ID>
+    <ID>CyclomaticComplexMethod:RouteBinding.kt:fun &lt;In&gt; Route.encode: Outgoing</ID>
+    <ID>CyclomaticComplexMethod:RouteBinding.kt:private fun &lt;In&gt; Route.merged: In</ID>
+    <ID>CyclomaticComplexMethod:Socket.kt:BinarySocketSession$@Suppress("UNCHECKED_CAST") suspend fun receiveBinary</ID>
+    <ID>EnumEntryNameCase:Fleet.kt:FleetKind$iOS : FleetKind</ID>
+    <ID>EnumNaming:Fleet.kt:FleetKind$iOS : FleetKind</ID>
+    <ID>EnumWrapping:Fleet.kt:FleetKind</ID>
+    <ID>EnumWrapping:util.kt:Environment</ID>
+    <ID>EnumWrapping:util.kt:HttpMethod</ID>
+    <ID>ExplicitItLambdaMultipleParameters:Interceptor.kt:Interceptors${ index, it -&gt; Installed(it, scope, depth, index) }</ID>
+    <ID>ExplicitItLambdaMultipleParameters:Interceptor.kt:{ index, it -&gt; Installed(it, scope, depth, index) }</ID>
+    <ID>FunctionExpressionBody:BinaryWire.kt:BinarySchemaSerializer${ throw UnsupportedOperationException("Type '$schemaName' uses Wire.Binary (reaktor-struct) and has no JSON KSerializer") }</ID>
+    <ID>FunctionLiteral:ActivityCaptureTest.kt:ActivityCaptureTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:AirportPlaces.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Broker.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Broker.kt:Broker$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:BrokerTest.kt:BrokerTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ClientDescription.kt:ClientDescription$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ClientDescription.kt:ClientDescription.Companion$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ClientDescriptionTest.kt:ClientDescriptionTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ClientHeaders.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:CloudLocator.kt:CloudLocator$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractTest.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractTest.kt:ContractTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractTest.kt:GreeterServer$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractTest.kt:RegistryServer$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Fleet.kt:FleetPlace$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Fleet.kt:FleetReport$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:HttpLink.kt:HttpLink$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:HttpTracing.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:HttpTracingTest.kt:HttpTracingTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Join.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:JoinTest.kt:JoinTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Link.kt:Link$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Operation.kt:Call$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Outcome.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Outcome.kt:Rejected$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:RouteBinding.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:SchemaFingerprintTest.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Served.kt:Served$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Served.kt:Served.Companion$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ServerSentEventsTest.kt:ServerSentEventsTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Service.kt:Service$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Shape.kt:ContractShape.Companion$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Shape.kt:SchemaShape.Companion$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Socket.kt:&lt;no name provided&gt;$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Socket.kt:BinarySocketLink$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Socket.kt:SocketLink$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:SocketTest.kt:SocketTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Spans.kt:Spans$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:SpringContracts.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:SpringContracts.kt:HttpArrival$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:TaggedWireTest.kt:Library$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:TaggedWireTest.kt:LibraryServer$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:TaggedWireTest.kt:TaggedWireTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Trace.kt:ServiceCall.Key$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:TraceCorrelationTest.kt:TraceCorrelationTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:WireTest.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:WireTest.kt:WireTest$&lt;anonymous&gt;</ID>
+    <ID>ImportOrdering:ContractTest.kt:import dev.shibasis.reaktor.service.HttpMethod import dev.shibasis.reaktor.service.ServiceExecutionPhase import dev.shibasis.reaktor.service.SpanBuffer import io.ktor.client.HttpClient import io.ktor.client.engine.mock.MockEngine import io.ktor.client.engine.mock.respond import io.ktor.http.HttpStatusCode import io.ktor.http.content.TextContent import io.ktor.http.headersOf import kotlinx.coroutines.CoroutineScope import kotlinx.coroutines.Dispatchers import kotlinx.coroutines.flow.Flow import kotlinx.coroutines.flow.flow import kotlinx.coroutines.flow.toList import kotlinx.coroutines.test.runTest import kotlinx.coroutines.withContext import kotlinx.serialization.SerialName import kotlinx.serialization.Serializable import kotlinx.serialization.builtins.serializer import kotlinx.serialization.json.Json import kotlin.test.Test import kotlin.test.assertEquals import kotlin.test.assertFalse import kotlin.test.assertFailsWith import kotlin.test.assertNotEquals import kotlin.test.assertNotNull import kotlin.test.assertTrue import kotlin.time.Duration.Companion.milliseconds import kotlin.time.Duration.Companion.seconds</ID>
+    <ID>ImportOrdering:HttpTracingTest.kt:import dev.shibasis.reaktor.io.network.HttpObservation import dev.shibasis.reaktor.service.contract.HttpLink import dev.shibasis.reaktor.service.contract.Spans import dev.shibasis.reaktor.io.network.middleware import dev.shibasis.reaktor.service.contract.over import io.ktor.client.HttpClient import io.ktor.client.engine.mock.MockEngine import io.ktor.client.engine.mock.respond import io.ktor.client.request.get import io.ktor.client.request.post import io.ktor.client.request.setBody import io.ktor.client.statement.bodyAsText import io.ktor.http.ContentType import io.ktor.http.HttpStatusCode import io.ktor.http.content.OutgoingContent import io.ktor.http.contentType import io.ktor.http.headersOf import kotlinx.atomicfu.locks.SynchronizedObject import kotlinx.atomicfu.locks.synchronized import kotlinx.coroutines.CancellationException import kotlinx.coroutines.Dispatchers import kotlinx.coroutines.async import kotlinx.coroutines.awaitAll import kotlinx.coroutines.currentCoroutineContext import kotlinx.coroutines.delay import kotlinx.coroutines.test.runTest import kotlinx.coroutines.withContext import kotlinx.serialization.Serializable import kotlinx.serialization.encodeToString import kotlinx.serialization.json.Json import kotlin.test.Test import kotlin.test.assertContentEquals import kotlin.test.assertEquals import kotlin.test.assertFalse import kotlin.test.assertNotNull import kotlin.test.assertNotEquals import kotlin.test.assertNull import kotlin.test.assertSame import kotlin.test.assertTrue import kotlin.time.TimeSource import dev.shibasis.reaktor.service.contract.Service</ID>
+    <ID>ImportOrdering:Join.kt:import kotlinx.coroutines.CancellationException import kotlinx.coroutines.async import kotlinx.coroutines.channels.Channel as Buffer import kotlinx.coroutines.coroutineScope import kotlinx.coroutines.flow.Flow import kotlinx.coroutines.flow.channelFlow import kotlinx.coroutines.launch import kotlinx.coroutines.sync.Mutex import kotlinx.coroutines.sync.withLock import kotlin.time.Clock import kotlin.time.Duration import kotlin.time.Instant</ID>
+    <ID>ImportOrdering:Operation.kt:import kotlinx.serialization.KSerializer import kotlinx.serialization.Serializable import kotlinx.serialization.descriptors.SerialDescriptor import kotlinx.serialization.descriptors.StructureKind import kotlinx.serialization.descriptors.PolymorphicKind import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:Resources.kt:import kotlin.coroutines.AbstractCoroutineContextElement import kotlin.coroutines.CoroutineContext import kotlinx.coroutines.currentCoroutineContext</ID>
+    <ID>ImportOrdering:SchemaFingerprintTest.kt:import kotlinx.serialization.ExperimentalSerializationApi import kotlinx.serialization.InternalSerializationApi import kotlinx.serialization.PolymorphicSerializer import kotlinx.serialization.SealedSerializationApi import kotlinx.serialization.builtins.* import kotlinx.serialization.descriptors.* import kotlin.test.Test import kotlin.test.assertEquals</ID>
+    <ID>ImportOrdering:SpringContracts.kt:import dev.shibasis.reaktor.service.HttpMethod import dev.shibasis.reaktor.service.Request import io.netty.handler.codec.http.DefaultFullHttpResponse import io.netty.handler.codec.http.HttpResponseStatus import io.netty.handler.codec.http.HttpVersion import kotlinx.coroutines.delay import kotlinx.coroutines.flow.Flow import kotlinx.coroutines.flow.channelFlow import kotlinx.coroutines.launch import kotlinx.coroutines.reactor.awaitSingleOrNull import kotlinx.coroutines.reactor.mono import org.springframework.http.HttpStatusCode import org.springframework.http.MediaType import org.springframework.http.codec.ServerSentEvent import org.springframework.http.server.reactive.ReactorHttpHandlerAdapter import org.springframework.http.server.reactive.ServerHttpResponseDecorator import org.springframework.web.reactive.function.server.RequestPredicate import org.springframework.web.reactive.function.server.RequestPredicates import org.springframework.web.reactive.function.server.RouterFunction import org.springframework.web.reactive.function.server.RouterFunctions import org.springframework.web.reactive.function.server.ServerRequest import org.springframework.web.reactive.function.server.ServerResponse import org.springframework.web.reactive.function.server.bodyAndAwait import org.springframework.web.reactive.function.server.bodyValueAndAwait import org.springframework.web.reactive.function.server.buildAndAwait import org.springframework.web.server.ServerWebExchange import reactor.core.publisher.Mono import reactor.netty.DisposableServer import reactor.netty.NettyPipeline import reactor.netty.http.server.HttpServerResponse import reactor.netty.http.server.HttpServer</ID>
+    <ID>ImportOrdering:TraceCorrelationTest.kt:import dev.shibasis.reaktor.service.contract.Metadata import dev.shibasis.reaktor.service.contract.Spans import kotlinx.coroutines.async import kotlinx.coroutines.awaitAll import kotlinx.coroutines.delay import kotlinx.coroutines.test.runTest import kotlinx.serialization.Serializable import kotlinx.serialization.json.Json import kotlinx.serialization.json.JsonObject import kotlinx.serialization.json.decodeFromJsonElement import kotlinx.serialization.json.encodeToJsonElement import kotlin.test.Test import kotlin.test.assertEquals import kotlin.test.assertNull import dev.shibasis.reaktor.service.contract.Service import dev.shibasis.reaktor.service.contract.Served</ID>
+    <ID>ImportOrdering:util.kt:import io.ktor.http.HttpMethod as KtorMethod import kotlin.js.JsExport</ID>
+    <ID>Indentation:Outcome.kt: </ID>
+    <ID>Indentation:RouteBinding.kt: </ID>
+    <ID>LongMethod:HttpTracing.kt:fun installHttpTracing: () -&gt; Unit</ID>
+    <ID>LongMethod:HttpTracingTest.kt:HttpTracingTest$@Test fun simultaneousOwnersWithIdenticalResourcesKeepTheirOwnCallsAndLeaveUnrelatedCallsUntouched</ID>
+    <ID>LongMethod:Socket.kt:BinarySocketSession$@Suppress("UNCHECKED_CAST") suspend fun receiveBinary</ID>
+    <ID>LoopWithTooManyJumpStatements:HttpTracing.kt:for</ID>
+    <ID>MaxLineLength:Activity.kt:val attributes = CallAttributes.ambient() + parent?.attributes.orEmpty() + context[CallAttributes]?.values.orEmpty() + identity</ID>
+    <ID>MaxLineLength:ActivityCapture.kt:ActivityCaptureKey</ID>
+    <ID>MaxLineLength:ActivityCaptureTest.kt:ActivityCaptureTest.&lt;no name provided&gt;$override suspend</ID>
+    <ID>MaxLineLength:ActivityDecisionsTest.kt:ActivityDecisionsTest$activity</ID>
+    <ID>MaxLineLength:AirportPlaces.kt:AirportPlaces$http.send(HttpRequest.newBuilder(source).timeout(Duration.ofSeconds(60)).GET().build(), HttpResponse.BodyHandlers.ofByteArray())</ID>
+    <ID>MaxLineLength:AirportPlaces.kt:AirportPlaces$private fun fresh</ID>
+    <ID>MaxLineLength:AirportPlaces.kt:AirportPlaces$private val http: HttpClient = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(5)).followRedirects(HttpClient.Redirect.NORMAL).build()</ID>
+    <ID>MaxLineLength:AirportPlaces.kt:AirportPlaces$return</ID>
+    <ID>MaxLineLength:AirportPlaces.kt:val longitude = row.at("longitude_deg").toDoubleOrNull()?.takeIf { it in -180.0..180.0 } ?: return@mapNotNull null</ID>
+    <ID>MaxLineLength:AirportPlaces.kt:val needed = listOf("type", "latitude_deg", "longitude_deg", "iso_country", "municipality", "scheduled_service", "iata_code")</ID>
+    <ID>MaxLineLength:AirportPlaces.kt:val rank = Sizes.indexOf(row.at("type")).let { if (it &lt; 0) Sizes.size else it } * 2 + if (row.at("scheduled_service") == "yes") 0 else 1</ID>
+    <ID>MaxLineLength:AirportPlacesTest.kt:AirportPlacesTest$assertEquals(FleetPlace(country = "IN", city = "Mumbai", latitude = 19.0887, longitude = 72.8679), places["BOM"])</ID>
+    <ID>MaxLineLength:BinaryWire.kt:BinarySchemaSerializer$throw UnsupportedOperationException("Type '$schemaName' uses Wire.Binary (reaktor-struct) and has no JSON KSerializer")</ID>
+    <ID>MaxLineLength:BinaryWire.kt:DirectCallHandle$private val rawInvoker: ((req: ByteArray, reqOff: Int, reqLen: Int, respDst: ByteArray, respOff: Int) -&gt; Int)? = null</ID>
+    <ID>MaxLineLength:Broker.kt:Broker$Logger.w(letter.failure) { "${channel.id} gave up on a message for ${letter.subscriber} after ${letter.envelope.attempt} attempts" }</ID>
+    <ID>MaxLineLength:Broker.kt:Broker$else</ID>
+    <ID>MaxLineLength:Broker.kt:Broker$fun chain: List&lt;Installed&gt;</ID>
+    <ID>MaxLineLength:Broker.kt:Broker$if</ID>
+    <ID>MaxLineLength:Broker.kt:Broker$listOf(scope.launch { for (envelope in intake) partitions[partition(envelope.key, workers)].send(envelope) })</ID>
+    <ID>MaxLineLength:Broker.kt:Broker$private suspend</ID>
+    <ID>MaxLineLength:Broker.kt:Broker$val attributes = identity() + inbound + (session?.let { mapOf(ServiceCall.SessionAttribute to it) } ?: emptyMap())</ID>
+    <ID>MaxLineLength:Broker.kt:Broker$val final = failure is Rejected || channel.delivery == Delivery.AtMostOnce || envelope.attempt &gt;= channel.maxAttempts</ID>
+    <ID>MaxLineLength:Broker.kt:Subscription$class</ID>
+    <ID>MaxLineLength:Broker.kt:val metadata = Metadata(sealed?.get("metadata")?.jsonObject?.mapValues { (it.value as? JsonPrimitive)?.contentOrNull.orEmpty() }.orEmpty())</ID>
+    <ID>MaxLineLength:Broker.kt:val sealed = (body as? JsonObject)?.takeIf { (it[EnvelopeField] as? JsonPrimitive)?.contentOrNull == EnvelopeVersion }</ID>
+    <ID>MaxLineLength:BrokerTest.kt:BrokerTest$done.groupBy { it.owner }.values.forEach { chores -&gt; assertEquals(chores.map { it.id }.sorted(), chores.map { it.id }) }</ID>
+    <ID>MaxLineLength:ClientDescription.kt:ClientDescription$.</ID>
+    <ID>MaxLineLength:ClientDescription.kt:ClientDescription.Companion$"Android" in agent -&gt; Regex("""Android (\d+)""").find(agent)?.let { "Android ${it.groupValues[1]}" } ?: "Android"</ID>
+    <ID>MaxLineLength:ClientDescription.kt:ClientDescription.Companion$"Chrome" to Regex("""(?:Chrome|CriOS)/(\d+)""")</ID>
+    <ID>MaxLineLength:ClientDescription.kt:ClientDescription.Companion$"iPhone" in agent || "iPad" in agent -&gt; Regex("""OS (\d+)_(\d+)""").find(agent)?.let { "iOS ${it.groupValues[1]}.${it.groupValues[2]}" } ?: "iOS"</ID>
+    <ID>MaxLineLength:ClientDescription.kt:ClientDescription.Companion$private</ID>
+    <ID>MaxLineLength:ClientDescription.kt:ClientDescription.Companion$return ClientDescription(platform, pick("app", seen?.app), pick("os", seen?.os), pick("device", seen?.device))</ID>
+    <ID>MaxLineLength:ClientDescription.kt:ClientDescription.Companion$val</ID>
+    <ID>MaxLineLength:ClientDescription.kt:ClientDescription.Companion$val browser = Browsers.firstNotNullOfOrNull { (name, pattern) -&gt; pattern.find(agent)?.let { "$name ${it.groupValues[1]}" } }.orEmpty()</ID>
+    <ID>MaxLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36"</ID>
+    <ID>MaxLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"</ID>
+    <ID>MaxLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"</ID>
+    <ID>MaxLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$"Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"</ID>
+    <ID>MaxLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$assertEquals(ClientDescription("ios", "45", "iOS 18"), ClientDescription.fromUserAgent("BestBuds/45 CFNetwork/1568.200.51 Darwin/24.1.0"))</ID>
+    <ID>MaxLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$assertEquals(ClientDescription("ios", "45", "iOS 18", "iPhone16,2"), ClientDescription.parse("platform=ios; device=iPhone16,2&lt;&gt;", "BestBuds/45 CFNetwork/1568.200.51 Darwin/24.1.0"))</ID>
+    <ID>MaxLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$assertEquals(ClientDescription("ios", "52", "iOS 26"), ClientDescription.fromUserAgent("BestBuds/52 CFNetwork/3826.400.110 Darwin/25.0.0"))</ID>
+    <ID>MaxLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$listOf("Cloudflare-Workers", "k6/0.49.0 (https://k6.io/)", "Ktor client", "").forEach { assertNull(ClientDescription.fromUserAgent(it)) }</ID>
+    <ID>MaxLineLength:ClientHeaders.kt:origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port</ID>
+    <ID>MaxLineLength:ClientHeaders.kt:runCatching { description().header() }.getOrNull()?.takeIf(String::isNotEmpty)?.let { request.headers.append(ClientDescription.Header, it) }</ID>
+    <ID>MaxLineLength:CloudLocator.kt:CloudLocator$cluster &amp;&amp; (host.isNotEmpty() &amp;&amp; '.' !in host || host.endsWith(".svc") || host.endsWith(".svc.cluster.local"))</ID>
+    <ID>MaxLineLength:CloudLocator.kt:CloudLocator$host.endsWith(".googleapis.com") -&gt; FleetPlace(provider = "GCP", region = "global", locatedBy = listOf(PlaceSource.Endpoint))</ID>
+    <ID>MaxLineLength:CloudLocator.kt:CloudLocator$return</ID>
+    <ID>MaxLineLength:CloudLocator.kt:CloudLocator$return FleetPlace(provider = "GCP", region = zone.substringBeforeLast('-'), zone = zone, locatedBy = listOf(PlaceSource.Metadata))</ID>
+    <ID>MaxLineLength:CloudLocator.kt:CloudLocator$val place = egress?.let(::text)?.let { runCatching { json.decodeFromString(FleetPlace.serializer(), it) }.getOrNull() } ?: return FleetPlace()</ID>
+    <ID>MaxLineLength:CloudLocator.kt:CloudLocator$val request = HttpRequest.newBuilder(uri).timeout(Duration.ofSeconds(3)).GET().apply { headers.forEach { (name, value) -&gt; header(name, value) } }.build()</ID>
+    <ID>MaxLineLength:CloudLocatorTest.kt:CloudLocatorTest$assertEquals(FleetPlace("GCP", "asia-south1", "asia-south1-a", "", "IN", "Mumbai", 19.07, 72.88, listOf(PlaceSource.Metadata, PlaceSource.Egress)), place)</ID>
+    <ID>MaxLineLength:CloudLocatorTest.kt:CloudLocatorTest$assertEquals(observer.copy(zone = "", locatedBy = listOf(PlaceSource.Cluster)), inCluster.reached(URI("bolt://memgraph.reaktor.svc.cluster.local:7687"), observer))</ID>
+    <ID>MaxLineLength:CloudLocatorTest.kt:CloudLocatorTest$assertEquals(observer.copy(zone = "", locatedBy = listOf(PlaceSource.Cluster)), inCluster.reached(URI("http://clickhouse:8123"), observer))</ID>
+    <ID>MaxLineLength:CloudLocatorTest.kt:CloudLocatorTest$val body = """{"country":"IN","city":"Mumbai","latitude":19.07,"longitude":72.88,"colo":"BOM","located_by":["Egress"]}""".toByteArray()</ID>
+    <ID>MaxLineLength:CloudLocatorTest.kt:CloudLocatorTest$val observer = FleetPlace("GCP", "asia-south1", "asia-south1-a", "", "IN", "Mumbai", 19.07, 72.88, listOf(PlaceSource.Metadata))</ID>
+    <ID>MaxLineLength:Compatibility.kt:Compatibility.Companion$if (wanted.family != offered.family) issues += "${wanted.id}: a ${wanted.family} on the client and a ${offered.family} on the server"</ID>
+    <ID>MaxLineLength:Compatibility.kt:Compatibility.Companion$if (wanted.family != offered.family) issues += "${wanted.name}: the client expects a ${wanted.family}, the server offers a ${offered.family}"</ID>
+    <ID>MaxLineLength:Compatibility.kt:Compatibility.Companion$if (writer.nullable &amp;&amp; !reader.nullable) issues += "$at: the writer may send null where the reader needs a value"</ID>
+    <ID>MaxLineLength:Compatibility.kt:Compatibility.Companion$issues += "${wanted.name}: the client sends ${wanted.method} ${wanted.route}, the server listens on ${offered.method} ${offered.route}"</ID>
+    <ID>MaxLineLength:Compatibility.kt:Compatibility.Companion$reader.kind == "enum" &amp;&amp; writer.kind == "string" -&gt; issues += "$at: free text arrives where ${reader.name} expects one of ${reader.values}"</ID>
+    <ID>MaxLineLength:Compatibility.kt:Compatibility.Companion$reader.kind == "ref" || writer.kind == "ref" -&gt; if (reader.name != writer.name) issues += "$at: ${writer.name} is read as ${reader.name}"</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$Compatibility.readable(SchemaShape.of(Mood.serializer().descriptor), SchemaShape.of(MoodV2.serializer().descriptor), "mood", issues)</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$Compatibility.readable(SchemaShape.of(ProfileV1.serializer().descriptor), SchemaShape.of(ProfileV2.serializer().descriptor), "profile", issues)</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$Compatibility.readable(SchemaShape.of(ProfileV2.serializer().descriptor), SchemaShape.of(ProfileV1.serializer().descriptor), "profile", issues)</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$Compatibility.readable(SchemaShape.of(ProfileV3.serializer().descriptor), SchemaShape.of(ProfileV1.serializer().descriptor), "profile", issues)</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$Inbound(pathParams = mapOf("name" to "Ada Lovelace"), query = mapOf("excited" to listOf("true"), "tags" to listOf("math", "engines")))</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$assertEquals(Compatibility(Verdict.Incompatible, issues.getValue("greet")), Compatibility.between(client, server))</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$assertEquals(Compatibility(Verdict.Incompatible, issues.getValue("health")), Compatibility.between(client, server))</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$assertEquals(Mood.Happy, Registry().mood.binding.decode(Mood.serializer(), Inbound(pathParams = mapOf("mood" to "Happy"))))</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$assertEquals(listOf("profile.age: required by the reader, never written", "mood: test.Mood cannot read [Sad]"), issues)</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$assertEquals(mapOf("guest" to "Bob Smith"), Greeter().sign.binding.match(HttpMethod.POST, "/guests/Bob%20Smith"))</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$for</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$val client = base.copy(fingerprint = "client", operations = listOf(heartbeat.copy(route = "/wrong-route"), heartbeat))</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$val heartbeat = base.operations.first().copy(name = "heartbeat", method = "POST", route = "/reaktor.presence/heartbeat")</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$val issues = listOf("heartbeat: the client sends POST /wrong-route, the server listens on POST /reaktor.presence/heartbeat")</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$val keyed = HttpLink("https://greeter.test", loopback(served) { _, hit -&gt; attempts = hit; if (hit == 1) 504 else null }, retry = quick())</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$val served = Served(GreeterServer()).intercept(Recording("security", Position.Security, setOf(Side.Server), seen))</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$val server = client.copy(fingerprint = "missing-health", operations = client.operations.filterNot { it.name == "health" })</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest$val unsafe = HttpLink("https://greeter.test", loopback(served) { _, hit -&gt; attempts = hit; 504 }, retry = quick())</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest.&lt;no name provided&gt;$override suspend fun &lt;In, R&gt; intercept: R</ID>
+    <ID>MaxLineLength:ContractTest.kt:ContractTest.&lt;no name provided&gt;$}</ID>
+    <ID>MaxLineLength:ContractTest.kt:GreeterServer$Greeted("Hello, ${request.name}" + (if (request.excited) "!" else "") + request.tags.joinToString("") { " #$it" })</ID>
+    <ID>MaxLineLength:ContractTest.kt:RegistryServer$override val find = super.find.handle { guest -&gt; if (guest == "nobody") reject(404, "No such guest") else Greeted(guest) }</ID>
+    <ID>MaxLineLength:ContractTest.kt:answer(method, hits)?.let { return@MockEngine respond("""{"error":"injected"}""", HttpStatusCode.fromValue(it)) }</ID>
+    <ID>MaxLineLength:ContractTest.kt:private fun realTime</ID>
+    <ID>MaxLineLength:ContractTest.kt:respond(outbound.body, HttpStatusCode.fromValue(outbound.status), headersOf(*outbound.headers.map { it.key to listOf(it.value) }.toTypedArray()))</ID>
+    <ID>MaxLineLength:Exchange.kt:Exchange$val effect: Effect get() = activityEffect ?: operation?.effect ?: if (family == Family.Deliver) Effect.ProductionReversibleWrite else Effect.UnknownRemoteEffect</ID>
+    <ID>MaxLineLength:Exchange.kt:Side$val phase: ServiceExecutionPhase get() = if (this == Client) ServiceExecutionPhase.CLIENT else ServiceExecutionPhase.SERVER</ID>
+    <ID>MaxLineLength:Exchange.kt:suspend fun exchange: Exchange&lt;*, *&gt;</ID>
+    <ID>MaxLineLength:Fleet.kt:FleetKind$Worker</ID>
+    <ID>MaxLineLength:Fleet.kt:FleetPlace$return</ID>
+    <ID>MaxLineLength:Fleet.kt:FleetReport$"${name}_p50_ms" to percentile(0.5)</ID>
+    <ID>MaxLineLength:Fleet.kt:FleetReport$country = place.country</ID>
+    <ID>MaxLineLength:Fleet.kt:FleetReport$fun</ID>
+    <ID>MaxLineLength:Fleet.kt:FleetReport$require((latitude == null) == (longitude == null) &amp;&amp; (latitude ?: 0.0) in -90.0..90.0 &amp;&amp; (longitude ?: 0.0) in -180.0..180.0)</ID>
+    <ID>MaxLineLength:Fleet.kt:FleetReport$require(listOf(instance, environment, build, provider, region, zone).all { it.length &lt;= 128 &amp;&amp; it.matches(Text) })</ID>
+    <ID>MaxLineLength:Fleet.kt:FleetReport$require(timings.size &lt;= 16 &amp;&amp; timings.all { (key, value) -&gt; key.matches(Timing) &amp;&amp; value.isFinite() &amp;&amp; value &gt;= 0 })</ID>
+    <ID>MaxLineLength:Fleet.kt:FleetReport$require(user.length &lt;= 128 &amp;&amp; user.matches(Text) &amp;&amp; listOf(device, os).all { it.length &lt;= 64 &amp;&amp; it.all(ClientDescription::allowed) })</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$"colo"</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$assertEquals</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$assertEquals(FleetPlace("GCP", "asia-south1", "asia-south1-a", "", "IN", "Mumbai", 19.07, 72.88, listOf(PlaceSource.Metadata, PlaceSource.Egress)), place)</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$assertEquals(LocationGranularity.City, phone.copy(city = "Mumbai", latitude = 19.07, longitude = 72.88, locatedBy = listOf(PlaceSource.Intake)).place.granularity)</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$assertEquals(LocationGranularity.Postal, phone.copy(city = "Mumbai", latitude = 19.07, longitude = 72.88, locatedBy = listOf(PlaceSource.Intake, PlaceSource.Postal)).place.granularity)</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$assertEquals(LocationGranularity.Street, phone.copy(latitude = 19.07, longitude = 72.88, locatedBy = listOf(PlaceSource.Device)).place.granularity)</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$assertEquals(mapOf("request_p50_ms" to 51.0, "request_p95_ms" to 95.0, "request_max_ms" to 100.0), measured.timings)</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$latitude = 12.9716</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$listOf</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$phone.copy(city = "Mumbai", latitude = 19.07, longitude = 72.88, locatedBy = listOf(PlaceSource.Device)).validated()</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$phone.copy(city = "Mumbai", latitude = 19.07, longitude = 72.88, locatedBy = listOf(PlaceSource.Intake)).validated()</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$phone.copy(city = "Mumbai", latitude = 19.07, longitude = 72.88, locatedBy = listOf(PlaceSource.Intake, PlaceSource.Postal)).validated()</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$val</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$val egress = FleetPlace(country = "IN", city = "Mumbai", latitude = 19.07, longitude = 72.88, locatedBy = listOf(PlaceSource.Egress))</ID>
+    <ID>MaxLineLength:FleetReportTest.kt:FleetReportTest$val metadata = FleetPlace(provider = "GCP", region = "asia-south1", zone = "asia-south1-a", locatedBy = listOf(PlaceSource.Metadata))</ID>
+    <ID>MaxLineLength:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$ServiceCall.PortAttribute to "services"</ID>
+    <ID>MaxLineLength:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$val</ID>
+    <ID>MaxLineLength:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$withContext(ServiceCall(TraceContext.root(), null, metadata + (ServiceCall.NodeAttribute to "private?token=secret"))) { client.get("https://example.invalid") }</ID>
+    <ID>MaxLineLength:HttpLink.kt:HttpLink$failure.answer = (carried.getOrNull() as? Response)?.also { it.applyTransportMetadata(headers, StatusCode(status)) }</ID>
+    <ID>MaxLineLength:HttpLink.kt:HttpLink$throw ContractDrift("${operation.id} answered $status in a shape this client cannot read", status, unreadable)</ID>
+    <ID>MaxLineLength:HttpLink.kt:HttpLink$throw OutcomeUnknown("The call to ${operation.id} broke off: ${lost.message ?: lost::class.simpleName}", 504, lost)</ID>
+    <ID>MaxLineLength:HttpLink.kt:HttpLink$val failure = failureOf(status, runCatching { json.parseToJsonElement(body) }.getOrNull(), operation.id, retryAfter(response.headers[Metadata.RetryAfter]))</ID>
+    <ID>MaxLineLength:HttpTracing.kt:activation = (caller?.attributes?.get(ServiceCall.ActivationAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty()</ID>
+    <ID>MaxLineLength:HttpTracing.kt:edge = (caller?.attributes?.get(ServiceCall.EdgeAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty()</ID>
+    <ID>MaxLineLength:HttpTracing.kt:for</ID>
+    <ID>MaxLineLength:HttpTracing.kt:fun</ID>
+    <ID>MaxLineLength:HttpTracing.kt:node = (caller?.attributes?.get(ServiceCall.NodeAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty()</ID>
+    <ID>MaxLineLength:HttpTracing.kt:origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port</ID>
+    <ID>MaxLineLength:HttpTracing.kt:port = (caller?.attributes?.get(ServiceCall.PortAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty()</ID>
+    <ID>MaxLineLength:HttpTracing.kt:val call = ServiceCall(parent?.child() ?: TraceContext.root(), parent?.spanId, caller?.attributes.orEmpty() + metadata)</ID>
+    <ID>MaxLineLength:HttpTracing.kt:val method = request.method.value.uppercase().takeIf { it in listOf("GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS") } ?: "HTTP"</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$assertEquals(1, observed.count { TraceContext.parse(it.first)?.spanId == span.spanId &amp;&amp; it.second == "reaktor-session=session-$index" })</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$for</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$for (privateValue in listOf("private-object", "secret", "private response", "https://")) assertFalse(privateValue in encoded)</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$val client = HttpClient(MockEngine { request -&gt; trace = request.headers[TraceContext.Header]; respond("ok") }) { middleware() }</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$val client = HttpClient(MockEngine { respond("{}", headers = headersOf("Content-Type", "application/json")) }) { middleware() }</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$val firstCall = ServiceCall(firstParent, null, resources + (ownerKey to "owner-first") + ("private" to "private-value"))</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$val remove = installHttpTracing("test-client", SpanSink { error("private sink failure") }, { true }, origins) { resources }</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$val remove = installHttpTracing("test-client", spans, { true }, origins) { resources + (ServiceCall.GraphAttribute to "b".repeat(64)) }</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$val secondCall = ServiceCall(secondParent, null, resources + (ownerKey to "owner-second") + ("private" to "private-value"))</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$val service = Typed() over HttpLink("https://example.invalid", client).intercept(Spans("test-client", spans) { resources })</ID>
+    <ID>MaxLineLength:HttpTracingTest.kt:HttpTracingTest$withContext(secondCall) { withContext(Dispatchers.Default) { client.get("https://example.invalid/owned") } }</ID>
+    <ID>MaxLineLength:Join.kt:launch { other.collect { value -&gt; lock.withLock { join.right(right.key(value), right.time(value), value) }.forEach { send(it) } } }</ID>
+    <ID>MaxLineLength:Join.kt:launch { this@joinWithin.collect { value -&gt; lock.withLock { join.left(left.key(value), left.time(value), value) }.forEach { send(it) } } }</ID>
+    <ID>MaxLineLength:JoinTest.kt:JoinTest$val</ID>
+    <ID>MaxLineLength:JoinTest.kt:JoinTest$val join = TemporalJoin&lt;String, Order, Payment, String&gt;(within = 10.seconds, lateness = 5.seconds) { order, payment -&gt; "${order.id}:${payment.amount}" }</ID>
+    <ID>MaxLineLength:Link.kt:Link$(attributes[ServiceCall.SessionAttribute] as? String)?.takeIf { SessionValue.matches(it) }?.let { this[Metadata.Baggage] = "reaktor-session=$it" }</ID>
+    <ID>MaxLineLength:Link.kt:Link$Logger.w { "Service deadline missed operation=${exchange.subject} attempt=${exchange.attempt} queue_ms=${queueTime.inWholeMilliseconds} run_ms=${runTime.inWholeMilliseconds}" }</ID>
+    <ID>MaxLineLength:Link.kt:Link$throw OutcomeUnknown("No answer for ${current.subject} within the deadline", cause = Unanswered(remaining))</ID>
+    <ID>MaxLineLength:Link.kt:Link$throw UnsupportedOperationException("$transport links do not support synchronous F0 callSync for ${operation.id}")</ID>
+    <ID>MaxLineLength:Link.kt:Link$val attributes = CallAttributes.ambient() + caller?.attributes.orEmpty() + context[CallAttributes]?.values.orEmpty() + identity()</ID>
+    <ID>MaxLineLength:Link.kt:Link$val deadline = if (family == Family.Stream) null else listOfNotNull(inherited, Clock.System.now() + (own ?: deadline)).min()</ID>
+    <ID>MaxLineLength:Operation.kt:Call$Call(service, name, request, response, route, effect, idempotency, deadline, status, block, summary, requestBinary, responseBinary, null, fast)</ID>
+    <ID>MaxLineLength:Operation.kt:Call$Call(service, name, request, response, route, effect, idempotency, deadline, status, { block(it) }, summary, requestBinary, responseBinary, block, true)</ID>
+    <ID>MaxLineLength:Operation.kt:Stream$Stream(service, name, request, response, route, effect, null, summary, opening = block, requestBinary = requestBinary, responseBinary = responseBinary, deltaSync = deltaSync)</ID>
+    <ID>MaxLineLength:Operation.kt:Stream$internal</ID>
+    <ID>MaxLineLength:Outcome.kt:Rejected$inline fun &lt;reified P&gt; problemAs: P?</ID>
+    <ID>MaxLineLength:Outcome.kt:is HttpFailure</ID>
+    <ID>MaxLineLength:Outcome.kt:throw Rejected(status, message, kSerializer&lt;P&gt;().let { json.encodeToJsonElement(it, problem).tagged(it.descriptor) })</ID>
+    <ID>MaxLineLength:Request.kt:Request.Companion$*</ID>
+    <ID>MaxLineLength:Resilience.kt:Retry$val safe = (failure is Unavailable &amp;&amp; failure.status != 501) || (failure is OutcomeUnknown &amp;&amp; exchange.retriable)</ID>
+    <ID>MaxLineLength:RouteBinding.kt:PrimitiveKind.FLOAT, PrimitiveKind.DOUBLE -&gt; value.toDoubleOrNull()?.let(::JsonPrimitive) ?: JsonPrimitive(value)</ID>
+    <ID>MaxLineLength:RouteBinding.kt:fun</ID>
+    <ID>MaxLineLength:RouteBinding.kt:if</ID>
+    <ID>MaxLineLength:RouteBinding.kt:if (bound != null &amp;&amp; descriptor.bare &amp;&amp; (body == null || body is JsonObject)) return decoder.decodeFromJsonElement(serializer, scalar(bound, descriptor))</ID>
+    <ID>MaxLineLength:RouteBinding.kt:is JsonArray</ID>
+    <ID>MaxLineLength:RouteBinding.kt:private</ID>
+    <ID>MaxLineLength:RouteBinding.kt:private val HttpMethod.carriesBody: Boolean get() = this == HttpMethod.POST || this == HttpMethod.PUT || this == HttpMethod.PATCH</ID>
+    <ID>MaxLineLength:RouteBinding.kt:val carried = runCatching { decoder.decodeFromString(serializer, text ?: "{}") }.getOrNull()?.takeIf { it is Request }</ID>
+    <ID>MaxLineLength:RouteBinding.kt:val fields = tree as? JsonObject ?: if (bare) JsonObject(mapOf(parameters.single() to tree)) else JsonObject(emptyMap())</ID>
+    <ID>MaxLineLength:RouteBinding.kt:val value = fields[name]?.scalar() ?: throw IllegalArgumentException("Route $method $path needs '$name', which ${serializer.descriptor.serialName} does not carry as a value")</ID>
+    <ID>MaxLineLength:SchemaFingerprintTest.kt:"enum" to buildSerialDescriptor("Direction", SerialKind.ENUM) { element("NORTH", text); element("SOUTH", text) }</ID>
+    <ID>MaxLineLength:SchemaFingerprintTest.kt:"object" to buildSerialDescriptor("Singleton", StructureKind.OBJECT) { element("value", text, isOptional = true) }</ID>
+    <ID>MaxLineLength:Served.kt:LocalLink$throw UnsupportedOperationException("Cannot invoke callSync on ${operation.id} with active interceptors or ambient attributes")</ID>
+    <ID>MaxLineLength:Served.kt:Served$?:</ID>
+    <ID>MaxLineLength:Served.kt:Served$Outbound(worded.status, worded.headers() + (ContentType to Json), json.encodeToString(JsonElement.serializer(), worded.body))</ID>
+    <ID>MaxLineLength:Served.kt:Served$private</ID>
+    <ID>MaxLineLength:Served.kt:Served$return handle(call, Inbound(inbound.pathParams + parameters, inbound.query, inbound.headers, inbound.body, inbound.attributes))</ID>
+    <ID>MaxLineLength:Served.kt:Served$throw UnsupportedOperationException("Cannot invoke callSync on ${operation.id} while interceptors are active")</ID>
+    <ID>MaxLineLength:Served.kt:Served$val (call, parameters) = find(method, path) ?: return failure(404, "${service.id} has no route for $method $path")</ID>
+    <ID>MaxLineLength:Served.kt:Served$val exchange = incoming&lt;Any?, Flow&lt;Any?&gt;&gt;(Family.Stream, own, request, Metadata(inbound.headers), inbound.attributes)</ID>
+    <ID>MaxLineLength:Served.kt:Served.Companion$Outbound(status, mapOf(ContentType to Json), json.encodeToString(JsonElement.serializer(), Reply.of(status, message, problem).body))</ID>
+    <ID>MaxLineLength:Served.kt:Served.Companion$return if (carried.keys.any { it.equals(ContentType, ignoreCase = true) }) carried else carried + (ContentType to Json)</ID>
+    <ID>MaxLineLength:ServerSentEventsTest.kt:ServerSentEventsTest$val events = withTimeout(5_000) { flow&lt;String&gt; { awaitCancellation() }.serverSentEvents(keepAliveMillis = 20).take(3).toList() }</ID>
+    <ID>MaxLineLength:Service.kt:Service$)</ID>
+    <ID>MaxLineLength:Service.kt:Service$?:</ID>
+    <ID>MaxLineLength:Service.kt:Service$BidiStream(service, named, reqElement, respElement, route, effect, null, summary, reqElementCodec, respElementCodec)</ID>
+    <ID>MaxLineLength:Service.kt:Service$Call(service, named, request, response, route, effect, idempotency, deadline, status, null, summary, requestCodec, responseCodec)</ID>
+    <ID>MaxLineLength:Service.kt:Service$Stream(service, named, request, element, route, effect, null, summary, null, requestCodec, elementCodec, deltaSync = false)</ID>
+    <ID>MaxLineLength:Service.kt:Service$Stream(service, named, request, element, route, effect, null, summary, null, requestCodec, elementCodec, deltaSync = true)</ID>
+    <ID>MaxLineLength:Service.kt:Service$protected</ID>
+    <ID>MaxLineLength:Service.kt:Service$protected fun &lt;In, Out&gt; Call&lt;In, Out&gt;.handle: Call&lt;In, Out&gt;</ID>
+    <ID>MaxLineLength:Service.kt:Service$require(declaredChannels.none { it.id == channel.id }) { "Service '$id' declares channel '${channel.id}' twice" }</ID>
+    <ID>MaxLineLength:Service.kt:Service$return Declares(name) { service, named -&gt; BidiStream(service, named, reqElement, respElement, route, effect, null, summary) }</ID>
+    <ID>MaxLineLength:Service.kt:Service$return Declares(name) { service, named -&gt; Call(service, named, request, response, route, effect, idempotency, deadline, status, null, summary) }</ID>
+    <ID>MaxLineLength:Service.kt:Service$return Declares(name) { service, named -&gt; ClientStream(service, named, element, response, route, effect, null, summary) }</ID>
+    <ID>MaxLineLength:Service.kt:Service$return Declares(name) { service, named -&gt; Stream(service, named, request, element, route, effect, null, summary) }</ID>
+    <ID>MaxLineLength:Service.kt:Service$return Declares(name) { service, named -&gt; Stream(service, named, request, element, route, effect, null, summary, deltaSync = true) }</ID>
+    <ID>MaxLineLength:Service.kt:Unlinked$override fun &lt;In, Out&gt; bidiStream: Flow&lt;Out&gt;</ID>
+    <ID>MaxLineLength:Service.kt:Unlinked$override suspend fun &lt;In, Out&gt; clientStream: Out</ID>
+    <ID>MaxLineLength:Service.kt:Unlinked$override suspend fun &lt;In, Out&gt; transmit: Out</ID>
+    <ID>MaxLineLength:Service.kt:Unlinked$private fun unanswered</ID>
+    <ID>MaxLineLength:Shape.kt:ContractShape.Companion$return ContractShape(service.id, service.version, fnv(Canonical.encodeToString(serializer(), identity)), operations, channels)</ID>
+    <ID>MaxLineLength:Shape.kt:ContractShape.Companion$val</ID>
+    <ID>MaxLineLength:Shape.kt:SchemaShape.Companion$FieldShape(target.getElementName(index), target.isElementOptional(index), describe(target.getElementDescriptor(index), open))</ID>
+    <ID>MaxLineLength:Shape.kt:SchemaShape.Companion$SchemaShape(name, kind, nullable, variants = (0 until sealed.elementsCount).map { describe(sealed.getElementDescriptor(it), open) })</ID>
+    <ID>MaxLineLength:Shape.kt:SchemaShape.Companion$StructureKind.CLASS</ID>
+    <ID>MaxLineLength:Shape.kt:SchemaShape.Companion$StructureKind.LIST</ID>
+    <ID>MaxLineLength:Shape.kt:SchemaShape.Companion$if (target.kind is PrimitiveKind || target.kind == SerialKind.CONTEXTUAL) return SchemaShape(name, kind, nullable)</ID>
+    <ID>MaxLineLength:Shape.kt:SchemaShape.Companion$private fun names</ID>
+    <ID>MaxLineLength:Socket.kt:// ---- Binary RFFI/1 over WebSocket Transport (16-byte LE header, zero JSON, bit-compatible with @reaktor/ffi WsRffiTransport) ----</ID>
+    <ID>MaxLineLength:Socket.kt:&lt;no name provided&gt;$override</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$WsRffiWire.KIND_END -&gt; if (frame.word2 == WsRffiWire.OK) break else throw Rejected(400, "${operation.id} bidi failed status=${frame.word2}")</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$WsRffiWire.KIND_END -&gt; if (frame.word2 == WsRffiWire.OK) break else throw Rejected(400, "${operation.id} stream failed status=${frame.word2}")</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$override suspend fun &lt;In, Out&gt; transmit: Out</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$override suspend fun &lt;In, Out&gt; transmitFast: Out</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$socket.sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ASK, 0, id, operation.opId.toInt(), reqCodec.encode(request)))</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$socket.sendBinary(WsRffiWire.encode(WsRffiWire.KIND_OPEN, 0, id, operation.opId.toInt(), reqCodec.encode(exchange.request)))</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$socket.sendBinary(WsRffiWire.encode(WsRffiWire.KIND_OPEN, WsRffiWire.FLAG_CLIENT_STREAM, id, operation.opId.toInt()))</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$val reqCodec = operation.requestBinary ?: throw ContractDrift("${operation.id} requires BinaryCodec for BinarySocketLink", 502)</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$val respCodec = operation.responseBinary ?: throw ContractDrift("${operation.id} requires BinaryCodec for BinarySocketLink", 502)</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketLink$withContext(NonCancellable) { runCatching { socket.sendBinary(WsRffiWire.encode(WsRffiWire.KIND_CANCEL, 0, id, 0)) } }</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketSession$else -&gt; sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.ERR_UNKNOWN_OP))</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketSession$sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.ERR_REJECTED))</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketSession$sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.OK, cOp.responseBinary!!.encode(resp)))</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketSession$sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ANSWER, 0, frame.callId, WsRffiWire.OK, op.responseBinary!!.encode(resp)))</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketSession$sendBinary(WsRffiWire.encode(WsRffiWire.KIND_END, 0, frame.callId, WsRffiWire.ERR_REJECTED))</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketSession$sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ITEM, 0, frame.callId, WsRffiWire.OK, bOp.responseBinary!!.encode(out)))</ID>
+    <ID>MaxLineLength:Socket.kt:BinarySocketSession$sendBinary(WsRffiWire.encode(WsRffiWire.KIND_ITEM, 0, frame.callId, WsRffiWire.OK, sOp.responseBinary!!.encode(out)))</ID>
+    <ID>MaxLineLength:Socket.kt:SocketFrame.Answer$data</ID>
+    <ID>MaxLineLength:Socket.kt:SocketFrame.Ask$data</ID>
+    <ID>MaxLineLength:Socket.kt:SocketFrame.Deliver$data</ID>
+    <ID>MaxLineLength:Socket.kt:SocketFrame.Open$data</ID>
+    <ID>MaxLineLength:Socket.kt:SocketFrame.Publish$data</ID>
+    <ID>MaxLineLength:Socket.kt:SocketLink$if</ID>
+    <ID>MaxLineLength:Socket.kt:SocketLink$private suspend</ID>
+    <ID>MaxLineLength:Socket.kt:SocketLink$session</ID>
+    <ID>MaxLineLength:Socket.kt:SocketLink$synchronized(waitingLock) { waiting[id] = Pending(inbox, opening.takeIf { resubscribe }, socket.connection.value) }</ID>
+    <ID>MaxLineLength:Socket.kt:SocketLink$throw ContractDrift("${operation.id} answered in a shape this client cannot read", answer.status, unreadable)</ID>
+    <ID>MaxLineLength:Socket.kt:SocketLink$val answer = session({ id -&gt; SocketFrame.Ask(id, operation.id, json.encodeToJsonElement(operation.request, exchange.request), exchange.metadata.toMap()) }) { it.receive() }</ID>
+    <ID>MaxLineLength:Socket.kt:SocketLink$val answer = session({ id -&gt; SocketFrame.Publish(id, channel.id, json.encodeToJsonElement(channel.message, exchange.request), exchange.metadata.toMap()) }) { it.receive() }</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$?:</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$private fun refusal</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$reply(SocketFrame.Deliver(frame.id, json.encodeToJsonElement(broker.channel.message, message), exchangeOrNull()?.metadata?.toMap().orEmpty()))</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$return SocketFrame.Answer(frame.id, outbound.status, json.parseToJsonElement(outbound.body), outbound.headers[Metadata.RetryAfter]?.toLongOrNull())</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$return reply(SocketFrame.End(0, 400, Reply.of(400, "Unreadable frame: ${unreadable.message ?: "malformed"}").body))</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$val (owner, operation) = find(frame.operation) ?: return refusal(frame.id, 404, "Nothing here serves ${frame.operation}")</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$val (owner, operation) = find(frame.operation) ?: return reply(SocketFrame.End(frame.id, 404, Reply.of(404, "Nothing here streams ${frame.operation}").body))</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$val outbound = owner.handle(operation, Inbound(headers = frame.metadata, body = frame.body.toString(), attributes = attributes))</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$val outcome = (if (failure is IllegalArgumentException) Rejected(400, failure.message ?: "Unreadable message") else failure).reply(frame.channel)</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$val outcome = (if (failure is IllegalArgumentException) Rejected(400, failure.message ?: "Unreadable request") else failure).reply(stream.id)</ID>
+    <ID>MaxLineLength:Socket.kt:SocketSession$val stream = operation as? Stream&lt;Any?, Any?&gt; ?: return reply(SocketFrame.End(frame.id, 405, Reply.of(405, "${operation.id} is not a stream").body))</ID>
+    <ID>MaxLineLength:SocketTest.kt:SocketTest$val session = SocketSession("ada", listOf(Served(GreeterServer())), emptyList(), workers) { pipe.toClient.send(it) }</ID>
+    <ID>MaxLineLength:Spans.kt:Spans$access = (exchange.attributes[ServiceCall.AccessAttribute] as? String)?.takeIf { exchange.side == Side.Server }.orEmpty()</ID>
+    <ID>MaxLineLength:SpringContracts.kt:HttpArrival$val response = runCatching { ServerHttpResponseDecorator.getNativeResponse&lt;HttpServerResponse&gt;(exchange.response) }.getOrNull()</ID>
+    <ID>MaxLineLength:SpringContracts.kt:Listening(HttpServer.create().host(host).port(port).handle(ReactorHttpHandlerAdapter(RouterFunctions.toHttpHandler(this))).bindNow())</ID>
+    <ID>MaxLineLength:SpringContracts.kt:TracedResponse$private</ID>
+    <ID>MaxLineLength:SpringContracts.kt:internal</ID>
+    <ID>MaxLineLength:SpringContracts.kt:private fun HttpMethod.toSpring: org.springframework.http.HttpMethod</ID>
+    <ID>MaxLineLength:SpringContracts.kt:private fun Route.predicate: RequestPredicate</ID>
+    <ID>MaxLineLength:SpringContracts.kt:val response = ServerResponse.status(HttpStatusCode.valueOf(status)).headers { carried -&gt; headers.forEach { (name, value) -&gt; carried.set(name, value) } }</ID>
+    <ID>MaxLineLength:TaggedWireTest.kt:Library$variant = { status -&gt; when (status) { 401 -&gt; "Unauthorized"; 404 -&gt; "NotFound"; in 400..499 -&gt; "Refused"; else -&gt; "Failed" } }</ID>
+    <ID>MaxLineLength:TaggedWireTest.kt:LibraryServer$override val lend = super.lend.handle { book -&gt; if (book == "dune") reject(Waitlist(3), 409, "Dune is out.") else Lent }</ID>
+    <ID>MaxLineLength:TaggedWireTest.kt:TaggedWireTest$assertEquals(200 to LibraryResponse.Lent, legacy(HttpMethod.POST, "/books/emma/lend", """{"headers":{},"queryParams":{},"pathParams":{"book":"emma"}}"""))</ID>
+    <ID>MaxLineLength:TaggedWireTest.kt:TaggedWireTest$assertEquals(500 to LibraryResponse.Failed("Internal server error", 500), legacy(HttpMethod.GET, "/shelves/burnt"))</ID>
+    <ID>MaxLineLength:TaggedWireTest.kt:TaggedWireTest$served.dispatch(method, path, Inbound(body = body)).let { it.status to json.decodeFromString(LibraryResponse.serializer(), it.body) }</ID>
+    <ID>MaxLineLength:Trace.kt:ServiceCall.Key$val matches = value.split(',').map(String::trim).filter { it.substringBefore('=').trim() == "reaktor-session" }</ID>
+    <ID>MaxLineLength:TraceCorrelationTest.kt:TraceCorrelationTest$for</ID>
+    <ID>MaxLineLength:TraceCorrelationTest.kt:TraceCorrelationTest$listOf("dev", "prod").map { tier -&gt; async { served.call(Correlation().ping, CorrelationRequest(tier)) } }.awaitAll()</ID>
+    <ID>MaxLineLength:Wire.kt:Wire.Tagged$json.encodeToString(JsonElement.serializer(), json.encodeToJsonElement(serializer, value).tagged(serializer.descriptor))</ID>
+    <ID>MaxLineLength:Wire.kt:Wire.Tagged$type to JsonPrimitive(listOf(family, variant(reply.status)).filter(String::isNotEmpty).joinToString("."))</ID>
+    <ID>MaxLineLength:Wire.kt:if (this is JsonObject &amp;&amp; descriptor.named &amp;&amp; type !in this) JsonObject(mapOf(type to JsonPrimitive(descriptor.serialName)) + this) else this</ID>
+    <ID>MaxLineLength:WireTest.kt:200</ID>
+    <ID>MaxLineLength:WireTest.kt:Desk$return ChatResponse.Page(request.pathParams.getValue("chatId"), request.queryParams.getValue("limit").toInt(), caller)</ID>
+    <ID>MaxLineLength:WireTest.kt:InstalledExchange</ID>
+    <ID>MaxLineLength:WireTest.kt:Seen</ID>
+    <ID>MaxLineLength:WireTest.kt:WireTest$assertEquals("""{"type":"test.ChatResponse.Failure.Busy","statusCode":"SERVICE_UNAVAILABLE","headers":{},"hack":"SERVICE_UNAVAILABLE","message":"try again"}""", outbound.body)</ID>
+    <ID>MaxLineLength:WireTest.kt:WireTest$assertEquals(ChatResponse.Page("c 1", 7, "Bearer ada"), api.messages(ChatRequest.Messages("c 1", limit = 7, headers = signedIn())))</ID>
+    <ID>MaxLineLength:WireTest.kt:WireTest$listOf("Authorization", "X-Environment").forEach { name -&gt; assertEquals(before.headers[name], after.headers[name], name) }</ID>
+    <ID>MaxLineLength:WireTest.kt:WireTest$val api = Chat() over HttpLink("https://chat.test", newServer(Served(NewChatServer(Desk())), seen), retry = null)</ID>
+    <ID>MaxLineLength:WireTest.kt:WireTest$val outbound = served.dispatch(HttpMethod.valueOf(request.method), request.path, Inbound(query = request.query, headers = request.headers, body = request.body))</ID>
+    <ID>MaxLineLength:WireTest.kt:WireTest$val retried = Chat() over HttpLink("https://chat.test", newServer(Served(NewChatServer(desk))), retry = Retry(backoff = listOf(1.milliseconds)))</ID>
+    <ID>MaxLineLength:WireTest.kt:private</ID>
+    <ID>MaxLineLength:WireTest.kt:private fun realTime</ID>
+    <ID>MaxLineLength:WireTest.kt:respond(body, HttpStatusCode.fromValue(status), headersOf(*(headers + ("Content-Type" to "application/json")).map { it.key to listOf(it.value) }.toTypedArray()))</ID>
+    <ID>MaxLineLength:WireTest.kt:signedIn() + ("X-Environment" to "PROD")</ID>
+    <ID>MaxLineLength:WireTest.kt:val match = answers.first { it.method == seen.method &amp;&amp; it.path == seen.path &amp;&amp; it.body == seen.body &amp;&amp; it.headers["Authorization"] == seen.headers["Authorization"] }</ID>
+    <ID>MaximumLineLength:Activity.kt:identity</ID>
+    <ID>MaximumLineLength:ActivityCapture.kt:ActivityCaptureKey$)</ID>
+    <ID>MaximumLineLength:ActivityCaptureTest.kt:ActivityCaptureTest.&lt;no name provided&gt;${</ID>
+    <ID>MaximumLineLength:ActivityDecisionsTest.kt:ActivityDecisionsTest${</ID>
+    <ID>MaximumLineLength:AirportPlaces.kt:)</ID>
+    <ID>MaximumLineLength:AirportPlaces.kt:1</ID>
+    <ID>MaximumLineLength:AirportPlaces.kt:AirportPlaces$)</ID>
+    <ID>MaximumLineLength:AirportPlaces.kt:AirportPlaces$,</ID>
+    <ID>MaximumLineLength:AirportPlaces.kt:null</ID>
+    <ID>MaximumLineLength:AirportPlacesTest.kt:AirportPlacesTest$)</ID>
+    <ID>MaximumLineLength:BinaryWire.kt:BinarySchemaSerializer$)</ID>
+    <ID>MaximumLineLength:BinaryWire.kt:DirectCallHandle$,</ID>
+    <ID>MaximumLineLength:Broker.kt:)</ID>
+    <ID>MaximumLineLength:Broker.kt:Broker$)</ID>
+    <ID>MaximumLineLength:Broker.kt:Broker$+</ID>
+    <ID>MaximumLineLength:Broker.kt:Broker$maxAttempts</ID>
+    <ID>MaximumLineLength:Broker.kt:Broker${</ID>
+    <ID>MaximumLineLength:Broker.kt:Broker$}</ID>
+    <ID>MaximumLineLength:Broker.kt:Subscription${</ID>
+    <ID>MaximumLineLength:Broker.kt:}</ID>
+    <ID>MaximumLineLength:BrokerTest.kt:BrokerTest$}</ID>
+    <ID>MaximumLineLength:ClientDescription.kt:ClientDescription$}</ID>
+    <ID>MaximumLineLength:ClientDescription.kt:ClientDescription.Companion$"</ID>
+    <ID>MaximumLineLength:ClientDescription.kt:ClientDescription.Companion$)</ID>
+    <ID>MaximumLineLength:ClientDescription.kt:ClientDescription.Companion$,</ID>
+    <ID>MaximumLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$)</ID>
+    <ID>MaximumLineLength:ClientDescriptionTest.kt:ClientDescriptionTest$}</ID>
+    <ID>MaximumLineLength:ClientHeaders.kt:port</ID>
+    <ID>MaximumLineLength:ClientHeaders.kt:}</ID>
+    <ID>MaximumLineLength:CloudLocator.kt:CloudLocator$)</ID>
+    <ID>MaximumLineLength:CloudLocator.kt:CloudLocator$,</ID>
+    <ID>MaximumLineLength:CloudLocator.kt:CloudLocator$-&gt;</ID>
+    <ID>MaximumLineLength:CloudLocator.kt:CloudLocator.Companion$)</ID>
+    <ID>MaximumLineLength:CloudLocatorTest.kt:CloudLocatorTest$)</ID>
+    <ID>MaximumLineLength:Compatibility.kt:Compatibility.Companion$"</ID>
+    <ID>MaximumLineLength:ContractTest.kt:)</ID>
+    <ID>MaximumLineLength:ContractTest.kt:ContractTest$)</ID>
+    <ID>MaximumLineLength:ContractTest.kt:ContractTest$,</ID>
+    <ID>MaximumLineLength:ContractTest.kt:ContractTest${</ID>
+    <ID>MaximumLineLength:ContractTest.kt:ContractTest.&lt;no name provided&gt;$}</ID>
+    <ID>MaximumLineLength:ContractTest.kt:GreeterServer$)</ID>
+    <ID>MaximumLineLength:ContractTest.kt:RegistryServer$}</ID>
+    <ID>MaximumLineLength:ContractTest.kt:}</ID>
+    <ID>MaximumLineLength:Exchange.kt:)</ID>
+    <ID>MaximumLineLength:Exchange.kt:Exchange$UnknownRemoteEffect</ID>
+    <ID>MaximumLineLength:Exchange.kt:Side$SERVER</ID>
+    <ID>MaximumLineLength:Fleet.kt:FleetKind.Machine$;</ID>
+    <ID>MaximumLineLength:Fleet.kt:FleetPlace$,</ID>
+    <ID>MaximumLineLength:Fleet.kt:FleetReport$)</ID>
+    <ID>MaximumLineLength:Fleet.kt:FleetReport$,</ID>
+    <ID>MaximumLineLength:FleetReportTest.kt:FleetReportTest$)</ID>
+    <ID>MaximumLineLength:FleetReportTest.kt:FleetReportTest$,</ID>
+    <ID>MaximumLineLength:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$)</ID>
+    <ID>MaximumLineLength:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$,</ID>
+    <ID>MaximumLineLength:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$}</ID>
+    <ID>MaximumLineLength:HttpLink.kt:HttpLink$)</ID>
+    <ID>MaximumLineLength:HttpLink.kt:HttpLink$}</ID>
+    <ID>MaximumLineLength:HttpTracing.kt:"</ID>
+    <ID>MaximumLineLength:HttpTracing.kt:)</ID>
+    <ID>MaximumLineLength:HttpTracing.kt:,</ID>
+    <ID>MaximumLineLength:HttpTracing.kt:=</ID>
+    <ID>MaximumLineLength:HttpTracing.kt:port</ID>
+    <ID>MaximumLineLength:HttpTracing.kt:{</ID>
+    <ID>MaximumLineLength:HttpTracingTest.kt:HttpTracingTest$)</ID>
+    <ID>MaximumLineLength:HttpTracingTest.kt:HttpTracingTest${</ID>
+    <ID>MaximumLineLength:HttpTracingTest.kt:HttpTracingTest$}</ID>
+    <ID>MaximumLineLength:Join.kt:}</ID>
+    <ID>MaximumLineLength:JoinTest.kt:JoinTest$-&gt;</ID>
+    <ID>MaximumLineLength:JoinTest.kt:JoinTest$}</ID>
+    <ID>MaximumLineLength:Link.kt:Link$)</ID>
+    <ID>MaximumLineLength:Link.kt:Link$}</ID>
+    <ID>MaximumLineLength:Operation.kt:Call$)</ID>
+    <ID>MaximumLineLength:Operation.kt:Stream$)</ID>
+    <ID>MaximumLineLength:Outcome.kt:)</ID>
+    <ID>MaximumLineLength:Outcome.kt:Rejected$}</ID>
+    <ID>MaximumLineLength:Resilience.kt:Retry$)</ID>
+    <ID>MaximumLineLength:RouteBinding.kt:)</ID>
+    <ID>MaximumLineLength:RouteBinding.kt:PATCH</ID>
+    <ID>MaximumLineLength:RouteBinding.kt:{</ID>
+    <ID>MaximumLineLength:RouteBinding.kt:}</ID>
+    <ID>MaximumLineLength:SchemaFingerprintTest.kt:,</ID>
+    <ID>MaximumLineLength:Served.kt:LocalLink$)</ID>
+    <ID>MaximumLineLength:Served.kt:Served$)</ID>
+    <ID>MaximumLineLength:Served.kt:Served$-&gt;</ID>
+    <ID>MaximumLineLength:Served.kt:Served.Companion$)</ID>
+    <ID>MaximumLineLength:ServerSentEventsTest.kt:ServerSentEventsTest$}</ID>
+    <ID>MaximumLineLength:Service.kt:Service$)</ID>
+    <ID>MaximumLineLength:Service.kt:Service$}</ID>
+    <ID>MaximumLineLength:Service.kt:Unlinked$)</ID>
+    <ID>MaximumLineLength:Shape.kt:ContractShape.Companion$)</ID>
+    <ID>MaximumLineLength:Shape.kt:ContractShape.Companion$,</ID>
+    <ID>MaximumLineLength:Shape.kt:SchemaShape.Companion$)</ID>
+    <ID>MaximumLineLength:Shape.kt:SchemaShape.Companion$-&gt;</ID>
+    <ID>MaximumLineLength:Shape.kt:SchemaShape.Companion${</ID>
+    <ID>MaximumLineLength:Socket.kt:&lt;no name provided&gt;$}</ID>
+    <ID>MaximumLineLength:Socket.kt:BinarySocketLink$)</ID>
+    <ID>MaximumLineLength:Socket.kt:BinarySocketLink$}</ID>
+    <ID>MaximumLineLength:Socket.kt:BinarySocketSession$)</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketFrame.Answer$)</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketFrame.Ask$)</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketFrame.Deliver$)</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketFrame.Open$)</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketFrame.Publish$)</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketLink$)</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketLink$-&gt;</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketLink${</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketLink$}</ID>
+    <ID>MaximumLineLength:Socket.kt:SocketSession$)</ID>
+    <ID>MaximumLineLength:SocketTest.kt:SocketTest$}</ID>
+    <ID>MaximumLineLength:Spans.kt:Spans$,</ID>
+    <ID>MaximumLineLength:SpringContracts.kt:)</ID>
+    <ID>MaximumLineLength:SpringContracts.kt:HttpArrival$)</ID>
+    <ID>MaximumLineLength:SpringContracts.kt:TracedResponse${</ID>
+    <ID>MaximumLineLength:SpringContracts.kt:{</ID>
+    <ID>MaximumLineLength:SpringContracts.kt:}</ID>
+    <ID>MaximumLineLength:TaggedWireTest.kt:Library$,</ID>
+    <ID>MaximumLineLength:TaggedWireTest.kt:LibraryServer$}</ID>
+    <ID>MaximumLineLength:TaggedWireTest.kt:TaggedWireTest$)</ID>
+    <ID>MaximumLineLength:TaggedWireTest.kt:TaggedWireTest$}</ID>
+    <ID>MaximumLineLength:Trace.kt:ServiceCall.Key$}</ID>
+    <ID>MaximumLineLength:TraceCorrelationTest.kt:TraceCorrelationTest$)</ID>
+    <ID>MaximumLineLength:TraceCorrelationTest.kt:TraceCorrelationTest$,</ID>
+    <ID>MaximumLineLength:Wire.kt:Wire.Tagged$)</ID>
+    <ID>MaximumLineLength:Wire.kt:Wire.Tagged$,</ID>
+    <ID>MaximumLineLength:Wire.kt:this</ID>
+    <ID>MaximumLineLength:WireTest.kt:)</ID>
+    <ID>MaximumLineLength:WireTest.kt:,</ID>
+    <ID>MaximumLineLength:WireTest.kt:=</ID>
+    <ID>MaximumLineLength:WireTest.kt:Desk$)</ID>
+    <ID>MaximumLineLength:WireTest.kt:InstalledExchange$)</ID>
+    <ID>MaximumLineLength:WireTest.kt:Seen$)</ID>
+    <ID>MaximumLineLength:WireTest.kt:WireTest$)</ID>
+    <ID>MaximumLineLength:WireTest.kt:WireTest$}</ID>
+    <ID>MaximumLineLength:WireTest.kt:}</ID>
+    <ID>MayBeConstant:util.kt:Environment.Companion$val Header = "X-Environment"</ID>
+    <ID>MixedConditionOperators:CloudLocator.kt:CloudLocator$host.isNotEmpty() &amp;&amp; '.' !in host</ID>
+    <ID>MixedConditionOperators:Fleet.kt:FleetReport$provider.isEmpty() &amp;&amp; zone.isEmpty()</ID>
+    <ID>MixedConditionOperators:Fleet.kt:FleetReport$user.isEmpty() &amp;&amp; device.isEmpty()</ID>
+    <ID>MixedConditionOperators:Fleet.kt:FleetReport$user.isEmpty() &amp;&amp; device.isEmpty() &amp;&amp; os.isEmpty()</ID>
+    <ID>MixedConditionOperators:HttpTracing.kt:caller != null &amp;&amp; propagated == caller.trace</ID>
+    <ID>MultiLineIfElse:Broker.kt:Broker$List(workers) { scope.launch { for (envelope in intake) deliver(lane, envelope) } }</ID>
+    <ID>MultiLineIfElse:Broker.kt:Broker$buffer.send(envelope)</ID>
+    <ID>MultiLineIfElse:Broker.kt:Broker$current</ID>
+    <ID>MultiLineIfElse:Broker.kt:Broker$lanes.value.forEach { offer(it.intake, envelope) }</ID>
+    <ID>MultiLineIfElse:Broker.kt:Broker$listOf(current[envelope.key?.let { partition(it, current.size) } ?: turn.getAndIncrement().mod(current.size)])</ID>
+    <ID>MultiLineIfElse:Broker.kt:Broker$offer(shared, envelope)</ID>
+    <ID>MultiLineIfElse:Broker.kt:Broker$runCatching { deadLetter(DeadLetter(envelope, lane.name, failure)) }.onFailure { remember(DeadLetter(envelope, lane.name, it)) }</ID>
+    <ID>MultiLineIfElse:Broker.kt:Broker$settlement = Settlement.Retry(maxOf(backoff(envelope.attempt), (failure as? Unavailable)?.retryAfter ?: Duration.ZERO))</ID>
+    <ID>MultiLineIfElse:Broker.kt:Broker$throw Unavailable("${channel.id} is full", 503)</ID>
+    <ID>MultiLineIfElse:ClientDescription.kt:ClientDescription.Companion$""</ID>
+    <ID>MultiLineIfElse:ClientDescription.kt:ClientDescription.Companion$"iPhone"</ID>
+    <ID>MultiLineIfElse:ClientDescription.kt:ClientDescription.Companion$"phone"</ID>
+    <ID>MultiLineIfElse:ClientHeaders.kt:runCatching { description().header() }.getOrNull()?.takeIf(String::isNotEmpty)?.let { request.headers.append(ClientDescription.Header, it) }</ID>
+    <ID>MultiLineIfElse:Compatibility.kt:Compatibility.Companion$issues += "$at: ${reader.name} cannot read the variant ${variant.name}"</ID>
+    <ID>MultiLineIfElse:Compatibility.kt:Compatibility.Companion$issues += "${wanted.name}: the client sends ${wanted.method} ${wanted.route}, the server listens on ${offered.method} ${offered.route}"</ID>
+    <ID>MultiLineIfElse:Compatibility.kt:Compatibility.Companion$readable(expected, variant, "$at&lt;${variant.name.substringAfterLast('.')}&gt;", issues)</ID>
+    <ID>MultiLineIfElse:HttpLink.kt:HttpLink$return carried.getOrElse { unreadable -&gt; throw ContractDrift("${operation.id} answered $status in a shape this client cannot read", status, unreadable) }.also { (it as? Response)?.applyTransportMetadata(headers, StatusCode(status)) }</ID>
+    <ID>MultiLineIfElse:HttpTracing.kt:inherited ?: resources[key] ?: continue</ID>
+    <ID>MultiLineIfElse:HttpTracing.kt:resources[key] ?: inherited ?: continue</ID>
+    <ID>MultiLineIfElse:HttpTracing.kt:return@intercept proceed(request)</ID>
+    <ID>MultiLineIfElse:HttpTracingTest.kt:HttpTracingTest$respond("", HttpStatusCode.Found, headersOf("Location", "https://external.invalid/media"))</ID>
+    <ID>MultiLineIfElse:HttpTracingTest.kt:HttpTracingTest$respond("media")</ID>
+    <ID>MultiLineIfElse:Outcome.kt:OutcomeUnknown(message ?: statusCode.name, statusCode.code, this)</ID>
+    <ID>MultiLineIfElse:Outcome.kt:Rejected(statusCode.code, message ?: statusCode.name, cause = this)</ID>
+    <ID>MultiLineIfElse:RouteBinding.kt:(json.parseToJsonElement(value) as JsonArray).toList()</ID>
+    <ID>MultiLineIfElse:RouteBinding.kt:listOf(name to value.toString())</ID>
+    <ID>MultiLineIfElse:RouteBinding.kt:listOf(scalar(value, target.getElementDescriptor(0)))</ID>
+    <ID>MultiLineIfElse:RouteBinding.kt:return Outgoing( request.pathParams.entries.fold(path) { filled, (name, value) -&gt; filled.replace("{$name}", value) }, request.queryParams.toList(), if (method.carriesBody) json.encodeToString(serializer, request) else null, )</ID>
+    <ID>MultiLineIfElse:RouteBinding.kt:value.map { name to (it as JsonPrimitive).content }</ID>
+    <ID>MultiLineIfElse:Served.kt:Served$null</ID>
+    <ID>MultiLineIfElse:Socket.kt:SocketLink$pending.inbox.close(OutcomeUnknown("The socket reconnected before exchange $id finished"))</ID>
+    <ID>MultiLineIfElse:Socket.kt:SocketLink$workers.launch { runCatching { socket.send(again.encode()) } }</ID>
+    <ID>MultiLineIfElse:Spans.kt:Spans$return result.onCompletion { cause -&gt; record(exchange, started, if (cause == null || cause is CancellationException) 200 else statusOf(cause)) } as R</ID>
+    <ID>MultiStatementLine:AirportPlaces.kt:;</ID>
+    <ID>MultiStatementLine:AirportPlaces.kt:AirportPlaces$;</ID>
+    <ID>MultiStatementLine:BrokerTest.kt:BrokerTest$;</ID>
+    <ID>MultiStatementLine:ContractTest.kt:ContractTest$;</ID>
+    <ID>MultiStatementLine:ContractTest.kt:ContractTest.&lt;no name provided&gt;$;</ID>
+    <ID>MultiStatementLine:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$;</ID>
+    <ID>MultiStatementLine:HttpTracingTest.kt:HttpTracingTest$;</ID>
+    <ID>MultiStatementLine:JoinTest.kt:JoinTest$;</ID>
+    <ID>MultiStatementLine:SchemaFingerprintTest.kt:;</ID>
+    <ID>MultiStatementLine:Served.kt:Served$;</ID>
+    <ID>MultiStatementLine:TaggedWireTest.kt:Library$;</ID>
+    <ID>MultilineLoop:Socket.kt:BinarySocketLink$when (frame.kind) { WsRffiWire.KIND_ITEM -&gt; emit(respCodec.decode(frame.body, 0, frame.body.size)) WsRffiWire.KIND_END -&gt; if (frame.word2 == WsRffiWire.OK) break else throw Rejected(400, "${operation.id} bidi failed status=${frame.word2}") else -&gt; Unit }</ID>
+    <ID>MultilineLoop:Socket.kt:BinarySocketLink$when (frame.kind) { WsRffiWire.KIND_ITEM -&gt; emit(respCodec.decode(frame.body, 0, frame.body.size)) WsRffiWire.KIND_END -&gt; if (frame.word2 == WsRffiWire.OK) break else throw Rejected(400, "${operation.id} stream failed status=${frame.word2}") else -&gt; Unit }</ID>
+    <ID>MultilineLoop:Socket.kt:SocketLink$when (frame) { is SocketFrame.Deliver -&gt; { val message = json.decodeFromJsonElement(channel.message, frame.message) emit(Envelope(message, Metadata(frame.metadata), channel.keyOf(message))) } is SocketFrame.End -&gt; if (frame.status in 200..299) break else throw failed(frame, channel.id) else -&gt; Unit }</ID>
+    <ID>MultilineLoop:Socket.kt:SocketLink$when (frame) { is SocketFrame.Item -&gt; emit(json.decodeFromJsonElement(operation.response, frame.body)) is SocketFrame.End -&gt; if (frame.status in 200..299) break else throw failed(frame, operation.id) else -&gt; Unit }</ID>
+    <ID>NoConsecutiveBlankLines:Request.kt: </ID>
+    <ID>NoUnusedImports:ContractTest.kt:dev.shibasis.reaktor.service.contract.ContractTest.kt</ID>
+    <ID>NoWildcardImports:ActivityCaptureTest.kt:import dev.shibasis.reaktor.service.contract.*</ID>
+    <ID>NoWildcardImports:ActivityCaptureTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:SchemaFingerprintTest.kt:import kotlinx.serialization.builtins.*</ID>
+    <ID>NoWildcardImports:SchemaFingerprintTest.kt:import kotlinx.serialization.descriptors.*</ID>
+    <ID>PropertyName:Broker.kt:Broker.Companion$const val DeadLetterMemory = 100</ID>
+    <ID>PropertyName:Broker.kt:private const val EnvelopeField = "envelope"</ID>
+    <ID>PropertyName:Broker.kt:private const val EnvelopeVersion = "reaktor/1"</ID>
+    <ID>PropertyName:Channels.kt:Channel.Companion$const val DefaultAttempts = 5</ID>
+    <ID>PropertyName:Channels.kt:Channel.Companion$const val DefaultCapacity = 256</ID>
+    <ID>PropertyName:ClientDescription.kt:ClientDescription.Companion$const val Header = "Reaktor-Client"</ID>
+    <ID>PropertyName:ClientDescription.kt:ClientDescription.Companion$private const val Punctuation = " ._-()+,/:"</ID>
+    <ID>PropertyName:Exchange.kt:Metadata.Companion$const val Baggage = "baggage"</ID>
+    <ID>PropertyName:Exchange.kt:Metadata.Companion$const val Contract = "reaktor-contract"</ID>
+    <ID>PropertyName:Exchange.kt:Metadata.Companion$const val Deadline = "reaktor-deadline"</ID>
+    <ID>PropertyName:Exchange.kt:Metadata.Companion$const val Environment = "X-Environment"</ID>
+    <ID>PropertyName:Exchange.kt:Metadata.Companion$const val IdempotencyKey = "idempotency-key"</ID>
+    <ID>PropertyName:Exchange.kt:Metadata.Companion$const val RetryAfter = "retry-after"</ID>
+    <ID>PropertyName:Exchange.kt:Metadata.Companion$const val Traceparent = "traceparent"</ID>
+    <ID>PropertyName:Fleet.kt:FleetReport.Companion$const val Interval = 60_000L</ID>
+    <ID>PropertyName:Interceptor.kt:Position$const val Application = 500</ID>
+    <ID>PropertyName:Interceptor.kt:Position$const val Deadline = 200</ID>
+    <ID>PropertyName:Interceptor.kt:Position$const val Retry = 300</ID>
+    <ID>PropertyName:Interceptor.kt:Position$const val Security = 400</ID>
+    <ID>PropertyName:Interceptor.kt:Position$const val Telemetry = 100</ID>
+    <ID>PropertyName:Link.kt:Link.Companion$const val TransportAttribute: String = "reaktor.transport"</ID>
+    <ID>PropertyName:Outcome.kt:Reply.Companion$const val Error = "error"</ID>
+    <ID>PropertyName:Outcome.kt:Reply.Companion$const val Problem = "problem"</ID>
+    <ID>PropertyName:Served.kt:LocalLink.Companion$const val Forwarded = "forward."</ID>
+    <ID>PropertyName:Served.kt:Served.Companion$const val ContentType = "content-type"</ID>
+    <ID>PropertyName:Served.kt:Served.Companion$const val Json = "application/json"</ID>
+    <ID>PropertyName:SpringContracts.kt:internal const val KeepAliveMillis = 20_000L</ID>
+    <ID>PropertyName:SpringContracts.kt:private const val HttpArrivalKey = "reaktor.http.arrival"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val AccessAttribute = "reaktor.access"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val ActivationAttribute = "reaktor.activation.id"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val Attribute = "reaktor.service.call"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val BuildAttribute = "reaktor.build"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val DecisionsAttribute = "reaktor.decisions"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val EdgeAttribute = "reaktor.edge.id"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val EnvironmentAttribute = "reaktor.environment"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val GraphAttribute = "reaktor.graph_digest"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val IslandAttribute = "reaktor.island"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val NodeAttribute = "reaktor.node"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val PortAttribute = "reaktor.port.id"</ID>
+    <ID>PropertyName:Trace.kt:ServiceCall.Key$const val SessionAttribute = "reaktor.application_session"</ID>
+    <ID>PropertyName:Trace.kt:TraceContext.Companion$const val Header = "traceparent"</ID>
+    <ID>PropertyWrapping:AirportPlaces.kt:val needed = listOf("type", "latitude_deg", "longitude_deg", "iso_country", "municipality", "scheduled_service", "iata_code")</ID>
+    <ID>PropertyWrapping:Broker.kt:val metadata = Metadata(sealed?.get("metadata")?.jsonObject?.mapValues { (it.value as? JsonPrimitive)?.contentOrNull.orEmpty() }.orEmpty())</ID>
+    <ID>PropertyWrapping:ClientDescription.kt:ClientDescription.Companion$private val Browsers = listOf("Edge" to Regex("""Edg(?:e|A|iOS)?/(\d+)"""), "Opera" to Regex("""OPR/(\d+)"""), "Samsung Internet" to Regex("""SamsungBrowser/(\d+)"""), "Chrome" to Regex("""(?:Chrome|CriOS)/(\d+)"""), "Firefox" to Regex("""(?:Firefox|FxiOS)/(\d+)"""), "Safari" to Regex("""Version/(\d+)[\d.]* (?:Mobile/\S+ )?Safari/"""))</ID>
+    <ID>PropertyWrapping:CloudLocator.kt:CloudLocator.Companion$val AwsRegion = Regex("(?&lt;![a-z])(af|ap|ca|eu|il|me|mx|sa|us)-(central|north|northeast|northwest|south|southeast|southwest|east|west)-[0-9](?![0-9])")</ID>
+    <ID>PropertyWrapping:CloudLocatorTest.kt:CloudLocatorTest$val observer = FleetPlace("GCP", "asia-south1", "asia-south1-a", "", "IN", "Mumbai", 19.07, 72.88, listOf(PlaceSource.Metadata))</ID>
+    <ID>PropertyWrapping:ContractTest.kt:ContractTest$val issues = listOf("heartbeat: the client sends POST /wrong-route, the server listens on POST /reaktor.presence/heartbeat")</ID>
+    <ID>PropertyWrapping:ContractTest.kt:ContractTest$val keyed = HttpLink("https://greeter.test", loopback(served) { _, hit -&gt; attempts = hit; if (hit == 1) 504 else null }, retry = quick())</ID>
+    <ID>PropertyWrapping:ContractTest.kt:ContractTest$val unsafe = HttpLink("https://greeter.test", loopback(served) { _, hit -&gt; attempts = hit; 504 }, retry = quick())</ID>
+    <ID>PropertyWrapping:FleetReportTest.kt:FleetReportTest$val egress = FleetPlace(country = "IN", city = "Mumbai", latitude = 19.07, longitude = 72.88, locatedBy = listOf(PlaceSource.Egress))</ID>
+    <ID>PropertyWrapping:FleetReportTest.kt:FleetReportTest$val mac = FleetReport(1_000, "reaktor", "hangar-host", FleetKind.Machine, instance = "mac-studio", country = "IN", city = "Bengaluru", latitude = 12.9716, longitude = 77.5946, locatedBy = listOf(PlaceSource.Host), user = "ovd", device = "Mac Studio", os = "macOS 15")</ID>
+    <ID>PropertyWrapping:FleetReportTest.kt:FleetReportTest$val metadata = FleetPlace(provider = "GCP", region = "asia-south1", zone = "asia-south1-a", locatedBy = listOf(PlaceSource.Metadata))</ID>
+    <ID>PropertyWrapping:FleetReportTest.kt:FleetReportTest$val phone = FleetReport(1_000, "bestbuds", "bestbuds-app", FleetKind.iOS, country = "IN", user = "3f2b1c9e-7a4d-4e21-9b0a-5d6c7e8f9a01", device = "iPhone16,2", os = "iOS 18.1")</ID>
+    <ID>PropertyWrapping:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$val metadata = mapOf(ServiceCall.NodeAttribute to "manna/services", ServiceCall.GraphAttribute to "a".repeat(64), ServiceCall.PortAttribute to "services", ServiceCall.EdgeAttribute to "edge-1", ServiceCall.ActivationAttribute to "activation-1")</ID>
+    <ID>PropertyWrapping:HttpLink.kt:HttpLink$val failure = failureOf(status, runCatching { json.parseToJsonElement(body) }.getOrNull(), operation.id, retryAfter(response.headers[Metadata.RetryAfter]))</ID>
+    <ID>PropertyWrapping:HttpTracing.kt:val call = ServiceCall(parent?.child() ?: TraceContext.root(), parent?.spanId, caller?.attributes.orEmpty() + metadata)</ID>
+    <ID>PropertyWrapping:HttpTracingTest.kt:HttpTracingTest$val client = HttpClient(MockEngine { request -&gt; trace = request.headers[TraceContext.Header]; respond("ok") }) { middleware() }</ID>
+    <ID>PropertyWrapping:HttpTracingTest.kt:HttpTracingTest$val client = HttpClient(MockEngine { respond("{}", headers = headersOf("Content-Type", "application/json")) }) { middleware() }</ID>
+    <ID>PropertyWrapping:HttpTracingTest.kt:HttpTracingTest$val firstCall = ServiceCall(firstParent, null, resources + (ownerKey to "owner-first") + ("private" to "private-value"))</ID>
+    <ID>PropertyWrapping:HttpTracingTest.kt:HttpTracingTest$val remove = installHttpTracing("test-client", SpanSink { error("private sink failure") }, { true }, origins) { resources }</ID>
+    <ID>PropertyWrapping:HttpTracingTest.kt:HttpTracingTest$val remove = installHttpTracing("test-client", spans, { true }, origins) { resources + (ServiceCall.GraphAttribute to "b".repeat(64)) }</ID>
+    <ID>PropertyWrapping:HttpTracingTest.kt:HttpTracingTest$val secondCall = ServiceCall(secondParent, null, resources + (ownerKey to "owner-second") + ("private" to "private-value"))</ID>
+    <ID>PropertyWrapping:JoinTest.kt:JoinTest$val join = TemporalJoin&lt;String, Order, Payment, String&gt;(within = 10.seconds, lateness = 5.seconds) { order, payment -&gt; "${order.id}:${payment.amount}" }</ID>
+    <ID>PropertyWrapping:Served.kt:Served$val exchange = incoming&lt;Any?, Flow&lt;Any?&gt;&gt;(Family.Stream, own, request, Metadata(inbound.headers), inbound.attributes)</ID>
+    <ID>PropertyWrapping:ServerSentEventsTest.kt:ServerSentEventsTest$val events = withTimeout(5_000) { flow&lt;String&gt; { awaitCancellation() }.serverSentEvents(keepAliveMillis = 20).take(3).toList() }</ID>
+    <ID>PropertyWrapping:Shape.kt:ContractShape.Companion$val identity = ContractShape(service.id, 0, "", operations.map { it.copy(effect = "", idempotency = "", status = 0, summary = "") }, channels.map { it.copy(capacity = 0, overflow = "", maxAttempts = 0, deadLetter = null) })</ID>
+    <ID>PropertyWrapping:Socket.kt:SocketLink$val answer = session({ id -&gt; SocketFrame.Ask(id, operation.id, json.encodeToJsonElement(operation.request, exchange.request), exchange.metadata.toMap()) }) { it.receive() }</ID>
+    <ID>PropertyWrapping:Socket.kt:SocketLink$val answer = session({ id -&gt; SocketFrame.Publish(id, channel.id, json.encodeToJsonElement(channel.message, exchange.request), exchange.metadata.toMap()) }) { it.receive() }</ID>
+    <ID>PropertyWrapping:SocketTest.kt:SocketTest$val session = SocketSession("ada", listOf(Served(GreeterServer())), emptyList(), workers) { pipe.toClient.send(it) }</ID>
+    <ID>PublicMutableStateFlow:SocketTest.kt:Pipe$override val connection = MutableStateFlow(1)</ID>
+    <ID>SpacingAroundColon:Request.kt:Request$:</ID>
+    <ID>SpacingAroundColon:Response.kt:Response$:</ID>
+    <ID>SpacingAroundKeyword:HttpTracingTest.kt:HttpTracingTest$else</ID>
+    <ID>SpacingAroundKeyword:HttpTracingTest.kt:HttpTracingTest$finally</ID>
+    <ID>SpacingAroundParens:ClientDescriptionTest.kt:ClientDescriptionTest$(</ID>
+    <ID>SpacingAroundParens:Fleet.kt:FleetReport$(</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:HttpTracingTest.kt:RawTraceResponse : Response</ID>
+    <ID>StatementWrapping:ActivityCaptureTest.kt:ActivityCaptureTest$withActivityCapture(capture) { activity("flow", "read", 1, Effect.LiveRead, emptyMap()) { input -&gt; activity("store", "query", input, Effect.LiveRead, emptyMap()) { it + 1 } } activity("flow", "write", 2, Effect.ProductionReversibleWrite, emptyMap()) { it } }</ID>
+    <ID>StatementWrapping:AirportPlaces.kt:;</ID>
+    <ID>StatementWrapping:AirportPlaces.kt:AirportPlaces$;</ID>
+    <ID>StatementWrapping:AirportPlaces.kt:AirportPlaces$places = it; loadedAt = now()</ID>
+    <ID>StatementWrapping:AirportPlaces.kt:{ field.append('"'); index++ }</ID>
+    <ID>StatementWrapping:AirportPlaces.kt:{ fields += field.toString(); field.clear() }</ID>
+    <ID>StatementWrapping:BrokerTest.kt:BrokerTest$;</ID>
+    <ID>StatementWrapping:BrokerTest.kt:BrokerTest$put("id", 7); put("owner", "bob")</ID>
+    <ID>StatementWrapping:ClientHeaders.kt:origins().any { address -&gt; val origin = Url(address) origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port }</ID>
+    <ID>StatementWrapping:CloudLocatorTest.kt:CloudLocatorTest${ block(URI("http://127.0.0.1:${server.address.port}/")) }</ID>
+    <ID>StatementWrapping:CloudLocatorTest.kt:CloudLocatorTest${ server.stop(0) }</ID>
+    <ID>StatementWrapping:ContractTest.kt:ContractTest$;</ID>
+    <ID>StatementWrapping:ContractTest.kt:ContractTest$attempts = hit; 504</ID>
+    <ID>StatementWrapping:ContractTest.kt:ContractTest$attempts = hit; if (hit == 1) 504 else null</ID>
+    <ID>StatementWrapping:ContractTest.kt:ContractTest$attempts++; 504</ID>
+    <ID>StatementWrapping:ContractTest.kt:ContractTest.&lt;no name provided&gt;$;</ID>
+    <ID>StatementWrapping:ContractTest.kt:ContractTest.&lt;no name provided&gt;${ attempts += 1; return next(exchange) }</ID>
+    <ID>StatementWrapping:ContractTest.kt:ContractTest.&lt;no name provided&gt;${ seen += exchange.metadata["x-caller"]; return next(exchange) }</ID>
+    <ID>StatementWrapping:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$;</ID>
+    <ID>StatementWrapping:GraphHttpAttributionTest.kt:GraphHttpAttributionTest${ remove(); client.close() }</ID>
+    <ID>StatementWrapping:HttpTracing.kt:origins().any { address -&gt; runCatching { val origin = Url(address) origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port }.getOrDefault(false) }</ID>
+    <ID>StatementWrapping:HttpTracing.kt:sink.record(ServiceSpan( traceId = call.trace.traceId, spanId = call.trace.spanId, parentId = call.parentSpanId.orEmpty(), phase = ServiceExecutionPhase.CLIENT, island = island, contract = "reaktor.http", operation = "$method.request", startedMillis = started, durationMillis = elapsed.elapsedNow().inWholeNanoseconds / 1_000_000.0, status = outcome.fold({ it.response.status.value }, { if (it is CancellationException) 499 else 500 }), applicationSession = metadata[ServiceCall.SessionAttribute] as? String ?: "", environment = metadata[ServiceCall.EnvironmentAttribute] as? String ?: "", build = metadata[ServiceCall.BuildAttribute] as? String ?: "", graphDigest = metadata[ServiceCall.GraphAttribute] as? String ?: "", node = (caller?.attributes?.get(ServiceCall.NodeAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty(), port = (caller?.attributes?.get(ServiceCall.PortAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty(), edge = (caller?.attributes?.get(ServiceCall.EdgeAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty(), activation = (caller?.attributes?.get(ServiceCall.ActivationAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty(), ))</ID>
+    <ID>StatementWrapping:HttpTracing.kt:val origin = Url(address) origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest$;</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest$async { withContext(ServiceCall(parent, null, resources + (ServiceCall.SessionAttribute to "session-$index"))) { withContext(Dispatchers.Default) { client.get("https://example.invalid/") } } }</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest$trace = request.headers[TraceContext.Header]; respond("ok")</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest${ assertEquals("ok", client.get("https://example.invalid/").bodyAsText()) }</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest${ baselineClient.close() }</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest${ client.close() }</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest${ first(); second(); client.close() }</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest${ remove() }</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest${ remove(); client.close() }</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest${ removeFirst = first(); removeSecond = second() }</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest${ removeProbe(); removeFirst(); removeSecond(); client.close() }</ID>
+    <ID>StatementWrapping:HttpTracingTest.kt:HttpTracingTest${ removeSecond = second(); removeFirst = first() }</ID>
+    <ID>StatementWrapping:JoinTest.kt:JoinTest$;</ID>
+    <ID>StatementWrapping:JoinTest.kt:JoinTest$delay(1.milliseconds); error("down")</ID>
+    <ID>StatementWrapping:JoinTest.kt:JoinTest$delay(5.milliseconds); 2</ID>
+    <ID>StatementWrapping:JoinTest.kt:JoinTest$delay(50.milliseconds); 1</ID>
+    <ID>StatementWrapping:SchemaFingerprintTest.kt:;</ID>
+    <ID>StatementWrapping:SchemaFingerprintTest.kt:element("NORTH", text); element("SOUTH", text)</ID>
+    <ID>StatementWrapping:SchemaFingerprintTest.kt:element("first", first); element("second", second)</ID>
+    <ID>StatementWrapping:Served.kt:Served$;</ID>
+    <ID>StatementWrapping:Served.kt:Served$putAll(all); put(ServiceCall.Attribute, call)</ID>
+    <ID>StatementWrapping:TaggedWireTest.kt:Library$;</ID>
+    <ID>StatementWrapping:TaggedWireTest.kt:Library$when (status) { 401 -&gt; "Unauthorized"; 404 -&gt; "NotFound"; in 400..499 -&gt; "Refused"; else -&gt; "Failed" }</ID>
+    <ID>StatementWrapping:Trace.kt:SpanBuffer${ require(capacity &gt; 0) }</ID>
+    <ID>StatementWrapping:TraceCorrelationTest.kt:TraceCorrelationTest$mapOf( ServiceCall.BuildAttribute to "revision", ServiceCall.EnvironmentAttribute to (exchange.request as CorrelationRequest).session, )</ID>
+    <ID>StatementWrapping:TraceCorrelationTest.kt:TraceCorrelationTest$served.call(Correlation().ping, CorrelationRequest(session), Metadata(mapOf( TraceContext.Header to parents[index].traceparent, Metadata.Baggage to "reaktor-session=$session,reaktor.environment=production", )))</ID>
+    <ID>SuspendRunCatching:Broker.kt:Broker$runCatching { deadLetter(DeadLetter(envelope, lane.name, failure)) }</ID>
+    <ID>SuspendRunCatching:HttpLink.kt:HttpLink$runCatching { json.decodeFromString(operation.response, body.ifBlank { "{}" }) }</ID>
+    <ID>SuspendRunCatching:HttpLink.kt:HttpLink$runCatching { json.parseToJsonElement(body) }</ID>
+    <ID>SuspendRunCatching:Socket.kt:SocketLink$runCatching { socket.send(SocketFrame.Cancel(id).encode()) }</ID>
+    <ID>SuspendRunCatching:SpringContracts.kt:runCatching { bodyToMono(String::class.java).awaitSingleOrNull() }</ID>
+    <ID>ThrowsCount:HttpLink.kt:HttpLink$override suspend fun &lt;In, Out&gt; transmit: Out</ID>
+    <ID>ThrowsCount:Resilience.kt:Retry$override suspend fun &lt;In, R&gt; intercept: R</ID>
+    <ID>ThrowsCount:Socket.kt:BinarySocketLink$override suspend fun &lt;In, Out&gt; clientStream: Out</ID>
+    <ID>ThrowsCount:Socket.kt:BinarySocketLink$private suspend fun &lt;In, Out&gt; invokeUnary: Out</ID>
+    <ID>TooGenericExceptionCaught:Broker.kt:Broker$failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:HttpLink.kt:HttpLink$lost: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Join.kt:failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Outcome.kt:failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Served.kt:Served$failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Served.kt:Served$unreadable: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Socket.kt:SocketSession$failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Spans.kt:Spans$failure: Throwable</ID>
+    <ID>TooManyFunctions:Link.kt:Link</ID>
+    <ID>TooManyFunctions:Served.kt:Served&lt;S : Service&gt;</ID>
+    <ID>TooManyFunctions:Service.kt:Service</ID>
+    <ID>TopLevelPropertyNaming:Broker.kt:private const val EnvelopeField = "envelope"</ID>
+    <ID>TopLevelPropertyNaming:Broker.kt:private const val EnvelopeVersion = "reaktor/1"</ID>
+    <ID>TopLevelPropertyNaming:SpringContracts.kt:internal const val KeepAliveMillis = 20_000L</ID>
+    <ID>TopLevelPropertyNaming:SpringContracts.kt:private const val HttpArrivalKey = "reaktor.http.arrival"</ID>
+    <ID>WildcardImport:ActivityCaptureTest.kt:import dev.shibasis.reaktor.service.contract.*</ID>
+    <ID>WildcardImport:ActivityCaptureTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:SchemaFingerprintTest.kt:import kotlinx.serialization.builtins.*</ID>
+    <ID>WildcardImport:SchemaFingerprintTest.kt:import kotlinx.serialization.descriptors.*</ID>
+    <ID>Wrapping:Activity.kt:(</ID>
+    <ID>Wrapping:ActivityCaptureTest.kt:ActivityCaptureTest$withActivityCapture(capture) { activity("flow", "read", 1, Effect.LiveRead, emptyMap()) { input -&gt; activity("store", "query", input, Effect.LiveRead, emptyMap()) { it + 1 } } activity("flow", "write", 2, Effect.ProductionReversibleWrite, emptyMap()) { it } }</ID>
+    <ID>Wrapping:AirportPlaces.kt:(</ID>
+    <ID>Wrapping:AirportPlaces.kt:(code, rank, FleetPlace(country = row.at("iso_country").takeIf { it.matches(Country) }.orEmpty(), city = row.at("municipality").take(64), latitude = latitude, longitude = longitude))</ID>
+    <ID>Wrapping:AirportPlaces.kt:if (it &lt; 0) Sizes.size else it</ID>
+    <ID>Wrapping:Broker.kt:(it.value as? JsonPrimitive)?.contentOrNull.orEmpty()</ID>
+    <ID>Wrapping:Broker.kt:Broker$"${channel.id} gave up on a message for ${letter.subscriber} after ${letter.envelope.attempt} attempts"</ID>
+    <ID>Wrapping:Broker.kt:Broker$deadLetter(DeadLetter(envelope, lane.name, failure))</ID>
+    <ID>Wrapping:Broker.kt:Broker$remember(DeadLetter(envelope, lane.name, it))</ID>
+    <ID>Wrapping:ClientDescription.kt:ClientDescription$it.second.isNotEmpty()</ID>
+    <ID>Wrapping:ClientDescription.kt:ClientDescription.Companion$"$name ${it.groupValues[1]}"</ID>
+    <ID>Wrapping:ClientDescription.kt:ClientDescription.Companion$"iOS ${it.groupValues[1]}.${it.groupValues[2]}"</ID>
+    <ID>Wrapping:ClientDescription.kt:ClientDescription.Companion$(</ID>
+    <ID>Wrapping:ClientDescriptionTest.kt:ClientDescriptionTest$(</ID>
+    <ID>Wrapping:ClientDescriptionTest.kt:ClientDescriptionTest$(ClientDescription("web", "", "Android 10", "Chrome 141 on phone"), ClientDescription.fromUserAgent( "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36"))</ID>
+    <ID>Wrapping:ClientDescriptionTest.kt:ClientDescriptionTest$(ClientDescription("web", "", "Windows", "Edge 141"), ClientDescription.fromUserAgent( "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"))</ID>
+    <ID>Wrapping:ClientDescriptionTest.kt:ClientDescriptionTest$(ClientDescription("web", "", "iOS 18.1", "Safari 18 on iPhone"), ClientDescription.fromUserAgent( "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"))</ID>
+    <ID>Wrapping:ClientDescriptionTest.kt:ClientDescriptionTest$(ClientDescription("web", "", "macOS", "Chrome 141"), ClientDescription.fromUserAgent( "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"))</ID>
+    <ID>Wrapping:ClientDescriptionTest.kt:ClientDescriptionTest$assertNull(ClientDescription.fromUserAgent(it))</ID>
+    <ID>Wrapping:ClientHeaders.kt:description().header()</ID>
+    <ID>Wrapping:ClientHeaders.kt:origins().any { address -&gt; val origin = Url(address) origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port }</ID>
+    <ID>Wrapping:ClientHeaders.kt:request.headers.append(ClientDescription.Header, it)</ID>
+    <ID>Wrapping:CloudLocator.kt:CloudLocator$(</ID>
+    <ID>Wrapping:CloudLocator.kt:CloudLocator$headers.forEach { (name, value) -&gt; header(name, value) }</ID>
+    <ID>Wrapping:CloudLocator.kt:CloudLocator$json.decodeFromString(FleetPlace.serializer(), it)</ID>
+    <ID>Wrapping:CloudLocator.kt:CloudLocator$runCatching { json.decodeFromString(FleetPlace.serializer(), it) }.getOrNull()</ID>
+    <ID>Wrapping:CloudLocatorTest.kt:CloudLocatorTest$(</ID>
+    <ID>Wrapping:ContractTest.kt:(</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest$(</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest$("https://greeter.test", loopback(served) { method, hit -&gt; attempts = hit if (hit == 1) (if (method == HttpMethod.GET) 503 else 504) else null }, retry = quick())</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest$(fingerprint = "request-v1", operations = shape.operations.map { if (it.name == "greet") it.copy(request = SchemaShape.of(ProfileV1.serializer().descriptor)) else it })</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest$(fingerprint = "request-v3", operations = shape.operations.map { if (it.name == "greet") it.copy(request = SchemaShape.of(ProfileV3.serializer().descriptor)) else it })</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest$(fingerprint = "response-v1", operations = shape.operations.map { if (it.name == "greet") it.copy(response = SchemaShape.of(ProfileV1.serializer().descriptor)) else it })</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest$(fingerprint = "response-v2", operations = shape.operations.map { if (it.name == "greet") it.copy(response = SchemaShape.of(ProfileV2.serializer().descriptor)) else it })</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest$(listOf("ReadOnly", "LocalEphemeral", "LocalArtifactWrite", "SourceWrite", "DeviceWrite", "LiveRead", "NonProductionWrite", "ProductionReversibleWrite", "CredentialWrite", "DataMigration", "Destructive", "UnknownRemoteEffect"), Effect.entries.map { it.name })</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest$(object : Interceptor { override suspend fun &lt;In, R&gt; intercept(exchange: Exchange&lt;In, R&gt;, next: Next&lt;In, R&gt;): R { attempts += 1; return next(exchange) } }, quick())</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest$it.name == "health"</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest.&lt;no name provided&gt;${ attempts += 1; return next(exchange) }</ID>
+    <ID>Wrapping:ContractTest.kt:ContractTest.&lt;no name provided&gt;${ seen += exchange.metadata["x-caller"]; return next(exchange) }</ID>
+    <ID>Wrapping:ContractTest.kt:block()</ID>
+    <ID>Wrapping:ContractTest.kt:it.key to listOf(it.value)</ID>
+    <ID>Wrapping:ContractTest.kt:withContext(Dispatchers.Default) { block() }</ID>
+    <ID>Wrapping:Fleet.kt:FleetPlace$(</ID>
+    <ID>Wrapping:Fleet.kt:FleetPlace$fallback.provider</ID>
+    <ID>Wrapping:Fleet.kt:FleetPlace$fallback.region</ID>
+    <ID>Wrapping:Fleet.kt:FleetPlace$fallback.zone</ID>
+    <ID>Wrapping:Fleet.kt:FleetReport$(</ID>
+    <ID>Wrapping:Fleet.kt:FleetReport$(samples = samples + sorted.size, timings = timings + mapOf( "${name}_p50_ms" to percentile(0.5), "${name}_p95_ms" to percentile(0.95), "${name}_max_ms" to sorted.last()))</ID>
+    <ID>Wrapping:Fleet.kt:FleetReport$it.length &lt;= 64 &amp;&amp; it.all(ClientDescription::allowed)</ID>
+    <ID>Wrapping:FleetReportTest.kt:FleetReportTest$(</ID>
+    <ID>Wrapping:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$(</ID>
+    <ID>Wrapping:GraphHttpAttributionTest.kt:GraphHttpAttributionTest$client.get("https://example.invalid")</ID>
+    <ID>Wrapping:HttpLink.kt:HttpLink$json.parseToJsonElement(body)</ID>
+    <ID>Wrapping:HttpTracing.kt:(</ID>
+    <ID>Wrapping:HttpTracing.kt:it in listOf("GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS")</ID>
+    <ID>Wrapping:HttpTracing.kt:it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}"))</ID>
+    <ID>Wrapping:HttpTracing.kt:origins().any { address -&gt; runCatching { val origin = Url(address) origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port }.getOrDefault(false) }</ID>
+    <ID>Wrapping:HttpTracing.kt:sink.record(ServiceSpan( traceId = call.trace.traceId, spanId = call.trace.spanId, parentId = call.parentSpanId.orEmpty(), phase = ServiceExecutionPhase.CLIENT, island = island, contract = "reaktor.http", operation = "$method.request", startedMillis = started, durationMillis = elapsed.elapsedNow().inWholeNanoseconds / 1_000_000.0, status = outcome.fold({ it.response.status.value }, { if (it is CancellationException) 499 else 500 }), applicationSession = metadata[ServiceCall.SessionAttribute] as? String ?: "", environment = metadata[ServiceCall.EnvironmentAttribute] as? String ?: "", build = metadata[ServiceCall.BuildAttribute] as? String ?: "", graphDigest = metadata[ServiceCall.GraphAttribute] as? String ?: "", node = (caller?.attributes?.get(ServiceCall.NodeAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty(), port = (caller?.attributes?.get(ServiceCall.PortAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty(), edge = (caller?.attributes?.get(ServiceCall.EdgeAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty(), activation = (caller?.attributes?.get(ServiceCall.ActivationAttribute) as? String)?.takeIf { it.matches(Regex("[A-Za-z0-9_.:/-]{1,128}")) }.orEmpty(), ))</ID>
+    <ID>Wrapping:HttpTracing.kt:val origin = Url(address) origin.protocol == request.url.protocol &amp;&amp; origin.host == request.url.host &amp;&amp; origin.port == request.url.build().port</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$(</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$("media", client.get("https://example.invalid/media") { headers.append("baggage", "vendor-key=opaque") }.bodyAsText())</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$("media", client.get("https://example.invalid/media") { headers.append(TraceContext.Header, original.traceparent) headers.append("baggage", "vendor-key=opaque,reaktor-session=caller-owned") }.bodyAsText())</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$("ok", client.post(address) { contentType(ContentType.Application.OctetStream) setBody(payload) headers.append(TraceContext.Header, original.traceparent) headers.append("baggage", "vendor-key=opaque,reaktor-session=caller-owned") headers.append("X-Caller", "caller-value") }.bodyAsText())</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$("private response", client.post("https://example.invalid/private-object?token=secret") { contentType(ContentType.Application.OctetStream) setBody(bytes) }.bodyAsText())</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$(parent, null, mapOf( ServiceCall.SessionAttribute to "caller-session", ServiceCall.EnvironmentAttribute to "prod", ServiceCall.BuildAttribute to "caller.build", ServiceCall.GraphAttribute to digest, ServiceCall.NodeAttribute to "random-activation", "private" to "private-value", ))</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$-&gt;</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$TraceContext.parse(it.first)?.spanId == span.spanId &amp;&amp; it.second == "reaktor-session=session-$index"</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$async { withContext(ServiceCall(parent, null, resources + (ServiceCall.SessionAttribute to "session-$index"))) { withContext(Dispatchers.Default) { client.get("https://example.invalid/") } } }</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$error("private sink failure")</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$middleware()</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$resources</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$resources + (ServiceCall.GraphAttribute to "b".repeat(64))</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$respond("{}", headers = headersOf("Content-Type", "application/json"))</ID>
+    <ID>Wrapping:HttpTracingTest.kt:HttpTracingTest$true</ID>
+    <ID>Wrapping:Join.kt:join.left(left.key(value), left.time(value), value)</ID>
+    <ID>Wrapping:Join.kt:join.right(right.key(value), right.time(value), value)</ID>
+    <ID>Wrapping:Join.kt:other.collect { value -&gt; lock.withLock { join.right(right.key(value), right.time(value), value) }.forEach { send(it) } }</ID>
+    <ID>Wrapping:Join.kt:send(it)</ID>
+    <ID>Wrapping:Join.kt:this@joinWithin.collect { value -&gt; lock.withLock { join.left(left.key(value), left.time(value), value) }.forEach { send(it) } }</ID>
+    <ID>Wrapping:JoinTest.kt:JoinTest$it.at</ID>
+    <ID>Wrapping:JoinTest.kt:JoinTest$it.id</ID>
+    <ID>Wrapping:JoinTest.kt:JoinTest$it.order</ID>
+    <ID>Wrapping:Link.kt:Link$"Service deadline missed operation=${exchange.subject} attempt=${exchange.attempt} queue_ms=${queueTime.inWholeMilliseconds} run_ms=${runTime.inWholeMilliseconds}"</ID>
+    <ID>Wrapping:Link.kt:Link$SessionValue.matches(it)</ID>
+    <ID>Wrapping:Link.kt:Link$this[Metadata.Baggage] = "reaktor-session=$it"</ID>
+    <ID>Wrapping:Operation.kt:Call$block(it)</ID>
+    <ID>Wrapping:Outcome.kt:Rejected$json.decodeFromJsonElement(kSerializer&lt;P&gt;(), it)</ID>
+    <ID>Wrapping:Outcome.kt:Rejected$runCatching { json.decodeFromJsonElement(kSerializer&lt;P&gt;(), it) }.getOrNull()</ID>
+    <ID>Wrapping:Outcome.kt:Reply.Companion$(</ID>
+    <ID>Wrapping:RouteBinding.kt:(</ID>
+    <ID>Wrapping:RouteBinding.kt:it is JsonPrimitive &amp;&amp; it !is JsonNull</ID>
+    <ID>Wrapping:RouteBinding.kt:name to (it as JsonPrimitive).content</ID>
+    <ID>Wrapping:ServerSentEventsTest.kt:ServerSentEventsTest$awaitCancellation()</ID>
+    <ID>Wrapping:ServerSentEventsTest.kt:ServerSentEventsTest$flow&lt;String&gt; { awaitCancellation() }.serverSentEvents(keepAliveMillis = 20).take(3).toList()</ID>
+    <ID>Wrapping:Shape.kt:ContractShape.Companion$(</ID>
+    <ID>Wrapping:Shape.kt:ContractShape.Companion$it.copy(effect = "", idempotency = "", status = 0, summary = "")</ID>
+    <ID>Wrapping:Shape.kt:SchemaShape.Companion$(</ID>
+    <ID>Wrapping:Shape.kt:SchemaShape.Companion$(name, kind, nullable, elements = (0 until target.elementsCount).map { describe(target.getElementDescriptor(it), open) })</ID>
+    <ID>Wrapping:Shape.kt:SchemaShape.Companion$(name, kind, nullable, fields = (0 until target.elementsCount).map { index -&gt; FieldShape(target.getElementName(index), target.isElementOptional(index), describe(target.getElementDescriptor(index), open)) })</ID>
+    <ID>Wrapping:Shape.kt:SchemaShape.Companion$describe(sealed.getElementDescriptor(it), open)</ID>
+    <ID>Wrapping:Socket.kt:SocketLink$it.receive()</ID>
+    <ID>Wrapping:Spans.kt:Spans$exchange.side == Side.Server</ID>
+    <ID>Wrapping:SpringContracts.kt:HttpArrival$ServerHttpResponseDecorator.getNativeResponse&lt;HttpServerResponse&gt;(exchange.response)</ID>
+    <ID>Wrapping:TaggedWireTest.kt:TaggedWireTest$it.status to json.decodeFromString(LibraryResponse.serializer(), it.body)</ID>
+    <ID>Wrapping:TraceCorrelationTest.kt:TraceCorrelationTest$(</ID>
+    <ID>Wrapping:TraceCorrelationTest.kt:TraceCorrelationTest$(Correlation().ping, CorrelationRequest(session), Metadata(mapOf( TraceContext.Header to parents[index].traceparent, Metadata.Baggage to "reaktor-session=$session,reaktor.environment=production", )))</ID>
+    <ID>Wrapping:TraceCorrelationTest.kt:TraceCorrelationTest$(setOf("dev", "prod"), spans.drain().also { recorded -&gt; assertEquals(setOf("revision"), recorded.map { it.build }.toSet()) }.map { it.environment }.toSet())</ID>
+    <ID>Wrapping:TraceCorrelationTest.kt:TraceCorrelationTest$-&gt;</ID>
+    <ID>Wrapping:TraceCorrelationTest.kt:TraceCorrelationTest$mapOf( ServiceCall.BuildAttribute to "revision", ServiceCall.EnvironmentAttribute to (exchange.request as CorrelationRequest).session, )</ID>
+    <ID>Wrapping:TraceCorrelationTest.kt:TraceCorrelationTest$served.call(Correlation().ping, CorrelationRequest(session), Metadata(mapOf( TraceContext.Header to parents[index].traceparent, Metadata.Baggage to "reaktor-session=$session,reaktor.environment=production", )))</ID>
+    <ID>Wrapping:Wire.kt:Wire.Tagged$(</ID>
+    <ID>Wrapping:WireTest.kt:(</ID>
+    <ID>Wrapping:WireTest.kt:WireTest$(</ID>
+    <ID>Wrapping:WireTest.kt:block()</ID>
+    <ID>Wrapping:WireTest.kt:it.key to listOf(it.value)</ID>
+    <ID>Wrapping:WireTest.kt:it.method == seen.method &amp;&amp; it.path == seen.path &amp;&amp; it.body == seen.body &amp;&amp; it.headers["Authorization"] == seen.headers["Authorization"]</ID>
+    <ID>Wrapping:WireTest.kt:withContext(Dispatchers.Default) { block() }</ID>
+  </CurrentIssues>
+</SmellBaseline>

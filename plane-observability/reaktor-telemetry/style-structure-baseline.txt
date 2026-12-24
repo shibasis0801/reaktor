@@ -1,0 +1,3 @@
+# Pre-existing structural style debt ratcheted for reaktor-telemetry.
+# Delete entries as packages are split into focused subpackages.
+PackageFileCeiling|dev.shibasis.reaktor.telemetry

@@ -1,0 +1,4 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"session-slot","spec":"SessionSlotLifecycle","action":"Init","actor":"runtime","state":{"current":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"session-slot","spec":"SessionSlotLifecycle","action":"EmitIdentity","actor":"runtime","args":{"id":"u1"},"state":{"current":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":2,"module":"session-slot","spec":"SessionSlotLifecycle","action":"PublishBuild","actor":"runtime","args":{"b":{"g":1,"ep":1,"id":"u1"}},"state":{"current":1}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":3,"module":"session-slot","spec":"SessionSlotLifecycle","action":"CloseSlot","actor":"runtime","state":{"current":0}}

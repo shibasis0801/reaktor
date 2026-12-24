@@ -3,10 +3,14 @@
 Reaktor is a Kotlin Multiplatform application framework and framework stack for building graph-structured apps, services, and platform bridges across Android, iOS, JVM, JavaScript, Cloudflare Workers, and native C++ interop.
 
 It is the shared runtime used by:
-- [BestBuds](/Users/ovd/dev/bestbuds/README.md)
+- [BestBuds](../bestbuds/README.md)
 - `Manna`
 
-Before trusting a green build here, read [BUILD_HEALTH.md](BUILD_HEALTH.md): three modules do not
+Published documentation lives at [reaktor.build/docs](https://reaktor.build/docs/).
+Read the [Reaktor documentation](https://reaktor.build/docs).
+The older `website/` scaffold and `docs.reaktor.build` deployment have been retired.
+
+Before trusting a green build here, read [BUILD_HEALTH.md](docs/BUILD_HEALTH.md): three modules do not
 compile or test on JS, two fail on the JVM, and a root `jvmTest` runs only half of the modules that
 have tests.
 
@@ -59,12 +63,12 @@ If you are new to the repo, this is the practical map.
 
 ### Graph runtime, ports, navigation, DI
 Start with:
-- [reaktor-core](/Users/ovd/dev/reaktor/reaktor-core/README.md)
-- [reaktor-graph](/Users/ovd/dev/reaktor/reaktor-graph/README.md)
+- [reaktor-core](plane-origin/reaktor-core/README.md)
+- [reaktor-graph](plane-origin/reaktor-graph/README.md)
 
 ### Generic graph canvas behavior
 Start with:
-- [compose-flow](/Users/ovd/dev/reaktor/compose-flow/README.md)
+- [compose-flow](compose-flow/README.md)
 
 Typical work:
 - pan / zoom / fit
@@ -74,7 +78,7 @@ Typical work:
 
 ### Reaktor graph scene and graph editor behavior
 Start with:
-- [reaktor-flow](/Users/ovd/dev/reaktor/reaktor-flow/README.md)
+- [reaktor-flow](reaktor-flow/README.md)
 
 Typical work:
 - Reaktor node measurement
@@ -83,9 +87,7 @@ Typical work:
 - graph-specific framing
 
 ### Product shell and desktop workbench behavior
-Do not start in this repo. Start in:
-- [BestBuds root README](/Users/ovd/dev/bestbuds/README.md)
-- [BestBuds engine / graph editor guide](/Users/ovd/dev/bestbuds/modules/engine/README.md)
+Start with the application’s workbench guide.
 
 ## What Reaktor is for
 
@@ -117,56 +119,56 @@ Every module has a stability level indicating its maturity:
 
 | Module | Stability | Platforms | Description |
 | --- | --- | --- | --- |
-| [reaktor-core](/Users/ovd/dev/reaktor/reaktor-core/README.md) | **Stable** | Android, iOS, JVM, JS | adapters, feature registry, capabilities, cross-platform runtime primitives |
+| [reaktor-core](plane-origin/reaktor-core/README.md) | **Stable** | Android, iOS, JVM, JS | adapters, feature registry, capabilities, cross-platform runtime primitives |
 | `reaktor-graph-port` | **Stable** | Android, iOS, JVM, JS | typed provider/consumer ports, edges, and port wiring |
-| [reaktor-graph](/Users/ovd/dev/reaktor/reaktor-graph/README.md) | **Stable** | Android, iOS, JVM, JS | graph runtime, node lifecycle, navigation, DI, services |
-| [reaktor-io](/Users/ovd/dev/reaktor/reaktor-io/README.md) | **Stable** | Android, iOS, JVM, JS | route patterns, request/response shapes, HTTP/WebSocket transport |
+| [reaktor-graph](plane-origin/reaktor-graph/README.md) | **Stable** | Android, iOS, JVM, JS | graph runtime, node lifecycle, navigation, DI, services |
+| [reaktor-io](plane-origin/reaktor-io/README.md) | **Stable** | Android, iOS, JVM, JS | route patterns, request/response shapes, HTTP/WebSocket transport |
 
 ### Graph Editor
 
 | Module | Stability | Platforms | Description |
 | --- | --- | --- | --- |
-| [compose-flow](/Users/ovd/dev/reaktor/compose-flow/README.md) | **Experimental** | JVM, JS | generic flow canvas/runtime, viewport interactions, node/edge rendering substrate |
-| [reaktor-flow](/Users/ovd/dev/reaktor/reaktor-flow/README.md) | **Experimental** | JVM, JS | Reaktor graph scene, measurement, layout strategy, rendering, editor surface |
+| [compose-flow](compose-flow/README.md) | **Experimental** | JVM, JS | generic flow canvas/runtime, viewport interactions, node/edge rendering substrate |
+| [reaktor-flow](reaktor-flow/README.md) | **Experimental** | JVM, JS | Reaktor graph scene, measurement, layout strategy, rendering, editor surface |
 
 ### Identity and Data
 
 | Module | Stability | Platforms | Description |
 | --- | --- | --- | --- |
-| [reaktor-auth](/Users/ovd/dev/reaktor/reaktor-auth/README.md) | **Stable** | Android, iOS, JVM, JS | OAuth2/OIDC social login (Google, Apple), JWT verification, RBAC |
-| [reaktor-db](/Users/ovd/dev/reaktor/reaktor-db/README.md) | **Stable** | Android, iOS, JVM, JS | object database, observable stores, cache policies, offline-first repositories |
+| [reaktor-auth](plane-identity/reaktor-auth/README.md) | **Stable** | Android, iOS, JVM, JS | OAuth2/OIDC social login (Google, Apple), JWT verification, RBAC |
+| [reaktor-db](plane-data/reaktor-db/README.md) | **Stable** | Android, iOS, JVM, JS | object database, observable stores, cache policies, offline-first repositories |
 
 ### Server and Cloud
 
 | Module | Stability | Platforms | Description |
 | --- | --- | --- | --- |
-| [reaktor-cloudflare](/Users/ovd/dev/reaktor/reaktor-cloudflare/README.md) | **Experimental** | JS (Cloudflare Workers) | Workers, D1, R2, Durable Objects, PartyServer, Hono, service bindings |
-| [reaktor-google](/Users/ovd/dev/reaktor/reaktor-google/README.md) | **Experimental** | JVM, JS, Android, iOS | Google Cloud Pub/Sub adapters |
-| [reaktor-work](/Users/ovd/dev/reaktor/reaktor-work/README.md) | **Experimental** | Android, iOS, JVM, JS | background task orchestration with platform-native schedulers |
+| [reaktor-cloudflare](plane-cloud/reaktor-cloudflare/README.md) | **Experimental** | JS (Cloudflare Workers) | Workers, D1, R2, Durable Objects, PartyServer, Hono, service bindings |
+| [reaktor-google](plane-platform/reaktor-google/README.md) | **Experimental** | JVM, JS, Android, iOS | Google Cloud Pub/Sub adapters |
+| [reaktor-work](plane-work/reaktor-work/README.md) | **Experimental** | Android, iOS, JVM, JS | Legacy facade; selected replacement separates durable state, attempts and direct platform wakeups |
 
 ### Native Interop
 
 | Module | Stability | Platforms | Description |
 | --- | --- | --- | --- |
-| [reaktor-ffi](/Users/ovd/dev/reaktor/reaktor-ffi/README.md) | **Experimental** | Android (JNI), iOS (cinterop) | native bridge layer with Hermes JS engine integration |
-| [reaktor-flexbuffer](/Users/ovd/dev/reaktor/reaktor-flexbuffer/README.md) | **Experimental** | Android, iOS, JVM, JS | FlexBuffers serialization with native C++ utility layer |
+| [reaktor-ffi](plane-origin/reaktor-ffi/README.md) | **Experimental** | Android (JNI), iOS (cinterop) | native bridge layer with Hermes JS engine integration |
+| [reaktor-flexbuffer](plane-origin/reaktor-flexbuffer/README.md) | **Experimental** | Android, iOS, JVM, JS | FlexBuffers serialization with native C++ utility layer |
 
 ### UI and Presentation
 
 | Module | Stability | Platforms | Description |
 | --- | --- | --- | --- |
-| [reaktor-ui](/Users/ovd/dev/reaktor/reaktor-ui/README.md) | **Early** | Android, iOS, JVM, JS | design tokens, Compose-first components, cross-platform theming |
-| [reaktor-media](/Users/ovd/dev/reaktor/reaktor-media/README.md) | **Early** | Android, iOS | camera, gallery, image caching, speech recognition/synthesis adapters |
+| [reaktor-ui](plane-surface/reaktor-ui/README.md) | **Early** | Android, iOS, JVM, JS | design tokens, Compose-first components, cross-platform theming |
+| [reaktor-media](plane-platform/reaktor-media/README.md) | **Early** | Android, iOS | camera, gallery, image caching, speech recognition/synthesis adapters |
 | `reaktor-web` | **Brainstorming** | Android, iOS, JS | WebView abstraction for embedding web content in native apps |
 
 ### Platform Services
 
 | Module | Stability | Platforms | Description |
 | --- | --- | --- | --- |
-| [reaktor-location](/Users/ovd/dev/reaktor/reaktor-location/README.md) | **Early** | Android, iOS | cross-platform location adapters |
+| [reaktor-location](plane-platform/reaktor-location/README.md) | **Early** | Android, iOS | cross-platform location adapters |
 | `reaktor-telemetry` | **Early** | Android, iOS, JVM, JS | OpenTelemetry tracing, Firebase Analytics and Crashlytics adapters |
-| [reaktor-notification](/Users/ovd/dev/reaktor/reaktor-notification/README.md) | **Brainstorming** | Android, iOS, JVM, JS | notification delivery and registration adapter surface |
-| [reaktor-tactile](/Users/ovd/dev/reaktor/reaktor-tactile/README.md) | **Brainstorming** | - | reserved for touch and haptics APIs |
+| [reaktor-notification](plane-platform/reaktor-notification/README.md) | **Brainstorming** | Android, iOS, JVM, JS | notification delivery and registration adapter surface |
+| [reaktor-tactile](plane-surface/reaktor-tactile/README.md) | **Brainstorming** | - | reserved for touch and haptics APIs |
 
 ### Tooling and Codegen
 
@@ -175,7 +177,6 @@ Every module has a stability level indicating its maturity:
 | `dependeasy` | **Stable** | Gradle plugin | internal Gradle plugin for multiplatform target orchestration and native builds |
 | `reaktor-compiler` | **Early** | JVM (build-time) | KSP processor for JS Promise wrappers of suspend functions |
 | `reaktor-mcp` | **Brainstorming** | JVM | Model Context Protocol client and server stubs |
-| [reaktor-react](/Users/ovd/dev/reaktor/reaktor-react/README.md) | **Paused** | Android, iOS | React Native JSI bridge. Not actively maintained. |
 
 ---
 
@@ -192,8 +193,8 @@ Reaktor applications are assembled from directed graphs:
 - **`autoWire()`** matches unconnected consumer ports to provider ports by type and key within a graph, with DI fallback.
 
 This runtime lives primarily in:
-- [reaktor-core](/Users/ovd/dev/reaktor/reaktor-core/README.md)
-- [reaktor-graph](/Users/ovd/dev/reaktor/reaktor-graph/README.md)
+- [reaktor-core](plane-origin/reaktor-core/README.md)
+- [reaktor-graph](plane-origin/reaktor-graph/README.md)
 - `reaktor-graph-port`
 
 Important ideas in this layer:
@@ -214,7 +215,7 @@ It owns:
 - React Flow parity work
 
 See:
-- [compose-flow](/Users/ovd/dev/reaktor/compose-flow/README.md)
+- [compose-flow](compose-flow/README.md)
 
 Important design rule:
 - `compose-flow` should stay generic, even when BestBuds is the current main consumer
@@ -234,7 +235,7 @@ It owns:
 - the high-level `ReaktorGraphEditor(...)` surface used by product hosts
 
 See:
-- [reaktor-flow](/Users/ovd/dev/reaktor/reaktor-flow/README.md)
+- [reaktor-flow](reaktor-flow/README.md)
 
 Important design rule:
 - `reaktor-flow` should own graph semantics, measurement, layout, and graph-specific rendering
@@ -247,10 +248,6 @@ BestBuds desktop owns the editor shell, not the graph runtime:
 - pane layout
 - inspector, preview, and tree
 - app switching and shell chrome
-
-See:
-- [BestBuds](/Users/ovd/dev/bestbuds/README.md)
-- [BestBuds engine / graph editor guide](/Users/ovd/dev/bestbuds/modules/engine/README.md)
 
 ### Capabilities
 
@@ -278,11 +275,11 @@ This adapter model is what keeps the shared graph runtime portable across Androi
 
 Services are defined once and reused across client and server:
 
-- typed `Request` / `Response` with kotlinx.serialization
-- route-aware handlers such as `GetHandler`, `PostHandler`, `PutHandler`, `DeleteHandler`
-- transport metadata including status codes and headers
-- interceptor chains for auth, logging, and caching
-- mountable onto Spring WebFlux on JVM or Cloudflare Workers on JS
+- one Kotlin interface per service, implemented by the server and generated for the client from its `Contract` companion, so a mismatch fails to compile
+- typed `Request` / `Response` with kotlinx.serialization and routes bound per call (`call(Api::op, Get("/path"))`)
+- graph nodes through `graph.serve(Contract, implementation)` and `graph.remote(Contract, link)`
+- deadlines, retries, typed failures and interceptors for telemetry, security and application concerns
+- mountable onto Spring WebFlux on JVM (`toRouter()`) or Cloudflare Workers on JS (`Hono.mount`)
 
 ### Navigation
 
@@ -318,7 +315,7 @@ Reaktor ships a unified native toolchain path:
 
 ### Background work
 
-`reaktor-work` abstracts platform-native task schedulers behind a unified API for sync, token refresh, analytics upload, media upload, maintenance, and related background jobs.
+`reaktor-work` still contains the legacy Meeseeks facade and placeholder worker bodies. The selected replacement removes Meeseeks and separates WorkStore, WorkRuntime and WorkScheduler, using WorkManager, BGTaskScheduler, browser hosts, Cloudflare Workflows/Queues/GCP Pub/Sub and Spring Quartz/queues/GCP Pub/Sub directly. These profiles remain proposed until qualified. See the [Work architecture](https://reaktor.build/docs/reaktor-work) for contracts and platform boundaries.
 
 ### Telemetry
 
@@ -334,7 +331,7 @@ Reaktor is a composite Gradle build and provides its own internal plugins from `
 Important build characteristics:
 - Kotlin Multiplatform is the default for all modules
 - native dependencies such as Hermes and FlatBuffers are bootstrapped into `.github_modules`
-- generated JS exports live under `*/ts/export`
+- generated JS exports live under `*/build/dependeasy/kotlin/library`
 - consumer repos such as BestBuds use `includeBuild("../reaktor")`
 - KSP is used for compile-time code generation
 
@@ -347,10 +344,10 @@ That means changes in `reaktor` are immediately visible to product repos using t
 - Android SDK
 - Xcode + iOS platform for Darwin targets
 - CMake and Ninja for native modules
-- CocoaPods for iOS dependencies
+- Xcode and SwiftPM for iOS dependencies
 
 Detailed setup:
-- [SETUP.md](/Users/ovd/dev/reaktor/SETUP.md)
+- [SETUP.md](docs/SETUP.md)
 
 ### Build the framework
 
@@ -363,7 +360,6 @@ Detailed setup:
 ```bash
 ./gradlew :reaktor-graph:allTests
 ./gradlew :reaktor-graph-port:allTests
-./gradlew :compose-flow:reportParity
 ./gradlew :reaktor-flow:jvmTest
 ./gradlew :reaktor-ffi:assembleDebug
 ./gradlew :reaktor-flexbuffer:assembleDebug
@@ -382,7 +378,7 @@ When working on the graph/editor stack:
 When working on framework-wide changes that affect BestBuds desktop:
 
 ```bash
-cd /Users/ovd/dev/bestbuds
+cd ../bestbuds
 ./gradlew :engine:compileKotlin :reaktorDesktop:compileKotlin --no-daemon --console=plain
 ```
 
@@ -390,22 +386,22 @@ cd /Users/ovd/dev/bestbuds
 
 | Document | Purpose |
 | --- | --- |
-| [SETUP.md](/Users/ovd/dev/reaktor/SETUP.md) | local machine setup and build prerequisites |
-| [LLM_CONTEXT.md](/Users/ovd/dev/reaktor/LLM_CONTEXT.md) | architecture context for AI assistants |
-| [reaktor-core](/Users/ovd/dev/reaktor/reaktor-core/README.md) | core runtime layer |
-| [reaktor-graph](/Users/ovd/dev/reaktor/reaktor-graph/README.md) | graph runtime |
-| [compose-flow](/Users/ovd/dev/reaktor/compose-flow/README.md) | generic flow substrate |
-| [reaktor-flow](/Users/ovd/dev/reaktor/reaktor-flow/README.md) | Reaktor graph scene/editor layer |
-| [reaktor-auth](/Users/ovd/dev/reaktor/reaktor-auth/README.md) | authentication and RBAC |
-| [reaktor-auth/TECHNICAL_README.md](/Users/ovd/dev/reaktor/reaktor-auth/TECHNICAL_README.md) | auth implementation details |
-| [reaktor-auth/WEB_IMPLEMENTATION_SUMMARY.md](/Users/ovd/dev/reaktor/reaktor-auth/WEB_IMPLEMENTATION_SUMMARY.md) | web auth specifics |
-| [reaktor-db](/Users/ovd/dev/reaktor/reaktor-db/README.md) | database and persistence |
-| [reaktor-cloudflare](/Users/ovd/dev/reaktor/reaktor-cloudflare/README.md) | Cloudflare Workers integration |
-| [reaktor-google](/Users/ovd/dev/reaktor/reaktor-google/README.md) | Google Cloud Pub/Sub |
-| [reaktor-ffi](/Users/ovd/dev/reaktor/reaktor-ffi/README.md) | native bridge layer |
-| [reaktor-flexbuffer](/Users/ovd/dev/reaktor/reaktor-flexbuffer/README.md) | FlexBuffers serialization |
-| [reaktor-work](/Users/ovd/dev/reaktor/reaktor-work/README.md) | background task orchestration |
-| [tools/maestro](/Users/ovd/dev/reaktor/tools/maestro/README.md) | mobile E2E testing |
+| [SETUP.md](docs/SETUP.md) | local machine setup and build prerequisites |
+| [LLM_CONTEXT.md](docs/LLM_CONTEXT.md) | architecture context for AI assistants |
+| [reaktor-core](plane-origin/reaktor-core/README.md) | core runtime layer |
+| [reaktor-graph](plane-origin/reaktor-graph/README.md) | graph runtime |
+| [compose-flow](compose-flow/README.md) | generic flow substrate |
+| [reaktor-flow](reaktor-flow/README.md) | Reaktor graph scene/editor layer |
+| [reaktor-auth](plane-identity/reaktor-auth/README.md) | authentication and RBAC |
+| [reaktor-auth/TECHNICAL_README.md](plane-identity/reaktor-auth/TECHNICAL_README.md) | auth implementation details |
+| [reaktor-auth/WEB_IMPLEMENTATION_SUMMARY.md](plane-identity/reaktor-auth/WEB_IMPLEMENTATION_SUMMARY.md) | web auth specifics |
+| [reaktor-db](plane-data/reaktor-db/README.md) | database and persistence |
+| [reaktor-cloudflare](plane-cloud/reaktor-cloudflare/README.md) | Cloudflare Workers integration |
+| [reaktor-google](plane-platform/reaktor-google/README.md) | Google Cloud Pub/Sub |
+| [reaktor-ffi](plane-origin/reaktor-ffi/README.md) | native bridge layer |
+| [reaktor-flexbuffer](plane-origin/reaktor-flexbuffer/README.md) | FlexBuffers serialization |
+| [reaktor-work](plane-work/reaktor-work/README.md) | background task orchestration |
+| [tools/maestro](tools/maestro/README.md) | mobile E2E testing |
 
 ## Technology stack
 

@@ -1,0 +1,18 @@
+namespace bench.fb;
+
+table Person {
+  id: long;
+  score: double;
+  balance: double;
+  age: int;
+  level: int;
+  active: bool;
+  name: string;
+  email: string;
+}
+
+table PersonList {
+  people: [Person];
+}
+
+root_type PersonList;

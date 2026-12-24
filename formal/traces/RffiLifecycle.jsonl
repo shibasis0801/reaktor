@@ -1,0 +1,3 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"reaktor-ffi","spec":"RffiLifecycle","action":"Init","actor":"c1","state":{"active":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"reaktor-ffi","spec":"RffiLifecycle","action":"TryAcquire","actor":"c1","state":{"active":1}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":2,"module":"reaktor-ffi","spec":"RffiLifecycle","action":"ReleaseHandler","actor":"c1","state":{"active":0}}

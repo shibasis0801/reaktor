@@ -1,0 +1,4 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"reaktor-ffi","spec":"RffiShmRing","action":"Init","actor":"c1","state":{"tail":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"reaktor-ffi","spec":"RffiShmRing","action":"ProdWritePayload","actor":"c1","state":{"tail":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":2,"module":"reaktor-ffi","spec":"RffiShmRing","action":"ProdPublishTail","actor":"c1","state":{"tail":1}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":3,"module":"reaktor-ffi","spec":"RffiShmRing","action":"ProdCheckDoorbell","actor":"c1","state":{"tail":1}}

@@ -1,0 +1,35 @@
+cmake_minimum_required(VERSION 3.20)
+project(reaktor_work LANGUAGES C CXX)
+
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS OFF)
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+option(RWORK_SANITIZE "Enable AddressSanitizer and UndefinedBehaviorSanitizer" OFF)
+if(RWORK_SANITIZE)
+    add_compile_options(-fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer)
+    add_link_options(-fsanitize=address,undefined -fno-sanitize-recover=all)
+endif()
+
+add_library(reaktor_work SHARED src/rwork.cpp src/effect_key.cpp)
+target_include_directories(reaktor_work PUBLIC include)
+target_compile_options(reaktor_work PRIVATE -Wall -Wextra -Wpedantic)
+
+include(CTest)
+if(BUILD_TESTING)
+    add_executable(rwork_cpp_test ../../commonTest/cpp/RworkTest.cpp)
+    target_compile_options(rwork_cpp_test PRIVATE -UNDEBUG)
+    target_link_libraries(rwork_cpp_test PRIVATE reaktor_work)
+    add_test(NAME rwork_cpp_reducer COMMAND rwork_cpp_test)
+
+    add_executable(rwork_c11_test ../../commonTest/cpp/RworkCTest.c)
+    target_compile_options(rwork_c11_test PRIVATE -UNDEBUG)
+    target_link_libraries(rwork_c11_test PRIVATE reaktor_work)
+    add_test(NAME rwork_c11_abi COMMAND rwork_c11_test)
+
+    add_executable(rwork_parity ../../commonTest/cpp/ParityCli.cpp)
+    target_link_libraries(rwork_parity PRIVATE reaktor_work)
+endif()

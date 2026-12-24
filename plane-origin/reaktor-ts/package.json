@@ -1,0 +1,15 @@
+{
+  "name": "@reaktor/ts-workspace",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test test/fnv1a32.test.mjs test/go_compiler.test.mjs && node test/vertical_slice.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reaktor.build/schemas/formal-trace-event-v1.json",
+  "title": "Reaktor Bond-1 Trace Validation Event (JSONL Line)",
+  "description": "One abstract transition emitted by a Kotlin/C++ test or deterministic simulation for TLA+ TLC trace validation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "seq", "module", "spec", "action", "actor", "state"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "reaktor.formal.trace/v1"
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Monotonic 0-based event index within one trace file."
+    },
+    "module": {
+      "type": "string",
+      "minLength": 1
+    },
+    "spec": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Target TLA+ module name without .tla extension."
+    },
+    "action": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Exact TLA+ action name corresponding to the runtime transition."
+    },
+    "actor": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Logical caller, worker, seat, or process identifier."
+    },
+    "args": {
+      "type": "object",
+      "description": "Abstract action parameters mapped to TLA+ constants/values."
+    },
+    "state": {
+      "type": "object",
+      "description": "Observable post-action abstract state projection checked against TLA+ variables."
+    },
+    "outcome": {
+      "type": ["string", "null"],
+      "description": "Optional mapped outcome tag (e.g. Ok, Rejected, Unavailable, OutcomeUnknown)."
+    }
+  }
+}

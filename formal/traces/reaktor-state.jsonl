@@ -1,0 +1,2 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"reaktor-state","spec":"ChoiceMask","action":"Init","actor":"runtime","state":{"value":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"reaktor-state","spec":"ChoiceMask","action":"Finish","actor":"runtime","state":{"value":1}}

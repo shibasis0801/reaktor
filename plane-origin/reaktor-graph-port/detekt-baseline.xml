@@ -1,0 +1,514 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>AnnotationOnSeparateLine:GraphDefinition.kt:GraphDefinitionDsl$@Deprecated(GRAPH_V2_DEPRECATION, level = DeprecationLevel.WARNING) @DslMarker annotation</ID>
+    <ID>AnnotationOnSeparateLine:GraphDefinition.kt:Incidence$@Deprecated(GRAPH_V2_DEPRECATION, level = DeprecationLevel.WARNING) @Serializable data</ID>
+    <ID>AnnotationOnSeparateLine:GraphDefinition.kt:NodeDefinition$@Deprecated(GRAPH_V2_DEPRECATION, level = DeprecationLevel.WARNING) @Serializable data</ID>
+    <ID>AnnotationOnSeparateLine:GraphDefinition.kt:PortDefinition$@Deprecated(GRAPH_V2_DEPRECATION, level = DeprecationLevel.WARNING) @Serializable data</ID>
+    <ID>AnnotationOnSeparateLine:GraphDefinition.kt:PortPolarity$@Deprecated(GRAPH_V2_DEPRECATION, level = DeprecationLevel.WARNING) @Serializable enum</ID>
+    <ID>AnnotationOnSeparateLine:GraphDefinition.kt:RegionDefinition$@Deprecated(GRAPH_V2_DEPRECATION, level = DeprecationLevel.WARNING) @Serializable data</ID>
+    <ID>AnnotationOnSeparateLine:GraphDefinition.kt:RelationDefinition$@Deprecated(GRAPH_V2_DEPRECATION, level = DeprecationLevel.WARNING) @Serializable data</ID>
+    <ID>BackingPropertyNaming:Port.kt:private val _sequence = atomic(0)</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:GraphDefinition$it.profile.isBlank() || it.contract.isBlank()</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:GraphDefinition$owners[end.node]?.ports?.none { it.id == end.port } != false</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:GraphDefinition$region.parent == null || owners[container]?.region != region.parent</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:GraphDefinitionBuilder$regions += RegionDefinition(id, label, parent, container)</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:GraphDefinitionBuilder$relations += RelationDefinition(id, kind, incidences.toList())</ID>
+    <ID>BinaryExpressionWrapping:PortCapabilityIntegrationTest.kt:PortCapabilityIntegrationTest$Key("left") to (consumerOwner.registerConsumer&lt;String&gt;("left") as dev.shibasis.reaktor.portgraph.port.ConsumerPort&lt;Any&gt;)</ID>
+    <ID>BinaryExpressionWrapping:PortCapabilityIntegrationTest.kt:PortCapabilityIntegrationTest$Key("right") to (providerOwner.registerProvider("right", "hello") as dev.shibasis.reaktor.portgraph.port.ProviderPort&lt;Any&gt;)</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$group.id.isNotBlank() &amp;&amp; group.id.length &lt;= 160 &amp;&amp; group.title.isNotBlank() &amp;&amp; group.title.length &lt;= 200 &amp;&amp; group.nodes.isNotEmpty() &amp;&amp; group.nodes.size &lt;= 500 &amp;&amp; group.nodes.distinct().size == group.nodes.size &amp;&amp; group.nodes.all { it in selection.nodes }</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$id !in reasons</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$id in selection.nodes &amp;&amp; reason.length &lt;= 2000</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$it in selection.nodes</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$it.from in reasons &amp;&amp; it.to in reasons</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$it.from in reasons &amp;&amp; it.to in reasons &amp;&amp; (request.kinds.isEmpty() || it.kind in request.kinds)</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$it.kind in request.kinds</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$it.to in reasons</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$next += id</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$reason.length &lt;= 2000</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$reasons.size &lt; request.limit</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$reasons[id] = "Matches: ${matches.joinToString()}"</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$request.kinds.isEmpty() || it.kind in request.kinds</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$selection.edges == null || selection.edges.size &lt;= 5000 &amp;&amp; selection.edges.distinct().size == selection.edges.size</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$selection.edges.distinct().size == selection.edges.size</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$selection.edges.size &lt;= 5000 &amp;&amp; selection.edges.distinct().size == selection.edges.size</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$selection.id.isNotBlank() &amp;&amp; selection.id.length &lt;= 160 &amp;&amp; selection.title.isNotBlank() &amp;&amp; selection.title.length &lt;= 200</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$selection.nodes.distinct().size == selection.nodes.size</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$selection.nodes.isNotEmpty() &amp;&amp; selection.nodes.size &lt;= 500 &amp;&amp; selection.nodes.distinct().size == selection.nodes.size</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$selection.reasons.size &lt;= 500 &amp;&amp; selection.reasons.all { (id, reason) -&gt; id in selection.nodes &amp;&amp; reason.length &lt;= 2000 }</ID>
+    <ID>BinaryExpressionWrapping:Subgraph.kt:SearchGraph$selection.title.length &lt;= 200</ID>
+    <ID>BinaryExpressionWrapping:SubgraphTest.kt:SubgraphTest$grouped.groups + grouped.groups.first()</ID>
+    <ID>BinaryExpressionWrapping:Traversal.kt:(this as? Unique)?.label?.takeIf { it.isNotBlank() }?.let { "'$it'" } ?: toString()</ID>
+    <ID>BinaryExpressionWrapping:Traversal.kt:--waiting[dependent] == 0</ID>
+    <ID>BinaryExpressionWrapping:Traversal.kt:ready.binarySearch(dependent) + 1</ID>
+    <ID>BinaryExpressionWrapping:Traversal.kt:step.depth + 1</ID>
+    <ID>BinaryExpressionWrapping:connect.kt:failures += "Type mismatch for key='${key.key}': consumer='${consumerPort.type.type}' provider='${providerPort.type.type}'"</ID>
+    <ID>BlankLineBetweenWhenConditions:connect.kt:when { providerPort == null -&gt; failures += "Missing provider for key='${key.key}' type='${consumerPort.type.type}'" consumerPort.type != providerPort.type -&gt; failures += "Type mismatch for key='${key.key}': consumer='${consumerPort.type.type}' provider='${providerPort.type.type}'" else -&gt; connect(consumerPort, providerPort) .onSuccess(edges::add) .onFailure { failures += it.message ?: "Failed to connect key='${key.key}'" } }</ID>
+    <ID>ComplexCondition:connect.kt:consumers.size == 1 &amp;&amp; providers.size == 1 &amp;&amp; consumers.keys.first() == providers.keys.first() &amp;&amp; consumers.values.first().type == providers.values.first().type</ID>
+    <ID>CyclomaticComplexMethod:GraphDefinition.kt:GraphDefinition$fun problems: List&lt;String&gt;</ID>
+    <ID>CyclomaticComplexMethod:Subgraph.kt:SearchGraph$fun query: SubgraphResult</ID>
+    <ID>CyclomaticComplexMethod:Subgraph.kt:SearchGraph$fun validate</ID>
+    <ID>EnterpriseNoiseName:PortCapability.kt:PortCapabilityImpl : PortCapability</ID>
+    <ID>EnterpriseNoiseName:Unique.kt:UniqueImpl : Unique</ID>
+    <ID>FunctionExpressionBody:ConsumerPort.kt:ConsumerPort${ return impl ?: error("Can't invoke functions through unconnected ports. ${toString()}") }</ID>
+    <ID>FunctionExpressionBody:ConsumerPort.kt:{ return consumerPorts.get(type, key) as? ConsumerPort&lt;Functionality&gt; }</ID>
+    <ID>FunctionExpressionBody:ConsumerPort.kt:{ return getConsumer(Key(key), Type&lt;Functionality&gt;()) }</ID>
+    <ID>FunctionExpressionBody:ConsumerPort.kt:{ return registerConsumer(Key(key), Type&lt;Functionality&gt;()) }</ID>
+    <ID>FunctionExpressionBody:PortCapability.kt:PortCapability${ return getConsumer(keyType.key, keyType.type) }</ID>
+    <ID>FunctionExpressionBody:PortCapability.kt:PortCapability${ return getProvider(keyType.key, keyType.type) }</ID>
+    <ID>FunctionExpressionBody:PortCapability.kt:PortCapability${ return registerConsumer(keyType.key, keyType.type) }</ID>
+    <ID>FunctionExpressionBody:PortCapability.kt:PortCapability${ return registerProvider(keyType.key, keyType.type, impl) }</ID>
+    <ID>FunctionExpressionBody:PortGraph.kt:PortGraph${ return "[PortGraph] label='$label' id='$id' nodes=${nodes.size}" }</ID>
+    <ID>FunctionExpressionBody:PortNode.kt:PortNode${ return "[${this::class.simpleName}] label='$label' id='$id' inputs=${consumerPorts.flattenedValues().size} outputs=${providerPorts.flattenedValues().size}" }</ID>
+    <ID>FunctionExpressionBody:ProviderPort.kt:ProviderPort${ return "${super.toString()} Consumers=${edges.size}" }</ID>
+    <ID>FunctionExpressionBody:ProviderPort.kt:{ return getProvider(Key(key), Type&lt;Functionality&gt;()) }</ID>
+    <ID>FunctionExpressionBody:ProviderPort.kt:{ return providerPorts.get(type, key) as? ProviderPort&lt;Functionality&gt; }</ID>
+    <ID>FunctionExpressionBody:ProviderPort.kt:{ return registerProvider(Key(key), Type&lt;Functionality&gt;(), impl) }</ID>
+    <ID>FunctionLiteral:GraphDefinition.kt:GraphDefinition$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:GraphDefinitionTest.kt:GraphDefinitionTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:LiveGraphReadTest.kt:LiveGraphReadTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Subgraph.kt:SearchGraph$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Subgraph.kt:SubgraphResult$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:SubgraphTest.kt:SubgraphTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Traversal.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:TraversalTest.kt:TraversalTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionNaming:Port.kt:Type.Companion$@JsExport.Ignore fun&lt;T: Any&gt; Type</ID>
+    <ID>FunctionNaming:Port.kt:Type.Companion$@JsExport.Ignore inline fun&lt;reified T&gt; Type</ID>
+    <ID>FunctionNaming:PortGraph.kt:fun&lt;G: PortGraph&lt;G, N&gt;, N: PortNode&lt;G&gt;&gt; G.Graph: G</ID>
+    <ID>FunctionNaming:PortNode.kt:fun&lt;G: PortGraph&lt;G, N&gt;, N: PortNode&lt;G&gt;&gt; G.Node: N</ID>
+    <ID>FunctionStartOfBodySpacing:connect.kt:@JsExport @JsName("connectPort") fun connectPort</ID>
+    <ID>FunctionStartOfBodySpacing:connect.kt:inline fun &lt;reified C : Any&gt; disconnect</ID>
+    <ID>ImportOrdering:Edge.kt:import dev.shibasis.reaktor.portgraph.Unique import dev.shibasis.reaktor.portgraph.UniqueImpl import dev.shibasis.reaktor.portgraph.attach.Attachable import dev.shibasis.reaktor.portgraph.attach.Attachments import dev.shibasis.reaktor.portgraph.port.PortCapability import dev.shibasis.reaktor.portgraph.port.PortEvent import dev.shibasis.reaktor.portgraph.port.ProviderPort import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.traversal.Visitable import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:PortCapability.kt:import kotlin.js.JsExport import kotlinx.atomicfu.atomic</ID>
+    <ID>ImportOrdering:PortNode.kt:import dev.shibasis.reaktor.portgraph.Unique import dev.shibasis.reaktor.portgraph.attach.Attachable import dev.shibasis.reaktor.portgraph.attach.Attachments import dev.shibasis.reaktor.portgraph.graph.PortGraph import dev.shibasis.reaktor.portgraph.port.PortCapability import dev.shibasis.reaktor.portgraph.port.PortCapabilityImpl import dev.shibasis.reaktor.portgraph.port.flattenedValues import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.port.ProviderPort import dev.shibasis.reaktor.portgraph.port.KeyType import dev.shibasis.reaktor.portgraph.port.registerConsumer import dev.shibasis.reaktor.portgraph.port.registerProvider import dev.shibasis.reaktor.portgraph.traversal.Visitable import kotlin.js.JsExport import kotlin.uuid.Uuid</ID>
+    <ID>ImportOrdering:ProviderPort.kt:import dev.shibasis.reaktor.portgraph.graph.disconnectInternal import dev.shibasis.reaktor.portgraph.edge.Edge import dev.shibasis.reaktor.portgraph.port.Type.Companion.Type import kotlin.js.JsExport import kotlin.js.JsName import kotlin.properties.PropertyDelegateProvider import kotlin.properties.ReadOnlyProperty</ID>
+    <ID>ImportOrdering:SubgraphTest.kt:import kotlin.test.Test import kotlin.test.assertEquals import kotlin.test.assertFailsWith import kotlin.test.assertTrue import kotlinx.serialization.encodeToString import kotlinx.serialization.json.Json</ID>
+    <ID>ImportOrdering:connect.kt:import dev.shibasis.reaktor.portgraph.edge.Edge import dev.shibasis.reaktor.portgraph.port.Key import dev.shibasis.reaktor.portgraph.port.PortCapability import dev.shibasis.reaktor.portgraph.port.PortEvent import dev.shibasis.reaktor.portgraph.port.ProviderPort import dev.shibasis.reaktor.portgraph.port.ConsumerPort import kotlin.js.JsExport import kotlin.js.JsName import kotlin.reflect.KClass</ID>
+    <ID>Indentation:Port.kt:Port$ </ID>
+    <ID>Indentation:ProviderPort.kt:ProviderPort$ </ID>
+    <ID>Indentation:connect.kt: </ID>
+    <ID>LargeClass:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest</ID>
+    <ID>LongMethod:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$@Test fun allThirtyDesignsCompileValidateAndRoundTrip</ID>
+    <ID>MaxLineLength:ConsumerPort.kt:ConsumerPort$open fun edgeTo: Edge&lt;Functionality&gt;</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:GraphDefinition$if (owners[end.node]?.ports?.none { it.id == end.port } != false) add("Unknown endpoint: ${relation.id}/${end.node}.${end.port}")</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:GraphDefinition$if (region.parent == null || owners[container]?.region != region.parent) add("Invalid region container: ${region.id}")</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:GraphDefinition$node.ports.forEach { if (it.profile.isBlank() || it.contract.isBlank()) add("Incomplete port: ${node.id}.${it.id}") }</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:GraphDefinitionBuilder$fun region</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:GraphDefinitionBuilder$fun relation</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:GraphDefinitionBuilder$internal</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:NodeDefinition$@Serializable</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:PortDefinition$@Serializable</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:RegionDefinition$@Serializable</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertEquals("group", Json.decodeFromString&lt;GraphDefinition&gt;(Json.encodeToString(graph)).regions.last().container)</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertFailsWith&lt;IllegalArgumentException&gt; { graphDefinition("g", "r1") { region("a", "A", "b"); region("b", "B", "a") } }</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertTrue(graph.copy(regions = graph.regions + RegionDefinition("other", "Other", "root", "group")).problems().any { it.startsWith("Duplicate region container") })</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$for (i in 0..2) node("replica$i", "Replica $i", "N25", "cloud", ports = listOf(PortDefinition("vote", "P03", "VoteV1", PortPolarity.Offer)))</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$val invalid = GraphDefinition("g", "r1", listOf(RegionDefinition("root", "Root")), emptyList(), listOf(RelationDefinition("r", "H09", listOf(Incidence("missing", "p", "input"), Incidence("missing", "p", "input")))))</ID>
+    <ID>MaxLineLength:LiveGraphReadTest.kt:LiveGraphReadTest$assertTrue(race.failures.isEmpty(), "readers saw ${race.failures.size} failures, first: ${race.failures.firstOrNull()}")</ID>
+    <ID>MaxLineLength:LiveGraphReadTest.kt:LiveGraphReadTest$val race = race(readers = 2, read = { providerPort.edges.values.toList().size }, write = { providerPort.close() })</ID>
+    <ID>MaxLineLength:PortCapabilityIntegrationTest.kt:PortCapabilityIntegrationTest$val consumers = mapOf(Key("left") to (consumerOwner.registerConsumer&lt;String&gt;("left") as dev.shibasis.reaktor.portgraph.port.ConsumerPort&lt;Any&gt;))</ID>
+    <ID>MaxLineLength:PortCapabilityIntegrationTest.kt:PortCapabilityIntegrationTest$val providers = mapOf(Key("right") to (providerOwner.registerProvider("right", "hello") as dev.shibasis.reaktor.portgraph.port.ProviderPort&lt;Any&gt;))</ID>
+    <ID>MaxLineLength:PortNode.kt:PortNode$override</ID>
+    <ID>MaxLineLength:PortNode.kt:PortNode$return "[${this::class.simpleName}] label='$label' id='$id' inputs=${consumerPorts.flattenedValues().size} outputs=${providerPorts.flattenedValues().size}"</ID>
+    <ID>MaxLineLength:ProviderPort.kt:fun</ID>
+    <ID>MaxLineLength:ProviderPort.kt:inline</ID>
+    <ID>MaxLineLength:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$graphDefinition</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$edges.filter { it.from in byId &amp;&amp; it.to in byId &amp;&amp; (request.kinds.isEmpty() || it.kind in request.kinds) }</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$group.nodes.isNotEmpty()</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$if</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$ranked.take((request.limit - reasons.size).coerceAtLeast(0)).forEach { (id, _, matches) -&gt; if (id !in reasons) reasons[id] = "Matches: ${matches.joinToString()}" }</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$require(resolved.missingNodes.isEmpty() &amp;&amp; resolved.missingEdges.isEmpty()) { "The selection contains unavailable nodes or relationships" }</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$require(selection.edges == null || selection.edges.size &lt;= 5000 &amp;&amp; selection.edges.distinct().size == selection.edges.size) { "Select distinct relationships" }</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$require(selection.groups.size &lt;= 100 &amp;&amp; selection.groups.map { it.id }.distinct().size == selection.groups.size) { "Use at most 100 distinct groups" }</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$require(selection.id.isNotBlank() &amp;&amp; selection.id.length &lt;= 160 &amp;&amp; selection.title.isNotBlank() &amp;&amp; selection.title.length &lt;= 200) { "Name this subgraph" }</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$require(selection.intent.length &lt;= 4000 &amp;&amp; selection.revision &gt; 0 &amp;&amp; selection.status in setOf("draft", "saved")) { "Invalid subgraph metadata" }</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$require(selection.nodes.isNotEmpty() &amp;&amp; selection.nodes.size &lt;= 500 &amp;&amp; selection.nodes.distinct().size == selection.nodes.size) { "Select 1–500 distinct nodes" }</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$require(selection.reasons.size &lt;= 500 &amp;&amp; selection.reasons.all { (id, reason) -&gt; id in selection.nodes &amp;&amp; reason.length &lt;= 2000 }) { "Reasons must describe selected nodes" }</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph$return SubgraphResult(id, revision, reasons.keys.map(byId::getValue), edges.filter { it.from in reasons &amp;&amp; it.to in reasons &amp;&amp; (request.kinds.isEmpty() || it.kind in request.kinds) }, reasons, truncated)</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchGraph.Companion$val StopWords = setOf("the", "and", "for", "with", "from", "want", "that", "this", "have", "into", "able", "study", "work", "project", "should", "would")</ID>
+    <ID>MaxLineLength:Subgraph.kt:SearchNode$data</ID>
+    <ID>MaxLineLength:Subgraph.kt:SubgraphQuery$data</ID>
+    <ID>MaxLineLength:Subgraph.kt:SubgraphResolution$data</ID>
+    <ID>MaxLineLength:Subgraph.kt:SubgraphResult$data</ID>
+    <ID>MaxLineLength:Subgraph.kt:SubgraphResult$fun proposal</ID>
+    <ID>MaxLineLength:SubgraphTest.kt:SubgraphTest$assertFailsWith&lt;IllegalArgumentException&gt; { graph.validate(grouped.copy(groups = grouped.groups + grouped.groups.first())) }</ID>
+    <ID>MaxLineLength:SubgraphTest.kt:SubgraphTest$assertFailsWith&lt;IllegalArgumentException&gt; { graph.validate(grouped.copy(groups = listOf(SubgraphGroup("bad", "Unknown", listOf("elsewhere"))))) }</ID>
+    <ID>MaxLineLength:SubgraphTest.kt:SubgraphTest$private val graph = SearchGraph("system:dev", "r1", listOf(SearchNode("chat", "Chat"), SearchNode("outbox", "Outbox"), SearchNode("feed", "Feed")), listOf(SearchEdge("send", "chat", "outbox", "calls"), SearchEdge("read", "feed", "chat", "calls")))</ID>
+    <ID>MaxLineLength:SubgraphTest.kt:SubgraphTest$val grouped = selection.copy(groups = listOf(SubgraphGroup("week1", "Week 1", listOf("chat")), SubgraphGroup("week2", "Week 2", listOf("outbox"))))</ID>
+    <ID>MaxLineLength:Traversal.kt:cycle(before, waiting).zipWithNext { waits, on -&gt; "${elements[waits].name()} waits on ${elements[on].name()}" }.joinToString(", ")</ID>
+    <ID>MaxLineLength:Traversal.kt:fun</ID>
+    <ID>MaxLineLength:Traversal.kt:if (enter(step.element)) relation.next(step.element).forEach { if (seen.add(it)) queue.addLast(Step.Enter(it, step.element, step.depth + 1)) }</ID>
+    <ID>MaxLineLength:Traversal.kt:private fun Visitable.name: String</ID>
+    <ID>MaxLineLength:Traversal.kt:unblocks[next].forEach { dependent -&gt; if (--waiting[dependent] == 0) ready.add(-(ready.binarySearch(dependent) + 1), dependent) }</ID>
+    <ID>MaxLineLength:TraversalTest.kt:TraversalTest$Step.Leave(branch, root, 1)</ID>
+    <ID>MaxLineLength:TraversalTest.kt:TraversalTest$assertEquals(listOf(Step.Enter(root, null, 0), Step.Enter(left, root, 1), Step.Enter(right, root, 1), Step.Enter(leaf, left, 2)), root.breadthFirst(relation).toList())</ID>
+    <ID>MaxLineLength:TraversalTest.kt:TraversalTest$assertEquals(listOf(Step.Enter(root, null, 0), Step.Leave(root, null, 0)), root.depthFirst(relation) { false }.toList())</ID>
+    <ID>MaxLineLength:TraversalTest.kt:TraversalTest$assertEquals(listOf(root, left, right), root.breadthFirst(relation) { it !== left &amp;&amp; it !== right }.map { it.element }.toList())</ID>
+    <ID>MaxLineLength:TraversalTest.kt:TraversalTest$val cycle = Relation { when (it) { nodes[0] -&gt; sequenceOf(nodes[1]); nodes[1] -&gt; sequenceOf(nodes[0]); else -&gt; emptySequence() } }</ID>
+    <ID>MaxLineLength:TraversalTest.kt:TraversalTest$val relation = Relation { when (it) { root -&gt; sequenceOf(branch); branch -&gt; sequenceOf(leaf); else -&gt; emptySequence() } }</ID>
+    <ID>MaxLineLength:TraversalTest.kt:TraversalTest$val relation = Relation { when (it) { root -&gt; sequenceOf(left, right); left -&gt; sequenceOf(leaf); right -&gt; sequenceOf(root, leaf); else -&gt; emptySequence() } }</ID>
+    <ID>MaxLineLength:connect.kt:failures += "Type mismatch for key='${key.key}': consumer='${consumerPort.type.type}' provider='${providerPort.type.type}'"</ID>
+    <ID>MaximumLineLength:ConsumerPort.kt:ConsumerPort$)</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:GraphDefinition$)</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:GraphDefinition$}</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:GraphDefinitionBuilder${</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:GraphDefinitionBuilder$}</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:NodeDefinition$)</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:PortDefinition$)</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:RegionDefinition$)</ID>
+    <ID>MaximumLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$)</ID>
+    <ID>MaximumLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$}</ID>
+    <ID>MaximumLineLength:LiveGraphReadTest.kt:LiveGraphReadTest$)</ID>
+    <ID>MaximumLineLength:PortCapabilityIntegrationTest.kt:PortCapabilityIntegrationTest$)</ID>
+    <ID>MaximumLineLength:PortNode.kt:PortNode$"</ID>
+    <ID>MaximumLineLength:PortNode.kt:PortNode$=</ID>
+    <ID>MaximumLineLength:ProviderPort.kt:{</ID>
+    <ID>MaximumLineLength:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest${</ID>
+    <ID>MaximumLineLength:Subgraph.kt:SearchGraph$)</ID>
+    <ID>MaximumLineLength:Subgraph.kt:SearchGraph$-&gt;</ID>
+    <ID>MaximumLineLength:Subgraph.kt:SearchGraph$}</ID>
+    <ID>MaximumLineLength:Subgraph.kt:SearchGraph.Companion$)</ID>
+    <ID>MaximumLineLength:Subgraph.kt:SearchNode$)</ID>
+    <ID>MaximumLineLength:Subgraph.kt:SubgraphQuery$)</ID>
+    <ID>MaximumLineLength:Subgraph.kt:SubgraphResolution$)</ID>
+    <ID>MaximumLineLength:Subgraph.kt:SubgraphResult$)</ID>
+    <ID>MaximumLineLength:Subgraph.kt:SubgraphResult${</ID>
+    <ID>MaximumLineLength:SubgraphTest.kt:SubgraphTest$)</ID>
+    <ID>MaximumLineLength:SubgraphTest.kt:SubgraphTest$}</ID>
+    <ID>MaximumLineLength:Traversal.kt:)</ID>
+    <ID>MaximumLineLength:Traversal.kt:{</ID>
+    <ID>MaximumLineLength:Traversal.kt:}</ID>
+    <ID>MaximumLineLength:TraversalTest.kt:TraversalTest$)</ID>
+    <ID>MaximumLineLength:TraversalTest.kt:TraversalTest$}</ID>
+    <ID>MaximumLineLength:connect.kt:"</ID>
+    <ID>MixedConditionOperators:Subgraph.kt:SearchGraph$selection.edges.size &lt;= 5000 &amp;&amp; selection.edges.distinct().size == selection.edges.size</ID>
+    <ID>MultiLineIfElse:Subgraph.kt:SearchGraph$truncated = true</ID>
+    <ID>MultiStatementLine:GraphDefinition.kt:GraphDefinition$;</ID>
+    <ID>MultiStatementLine:GraphDefinitionTest.kt:GraphDefinitionTest$;</ID>
+    <ID>MultiStatementLine:InterceptorFixtures.kt:RealGreeter$;</ID>
+    <ID>MultiStatementLine:LiveGraphReadTest.kt:LiveGraphReadTest$;</ID>
+    <ID>MultiStatementLine:PortInterceptorTest.kt:PortInterceptorTest.&lt;no name provided&gt;$;</ID>
+    <ID>MultiStatementLine:Subgraph.kt:SearchGraph$;</ID>
+    <ID>MultiStatementLine:TraversalTest.kt:TraversalTest$;</ID>
+    <ID>NoConsecutiveBlankLines:ProviderPort.kt: </ID>
+    <ID>NoConsecutiveBlankLines:connect.kt: </ID>
+    <ID>NoLineBreakBeforeAssignment:connect.kt:=</ID>
+    <ID>NoUnusedImports:ConsumerPort.kt:dev.shibasis.reaktor.portgraph.port.ConsumerPort.kt</ID>
+    <ID>NoUnusedImports:ProviderPort.kt:dev.shibasis.reaktor.portgraph.port.ProviderPort.kt</ID>
+    <ID>NoWildcardImports:GraphDefinitionTest.kt:import dev.shibasis.reaktor.portgraph.definition.*</ID>
+    <ID>NoWildcardImports:GraphDefinitionTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:RepresentativeDefinitionsTest.kt:import dev.shibasis.reaktor.portgraph.definition.*</ID>
+    <ID>NoWildcardImports:RepresentativeDefinitionsTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:TraversalTest.kt:import dev.shibasis.reaktor.portgraph.traversal.*</ID>
+    <ID>NoWildcardImports:TraversalTest.kt:import kotlin.test.*</ID>
+    <ID>PropertyName:AttachmentTest.kt:AttachmentTest$private val Counter = AttachmentKey&lt;Int&gt;("test.counter")</ID>
+    <ID>PropertyName:AttachmentTest.kt:AttachmentTest$private val Policy = AttachmentKey&lt;String&gt;("test.policy")</ID>
+    <ID>PropertyWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$val invalid = GraphDefinition("g", "r1", listOf(RegionDefinition("root", "Root")), emptyList(), listOf(RelationDefinition("r", "H09", listOf(Incidence("missing", "p", "input"), Incidence("missing", "p", "input")))))</ID>
+    <ID>PropertyWrapping:LiveGraphReadTest.kt:LiveGraphReadTest$val race = race(readers = 2, read = { providerPort.edges.values.toList().size }, write = { providerPort.close() })</ID>
+    <ID>PropertyWrapping:PortCapabilityIntegrationTest.kt:PortCapabilityIntegrationTest$val consumers = mapOf(Key("left") to (consumerOwner.registerConsumer&lt;String&gt;("left") as dev.shibasis.reaktor.portgraph.port.ConsumerPort&lt;Any&gt;))</ID>
+    <ID>PropertyWrapping:PortCapabilityIntegrationTest.kt:PortCapabilityIntegrationTest$val providers = mapOf(Key("right") to (providerOwner.registerProvider("right", "hello") as dev.shibasis.reaktor.portgraph.port.ProviderPort&lt;Any&gt;))</ID>
+    <ID>PropertyWrapping:Subgraph.kt:SearchGraph.Companion$val StopWords = setOf("the", "and", "for", "with", "from", "want", "that", "this", "have", "into", "able", "study", "work", "project", "should", "would")</ID>
+    <ID>PropertyWrapping:SubgraphTest.kt:SubgraphTest$private val graph = SearchGraph("system:dev", "r1", listOf(SearchNode("chat", "Chat"), SearchNode("outbox", "Outbox"), SearchNode("feed", "Feed")), listOf(SearchEdge("send", "chat", "outbox", "calls"), SearchEdge("read", "feed", "chat", "calls")))</ID>
+    <ID>PropertyWrapping:TraversalTest.kt:TraversalTest$val cycle = Relation { when (it) { nodes[0] -&gt; sequenceOf(nodes[1]); nodes[1] -&gt; sequenceOf(nodes[0]); else -&gt; emptySequence() } }</ID>
+    <ID>PropertyWrapping:TraversalTest.kt:TraversalTest$val relation = Relation { when (it) { root -&gt; sequenceOf(branch); branch -&gt; sequenceOf(leaf); else -&gt; emptySequence() } }</ID>
+    <ID>PropertyWrapping:TraversalTest.kt:TraversalTest$val relation = Relation { when (it) { root -&gt; sequenceOf(left, right); left -&gt; sequenceOf(leaf); right -&gt; sequenceOf(root, leaf); else -&gt; emptySequence() } }</ID>
+    <ID>RawStringStateField:Subgraph.kt:Subgraph$val status: String = "draft"</ID>
+    <ID>SpacingAroundColon:ConsumerPort.kt::</ID>
+    <ID>SpacingAroundColon:ConsumerPort.kt:ConsumerPort$:</ID>
+    <ID>SpacingAroundColon:Edge.kt:Edge$:</ID>
+    <ID>SpacingAroundColon:Port.kt:Port$:</ID>
+    <ID>SpacingAroundColon:Port.kt:Type.Companion$:</ID>
+    <ID>SpacingAroundColon:PortCapability.kt:PortCapability$:</ID>
+    <ID>SpacingAroundColon:PortCapability.kt:PortCapabilityImpl$:</ID>
+    <ID>SpacingAroundColon:PortCapability.kt:PortEvent.Connected$:</ID>
+    <ID>SpacingAroundColon:PortCapability.kt:PortEvent.Created$:</ID>
+    <ID>SpacingAroundColon:PortCapability.kt:PortEvent.Disconnected$:</ID>
+    <ID>SpacingAroundColon:PortGraph.kt::</ID>
+    <ID>SpacingAroundColon:PortGraph.kt:PortGraph$:</ID>
+    <ID>SpacingAroundColon:PortNode.kt::</ID>
+    <ID>SpacingAroundColon:PortNode.kt:PortNode$:</ID>
+    <ID>SpacingAroundColon:ProviderPort.kt::</ID>
+    <ID>SpacingAroundColon:ProviderPort.kt:ProviderPort$:</ID>
+    <ID>SpacingAroundColon:Unique.kt:UniqueImpl$:</ID>
+    <ID>SpacingAroundColon:connect.kt::</ID>
+    <ID>SpacingAroundKeyword:Subgraph.kt:SearchGraph$else</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:GraphDefinition.kt:Incidence</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:GraphDefinition.kt:NodeDefinition</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:GraphDefinition.kt:PortDefinition</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:GraphDefinition.kt:PortPolarity</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:GraphDefinition.kt:RelationDefinition</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:ProviderPort.kt:ProviderPort$@Suppress("UNCHECKED_CAST") operator fun&lt;R&gt; invoke: R</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:GraphDefinition.kt:PortPolarity$/** Polarity is contract availability, not the direction of every request/reply message. */</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:GraphDefinition.kt:RelationDefinition$/** Role and ordinal preserve multi-party semantics; this is never an implicit clique of binary edges. */</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:ProviderPort.kt:ProviderPort$/** K1 — see [ConsumerPort.invoke]. */</ID>
+    <ID>StatementWrapping:GraphDefinition.kt:GraphDefinition$;</ID>
+    <ID>StatementWrapping:GraphDefinition.kt:GraphDefinition${ add("Region cycle: ${region.id}"); break }</ID>
+    <ID>StatementWrapping:GraphDefinition.kt:GraphDefinitionBuilder${ regions += RegionDefinition(id, label, parent, container) }</ID>
+    <ID>StatementWrapping:GraphDefinition.kt:GraphDefinitionBuilder${ relations += RelationDefinition(id, kind, incidences.toList()) }</ID>
+    <ID>StatementWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$;</ID>
+    <ID>StatementWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$region("a", "A", "b"); region("b", "B", "a")</ID>
+    <ID>StatementWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$region("root", "Root"); region("child", "Child", "root", "missing")</ID>
+    <ID>StatementWrapping:InterceptorFixtures.kt:RealGreeter$;</ID>
+    <ID>StatementWrapping:InterceptorFixtures.kt:RealGreeter${ calls++; return "hello $name" }</ID>
+    <ID>StatementWrapping:LiveGraphReadTest.kt:LiveGraphReadTest$;</ID>
+    <ID>StatementWrapping:LiveGraphReadTest.kt:LiveGraphReadTest$node.emit(event); changes.get()</ID>
+    <ID>StatementWrapping:LiveGraphReadTest.kt:LiveGraphReadTest${ done.set(true) }</ID>
+    <ID>StatementWrapping:LiveGraphReadTest.kt:LiveGraphReadTest${ write() }</ID>
+    <ID>StatementWrapping:LiveGraphReadTest.kt:LiveGraphReadTest.Contract${ fun call(): Int }</ID>
+    <ID>StatementWrapping:PortInterceptorTest.kt:PortInterceptorTest.&lt;no name provided&gt;$;</ID>
+    <ID>StatementWrapping:PortInterceptorTest.kt:PortInterceptorTest.&lt;no name provided&gt;${ failures += error; throw error }</ID>
+    <ID>StatementWrapping:PortInterceptorTest.kt:PortInterceptorTest.&lt;no name provided&gt;${ proceed() }</ID>
+    <ID>StatementWrapping:Subgraph.kt:SearchGraph$;</ID>
+    <ID>StatementWrapping:Subgraph.kt:SearchGraph$adjacent[from].orEmpty().sortedBy { it.first }.forEach { (id, edge) -&gt; if (id !in reasons) { if (reasons.size &lt; request.limit) { reasons[id] = "${edge.kind}: ${byId.getValue(from).label}"; next += id } else truncated = true } }</ID>
+    <ID>StatementWrapping:Subgraph.kt:SearchGraph${ reasons[id] = "${edge.kind}: ${byId.getValue(from).label}"; next += id }</ID>
+    <ID>StatementWrapping:TraversalTest.kt:TraversalTest$;</ID>
+    <ID>StatementWrapping:TraversalTest.kt:TraversalTest$when (it) { nodes[0] -&gt; sequenceOf(nodes[1]); nodes[1] -&gt; sequenceOf(nodes[0]); else -&gt; emptySequence() }</ID>
+    <ID>StatementWrapping:TraversalTest.kt:TraversalTest$when (it) { root -&gt; sequenceOf(branch); branch -&gt; sequenceOf(leaf); else -&gt; emptySequence() }</ID>
+    <ID>StatementWrapping:TraversalTest.kt:TraversalTest$when (it) { root -&gt; sequenceOf(left, right) left -&gt; sequenceOf(leaf) right -&gt; sequenceOf(leaf, root) else -&gt; emptySequence() }</ID>
+    <ID>StatementWrapping:TraversalTest.kt:TraversalTest$when (it) { root -&gt; sequenceOf(left, right); left -&gt; sequenceOf(leaf); right -&gt; sequenceOf(root, leaf); else -&gt; emptySequence() }</ID>
+    <ID>StringTemplate:PortEdges.kt:PortEdges$${size}</ID>
+    <ID>TypeParameterListSpacing:ConsumerPort.kt:ConsumerPort$&lt;R&gt;</ID>
+    <ID>TypeParameterListSpacing:Edge.kt:Edge$&lt;R&gt;</ID>
+    <ID>TypeParameterListSpacing:Port.kt:Type.Companion$&lt;T: Any&gt;</ID>
+    <ID>TypeParameterListSpacing:Port.kt:Type.Companion$&lt;reified T&gt;</ID>
+    <ID>TypeParameterListSpacing:PortGraph.kt:&lt;G: PortGraph&lt;G, N&gt;, N: PortNode&lt;G&gt;&gt;</ID>
+    <ID>TypeParameterListSpacing:PortGraph.kt:PortGraph$&lt;reified T : N&gt;</ID>
+    <ID>TypeParameterListSpacing:PortNode.kt:&lt;G: PortGraph&lt;G, N&gt;, N: PortNode&lt;G&gt;&gt;</ID>
+    <ID>TypeParameterListSpacing:ProviderPort.kt:ProviderPort$&lt;R&gt;</ID>
+    <ID>TypeParameterListSpacing:connect.kt:&lt;C: Any&gt;</ID>
+    <ID>UnusedParameter:connect.kt:kClass: KClass&lt;C&gt;</ID>
+    <ID>VariableNaming:AttachmentTest.kt:AttachmentTest$private val Counter = AttachmentKey&lt;Int&gt;("test.counter")</ID>
+    <ID>VariableNaming:AttachmentTest.kt:AttachmentTest$private val Policy = AttachmentKey&lt;String&gt;("test.policy")</ID>
+    <ID>WildcardImport:GraphDefinitionTest.kt:import dev.shibasis.reaktor.portgraph.definition.*</ID>
+    <ID>WildcardImport:GraphDefinitionTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:RepresentativeDefinitionsTest.kt:import dev.shibasis.reaktor.portgraph.definition.*</ID>
+    <ID>WildcardImport:RepresentativeDefinitionsTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:TraversalTest.kt:import dev.shibasis.reaktor.portgraph.traversal.*</ID>
+    <ID>WildcardImport:TraversalTest.kt:import kotlin.test.*</ID>
+    <ID>Wrapping:GraphDefinition.kt:GraphDefinition$it.id == end.port</ID>
+    <ID>Wrapping:GraphDefinition.kt:GraphDefinitionBuilder${ regions += RegionDefinition(id, label, parent, container) }</ID>
+    <ID>Wrapping:GraphDefinition.kt:GraphDefinitionBuilder${ relations += RelationDefinition(id, kind, incidences.toList()) }</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$graphDefinition("g", "r1") { region("a", "A", "b"); region("b", "B", "a") }</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$it.startsWith("Duplicate region container")</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$region("a", "A", "b"); region("b", "B", "a")</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$(</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("a", "Actor shard A", "N05", "data", ports = listOf( PortDefinition("mailbox", "P02", "ActorCommandV1", PortPolarity.Offer), PortDefinition("log", "P02", "ActorAppendV1", PortPolarity.Require), PortDefinition("range", "P24", "RangeRefV1", PortPolarity.Neutral), PortDefinition("activation", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("a", "Host cohort A", "N27", "data", ports = listOf( PortDefinition("admit", "P02", "AdmissionRequestV1", PortPolarity.Offer), PortDefinition("epoch", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("a", "World cell A", "N05", "server", ports = listOf( PortDefinition("session", "P02", "WorldSessionV1", PortPolarity.Offer), PortDefinition("authority", "P02", "EntityLeaseV1", PortPolarity.Require), PortDefinition("entity", "P24", "EntityEpochV1", PortPolarity.Neutral), PortDefinition("rules", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("actuator", "Actuator adapter", "N15", "robot", ports = listOf( PortDefinition("move", "P02", "MotionCommandV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("agent", "Agent proposer", "N39", "control", ports = listOf( PortDefinition("proposal", "P01", "EffectProposalV1", PortPolarity.Offer), PortDefinition("identity", "P24", "PrincipalRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("align", "Clock alignment", "N07", "robot", ports = listOf( PortDefinition("lidar", "P06", "LidarSampleV1", PortPolarity.Require), PortDefinition("imu", "P06", "ImuSampleV1", PortPolarity.Require), PortDefinition("kernel", "P02", "FusionStepV1", PortPolarity.Require), PortDefinition("policy", "P24", "TimeAlignmentV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("api", "Documentation service", "N19", "edge", ports = listOf( PortDefinition("read", "P02", "DocumentationReadV1", PortPolarity.Offer), PortDefinition("corpus", "P02", "CorpusReadV1", PortPolarity.Require), PortDefinition("sections", "P01", "SectionPackV1", PortPolarity.Offer), PortDefinition("export", "P03", "ExportIntentV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("api", "Notebook service", "N19", "edge", ports = listOf( PortDefinition("reconcile", "P02", "SyncBatchV1", PortPolarity.Offer), PortDefinition("storage", "P02", "ConditionalWriteV1", PortPolarity.Require), PortDefinition("authority", "P20", "WorkspaceGrantV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("app", "Application operation", "N02", "data", ports = listOf( PortDefinition("span", "P24", "SpanEnvelopeV1", PortPolarity.Offer), PortDefinition("definition", "P24", "DefinitionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("approve", "Order approval", "N33", "control", ports = listOf( PortDefinition("grant", "P20", "OrderGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("artifact", "Input / result artifacts", "N26", "data", ports = listOf( PortDefinition("read", "P02", "ArtifactReadV1", PortPolarity.Offer), PortDefinition("write", "P02", "ArtifactWriteV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("artifact", "Signed bundle", "N35", "edge", ports = listOf( PortDefinition("input", "P23", "BundleRefV1", PortPolarity.Require), PortDefinition("bundle", "P23", "BundleRefV1", PortPolarity.Offer), PortDefinition("revision", "P24", "RevisionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("auth", "Session boundary", "N33", "edge", ports = listOf( PortDefinition("grant", "P20", "ScopedGrantV1", PortPolarity.Offer), PortDefinition("principal", "P24", "PrincipalV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("auth", "Tenant / principal gate", "N33", "edge", ports = listOf( PortDefinition("grant", "P20", "CheckoutGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("authority", "Entity lease authority", "N21", "server", ports = listOf( PortDefinition("leaseA", "P02", "EntityLeaseV1", PortPolarity.Offer), PortDefinition("leaseB", "P02", "EntityLeaseV1", PortPolarity.Offer), PortDefinition("fence", "P24", "FenceRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("authority", "Notebook authority", "N21", "edge", ports = listOf( PortDefinition("conditional", "P02", "ConditionalWriteV1", PortPolarity.Offer), PortDefinition("revision", "P24", "RevisionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("b", "Actor shard B", "N05", "data", ports = listOf( PortDefinition("mailbox", "P02", "ActorCommandV1", PortPolarity.Offer), PortDefinition("log", "P02", "ActorAppendV1", PortPolarity.Require), PortDefinition("range", "P24", "RangeRefV1", PortPolarity.Neutral), PortDefinition("activation", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("b", "Host cohort B", "N27", "data", ports = listOf( PortDefinition("admit", "P02", "AdmissionRequestV1", PortPolarity.Offer), PortDefinition("epoch", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("b", "World cell B", "N05", "server", ports = listOf( PortDefinition("session", "P02", "WorldSessionV1", PortPolarity.Offer), PortDefinition("authority", "P02", "EntityLeaseV1", PortPolarity.Require), PortDefinition("entity", "P24", "EntityEpochV1", PortPolarity.Neutral), PortDefinition("rules", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("bank", "Payment statement source", "N30", "participants", ports = listOf( PortDefinition("statement", "P01", "StatementV1", PortPolarity.Offer), PortDefinition("cut", "P24", "SourceCutV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("blob", "Object store", "N26", "edge", ports = listOf( PortDefinition("put", "P02", "ObjectPutV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("breaker", "Circuit / budget state", "N05", "control", ports = listOf( PortDefinition("budget", "P08", "CallBudgetV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("bridge", "FFI transport adapter", "N15", "js", ports = listOf( PortDefinition("call", "P02", "NativeComputeV1", PortPolarity.Offer), PortDefinition("native", "P02", "NativeComputeV1", PortPolarity.Require), PortDefinition("admission", "P20", "HostGrantV1", PortPolarity.Require), PortDefinition("failure", "P04", "ForeignFailureV1", PortPolarity.Offer), PortDefinition("release", "P24", "ReleaseProtocolV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("buffer", "Gateway durable buffer", "N24", "gateway", ports = listOf( PortDefinition("append", "P02", "GatewayAppendV1", PortPolarity.Offer), PortDefinition("position", "P24", "LogPositionV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("build", "Compiler / packager", "N34", "control", ports = listOf( PortDefinition("artifacts", "P23", "ArtifactVectorV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("build", "Feature packager", "N34", "edge", ports = listOf( PortDefinition("bundle", "P23", "BundleRefV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("build", "Kotlin/JS packager", "N34", "control", ports = listOf( PortDefinition("source", "P23", "SourceRevisionV1", PortPolarity.Require), PortDefinition("bundle", "P23", "BundleRefV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("build", "Page compiler", "N34", "data", ports = listOf( PortDefinition("source", "P01", "ContentRevisionV1", PortPolarity.Require), PortDefinition("page", "P23", "PageArtifactV1", PortPolarity.Offer), PortDefinition("artifact", "P24", "ArtifactRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("build", "World rules bundle", "N35", "server", ports = listOf( PortDefinition("revision", "P24", "RevisionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("bundle", "Release artifacts", "N35", "control", ports = listOf( PortDefinition("input", "P23", "ArtifactVectorV1", PortPolarity.Require), PortDefinition("artifacts", "P23", "ArtifactVectorV1", PortPolarity.Offer), PortDefinition("revision", "P24", "RevisionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("bundle", "Signed firmware artifact", "N35", "cloud", ports = listOf( PortDefinition("artifact", "P23", "FirmwareRefV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("cache", "Revision cache", "N25", "edge", ports = listOf( PortDefinition("lookup", "P02", "VersionedPageV1", PortPolarity.Offer), PortDefinition("artifact", "P23", "PageArtifactV1", PortPolarity.Require), PortDefinition("served", "P24", "PublicationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("camera", "Camera adapter", "N15", "device", ports = listOf( PortDefinition("permission", "P20", "DeviceGrantV1", PortPolarity.Require), PortDefinition("preview", "P08", "PreviewStateV1", PortPolarity.Offer), PortDefinition("frame", "P16", "OwnedFrameV1", PortPolarity.Offer), PortDefinition("release", "P24", "ReleaseRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("candidate", "Replacement region", "N10", "control", ports = listOf( PortDefinition("source", "P23", "SourceRevisionV1", PortPolarity.Offer), PortDefinition("stateSchema", "P24", "SchemaRefV1", PortPolarity.Neutral), PortDefinition("definition", "P24", "DefinitionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("capacity", "Robot capacity view", "N22", "fleet", ports = listOf( PortDefinition("snapshot", "P01", "FleetCapacityV1", PortPolarity.Offer), PortDefinition("supply", "P24", "SupplyRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("chat", "Messaging service", "N19", "edge", ports = listOf( PortDefinition("send", "P02", "SendMessageV1", PortPolarity.Offer), PortDefinition("storage", "P02", "MessageLedgerV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("check", "Compatibility / Shadow checks", "N36", "control", ports = listOf( PortDefinition("bundle", "P23", "BundleRefV1", PortPolarity.Require), PortDefinition("evidence", "P24", "EvidenceSetV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("checkout", "Checkout logic", "N02", "device", ports = listOf( PortDefinition("order", "P11", "OrderRouteV1", PortPolarity.Require), PortDefinition("grant", "P20", "PurchaseGrantV1", PortPolarity.Require), PortDefinition("pay", "P02", "ChargeV1", PortPolarity.Require), PortDefinition("commit", "P02", "PurchaseCommitV1", PortPolarity.Require), PortDefinition("intent", "P24", "PurchaseIntentV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("client", "Player Surface", "N11", "client", ports = listOf( PortDefinition("session", "P07", "PlayerSessionV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("client", "Typed client logic", "N02", "control", ports = listOf( PortDefinition("primary", "P02", "SearchV1", PortPolarity.Require), PortDefinition("fallback", "P02", "SearchV1", PortPolarity.Require), PortDefinition("budget", "P08", "CallBudgetV1", PortPolarity.Require), PortDefinition("authority", "P20", "ServiceGrantV1", PortPolarity.Require), PortDefinition("selector", "P24", "SelectorRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("clock", "Server tick clock", "N09", "server", ports = listOf( PortDefinition("tick", "P15", "TickV1", PortPolarity.Offer), PortDefinition("clock", "P24", "ClockRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("cms", "Content authority", "N21", "data", ports = listOf( PortDefinition("content", "P01", "ContentRevisionV1", PortPolarity.Offer), PortDefinition("source", "P24", "RevisionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("collector", "Observability backend", "N30", "control", ports = listOf( PortDefinition("ingest", "P02", "TelemetryBatchV1", PortPolarity.Offer), PortDefinition("observation", "P24", "ObservationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("command", "Command service", "N19", "cloud", ports = listOf( PortDefinition("intent", "P03", "DeviceIntentV1", PortPolarity.Require), PortDefinition("authority", "P20", "DeviceGrantV1", PortPolarity.Require), PortDefinition("deliver", "P02", "DeviceCommandV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("container", "Feature container", "N10", "app", ports = listOf( PortDefinition("destination", "P11", "RouteAddressV1", PortPolarity.Require), PortDefinition("child", "P19", "AccountRouteV1", PortPolarity.Require), PortDefinition("owner", "P24", "OwnerRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("controller", "Conversation logic", "N02", "device", ports = listOf( PortDefinition("input", "P04", "MessageIntentV1", PortPolarity.Require), PortDefinition("authority", "P20", "ScopedGrantV1", PortPolarity.Require), PortDefinition("send", "P02", "SendMessageV1", PortPolarity.Require), PortDefinition("span", "P24", "TraceEnvelopeV1", PortPolarity.Offer), PortDefinition("effect", "P24", "EffectRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("coordinator", "Durable saga coordinator", "N06", "control", ports = listOf( PortDefinition("stock", "P02", "ReservationV1", PortPolarity.Require), PortDefinition("payment", "P02", "ChargeV1", PortPolarity.Require), PortDefinition("dispatch", "P02", "DispatchV1", PortPolarity.Require), PortDefinition("authority", "P20", "OrderGrantV1", PortPolarity.Require), PortDefinition("state", "P02", "SagaCommitV1", PortPolarity.Require), PortDefinition("step", "P24", "SagaStepRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("corpus", "Revisioned docs corpus", "N26", "data", ports = listOf( PortDefinition("fetch", "P02", "CorpusReadV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("db", "Workspace authority", "N21", "data", ports = listOf( PortDefinition("query", "P02", "ScopedQueryV1", PortPolarity.Offer), PortDefinition("authorityRef", "P24", "AuthorityRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("device", "Device controller boundary", "N30", "device", ports = listOf( PortDefinition("command", "P02", "DeviceProtocolV1", PortPolarity.Offer), PortDefinition("identity", "P24", "DeviceRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("dispatch", "Dispatch service", "N19", "data", ports = listOf( PortDefinition("submit", "P02", "DispatchV1", PortPolarity.Offer), PortDefinition("cancel", "P24", "CompensationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("edge", "Edge admission", "N27", "control", ports = listOf( PortDefinition("authority", "P20", "WorkloadGrantV1", PortPolarity.Require), PortDefinition("scheduler", "P02", "AllocateV1", PortPolarity.Require), PortDefinition("workload", "P24", "WorkloadRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("edge", "Edge host", "N27", "edge", ports = listOf( PortDefinition("profile", "P24", "HostProfileV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("edge", "Edge page service", "N19", "edge", ports = listOf( PortDefinition("read", "P02", "PageReadV1", PortPolarity.Offer), PortDefinition("cache", "P02", "VersionedPageV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("edit", "Local edit logic", "N02", "device", ports = listOf( PortDefinition("input", "P04", "EditIntentV1", PortPolarity.Require), PortDefinition("store", "P02", "LocalMutationV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("editor", "Document Surface", "N11", "browser", ports = listOf( PortDefinition("delta", "P04", "CRDTDeltaV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("entry", "Deep-link resolver", "N12", "app", ports = listOf( PortDefinition("destination", "P11", "RouteAddressV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("error", "Error / cancellation adapter", "N15", "js", ports = listOf( PortDefinition("failure", "P04", "ForeignFailureV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("events", "Receipt outbox", "N24", "edge", ports = listOf( PortDefinition("receipt", "P03", "PurchaseReceiptV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("exporter", "OTel exporter", "N19", "data", ports = listOf( PortDefinition("input", "P04", "RedactedSpanV1", PortPolarity.Require), PortDefinition("backend", "P02", "TelemetryBatchV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("fallback", "Qualified fallback", "N19", "data", ports = listOf( PortDefinition("api", "P02", "SearchV1", PortPolarity.Offer), PortDefinition("profile", "P24", "ServiceProfileV1", PortPolarity.Neutral), PortDefinition("implementation", "P24", "ImplementationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("fleet", "Fleet pose subscriber", "N22", "fleet", ports = listOf( PortDefinition("pose", "P01", "PoseSnapshotV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("fulfil", "Fulfilment queue", "N24", "data", ports = listOf( PortDefinition("command", "P03", "DispatchV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("fusion", "Native fusion kernel", "N16", "robot", ports = listOf( PortDefinition("compute", "P02", "FusionStepV1", PortPolarity.Offer), PortDefinition("pose", "P09", "PoseEstimateV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("gate", "Effect admission", "N33", "control", ports = listOf( PortDefinition("proposal", "P01", "EffectProposalV1", PortPolarity.Require), PortDefinition("policy", "P20", "PolicyDecisionV1", PortPolarity.Require), PortDefinition("effect", "P02", "PrivilegedOperationV1", PortPolarity.Require), PortDefinition("receipt", "P24", "EffectReceiptV1", PortPolarity.Offer), PortDefinition("admission", "P24", "AuthorityRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("gate", "Host admission gate", "N33", "device", ports = listOf( PortDefinition("decision", "P20", "AdmissionV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("gate", "Independent release gate", "N33", "control", ports = listOf( PortDefinition("evidence", "P24", "EvidenceSetV1", PortPolarity.Require), PortDefinition("decision", "P20", "ReleaseDecisionV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("gate", "Route policy", "N33", "app", ports = listOf( PortDefinition("grant", "P20", "RouteGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("gateway", "Gateway actor", "N05", "gateway", ports = listOf( PortDefinition("sample", "P04", "SensorSampleV1", PortPolarity.Require), PortDefinition("buffer", "P02", "GatewayAppendV1", PortPolarity.Require), PortDefinition("upload", "P02", "SensorBatchV1", PortPolarity.Require), PortDefinition("health", "P24", "DeviceHealthV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("gateway", "Gateway executor", "N27", "gateway", ports = listOf( PortDefinition("execute", "P02", "DeviceCommandV1", PortPolarity.Offer), PortDefinition("device", "P02", "DeviceProtocolV1", PortPolarity.Require), PortDefinition("artifact", "P23", "FirmwareRefV1", PortPolarity.Require), PortDefinition("executor", "P24", "HostRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("health", "Fleet health view", "N22", "cloud", ports = listOf( PortDefinition("events", "P24", "DeviceHealthV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("host", "Target host loader", "N27", "data", ports = listOf( PortDefinition("admission", "P20", "PublishDecisionV1", PortPolarity.Require), PortDefinition("state", "P02", "MigrationCommitV1", PortPolarity.Require), PortDefinition("publisher", "P24", "HostRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("human", "Human approval", "N20", "participants", ports = listOf( PortDefinition("proposal", "P03", "ReviewRequestV1", PortPolarity.Require), PortDefinition("decision", "P03", "ReviewDecisionV1", PortPolarity.Offer), PortDefinition("principal", "P24", "PrincipalRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("human", "Human principal", "N33", "control", ports = listOf( PortDefinition("delegation", "P24", "PrincipalRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("identity", "Identity provider", "N30", "participants", ports = listOf( PortDefinition("create", "P02", "IdentityCreateV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("imu", "IMU adapter", "N15", "robot", ports = listOf( PortDefinition("sample", "P06", "ImuSampleV1", PortPolarity.Offer), PortDefinition("clock", "P24", "ClockRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("ingest", "Admission service", "N19", "control", ports = listOf( PortDefinition("command", "P03", "WorkCommandV1", PortPolarity.Offer), PortDefinition("operation", "P24", "OperationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("ingest", "Cloud ingestion", "N19", "cloud", ports = listOf( PortDefinition("batch", "P02", "SensorBatchV1", PortPolarity.Offer), PortDefinition("storage", "P02", "SeriesAppendV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("input", "Player input", "N13", "client", ports = listOf( PortDefinition("command", "P04", "PlayerCommandV1", PortPolarity.Offer), PortDefinition("intent", "P04", "InputIntentV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("interceptor", "Port interceptor", "N38", "data", ports = listOf( PortDefinition("span", "P24", "SpanEnvelopeV1", PortPolarity.Require), PortDefinition("capture", "P20", "CaptureGrantV1", PortPolarity.Require), PortDefinition("envelope", "P01", "RedactedSpanV1", PortPolarity.Offer), PortDefinition("activation", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("job", "PDF export workflow", "N06", "edge", ports = listOf( PortDefinition("start", "P03", "ExportIntentV1", PortPolarity.Require), PortDefinition("output", "P02", "EditionPutV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("join", "Temporal join", "N07", "control", ports = listOf( PortDefinition("external", "P01", "StatementV1", PortPolarity.Require), PortDefinition("internal", "P01", "SettlementSnapshotV1", PortPolarity.Require), PortDefinition("findings", "P01", "MismatchSetV1", PortPolarity.Offer), PortDefinition("window", "P24", "WindowSpecV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("journal", "Checkpoint authority", "N21", "control", ports = listOf( PortDefinition("checkpoint", "P02", "WorkflowCheckpointV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("journal", "Saga journal", "N21", "control", ports = listOf( PortDefinition("commit", "P02", "SagaCommitV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("kernel", "Native algorithm", "N16", "native", ports = listOf( PortDefinition("compute", "P02", "ComputeV1", PortPolarity.Offer), PortDefinition("storage", "P02", "ConditionalStateV1", PortPolarity.Require), PortDefinition("implementation", "P24", "ImplementationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("ledger", "Effect ledger", "N21", "data", ports = listOf( PortDefinition("commit", "P02", "EffectCommitV1", PortPolarity.Offer), PortDefinition("events", "P04", "CommittedEventV1", PortPolarity.Offer), PortDefinition("receipt", "P24", "ReceiptRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("ledger", "Internal settlement ledger", "N21", "control", ports = listOf( PortDefinition("snapshot", "P01", "SettlementSnapshotV1", PortPolarity.Offer), PortDefinition("cut", "P24", "SourceCutV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("ledger", "Purchase ledger", "N21", "edge", ports = listOf( PortDefinition("commit", "P02", "PurchaseCommitV1", PortPolarity.Offer), PortDefinition("receipt", "P03", "PurchaseReceiptV1", PortPolarity.Offer), PortDefinition("authority", "P24", "TransactionAuthorityV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("lidar", "Lidar adapter", "N15", "robot", ports = listOf( PortDefinition("sample", "P06", "LidarSampleV1", PortPolarity.Offer), PortDefinition("clock", "P24", "ClockRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("loader", "JS host / FFI adapter", "N15", "device", ports = listOf( PortDefinition("bundle", "P23", "BundleRefV1", PortPolarity.Require), PortDefinition("admission", "P20", "AdmissionV1", PortPolarity.Require), PortDefinition("publisher", "P24", "HostRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("log", "Document update log", "N24", "data", ports = listOf( PortDefinition("append", "P02", "DocumentAppendV1", PortPolarity.Offer), PortDefinition("position", "P24", "LogPositionV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("log", "Match event log", "N24", "server", ports = listOf( PortDefinition("event", "P04", "MatchEventV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("log", "Message authority", "N21", "edge", ports = listOf( PortDefinition("append", "P02", "MessageLedgerV1", PortPolarity.Offer), PortDefinition("resource", "P24", "ConversationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("log", "State log", "N24", "data", ports = listOf( PortDefinition("appendA", "P02", "ActorAppendV1", PortPolarity.Offer), PortDefinition("appendB", "P02", "ActorAppendV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("logic", "Common Kotlin logic", "N01", "js", ports = listOf( PortDefinition("call", "P02", "NativeComputeV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("mission", "Mission service", "N19", "fleet", ports = listOf( PortDefinition("proposal", "P01", "MissionProposalV1", PortPolarity.Require), PortDefinition("assign", "P02", "MissionAssignV1", PortPolarity.Offer), PortDefinition("assignment", "P24", "AssignmentRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("modal", "Approval Surface", "N11", "modal", ports = listOf( PortDefinition("route", "P11", "ApprovalRouteV1", PortPolarity.Require), PortDefinition("continuation", "P24", "ContinuationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("model", "Answer model adapter", "N18", "edge", ports = listOf( PortDefinition("context", "P01", "CitedContextV1", PortPolarity.Require), PortDefinition("answer", "P01", "CitedAnswerV1", PortPolarity.Offer), PortDefinition("answerRef", "P24", "AnswerRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("native", "Foreign function library", "N16", "native", ports = listOf( PortDefinition("compute", "P02", "NativeComputeV1", PortPolarity.Offer), PortDefinition("buffer", "P17", "BufferLeaseV1", PortPolarity.Require), PortDefinition("borrow", "P24", "BorrowRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("native", "Native compute host", "N16", "data", ports = listOf( PortDefinition("input", "P02", "ArtifactReadV1", PortPolarity.Require), PortDefinition("output", "P02", "ArtifactWriteV1", PortPolarity.Require), PortDefinition("receipt", "P03", "ComputeReceiptV1", PortPolarity.Offer), PortDefinition("host", "P24", "HostProfileV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("native", "Native host", "N27", "native", ports = listOf( PortDefinition("profile", "P24", "HostProfileV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("native", "Native inference kernel", "N16", "device", ports = listOf( PortDefinition("input", "P17", "FrameLeaseV1", PortPolarity.Require), PortDefinition("result", "P01", "DetectionV1", PortPolarity.Offer), PortDefinition("borrower", "P24", "BorrowScopeV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("old", "Active feature epoch", "N10", "device", ports = listOf( PortDefinition("feature", "P02", "FeatureContractV1", PortPolarity.Offer), PortDefinition("epoch", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("old", "Old activation epoch", "N10", "data", ports = listOf( PortDefinition("stateSchema", "P24", "SchemaRefV1", PortPolarity.Neutral), PortDefinition("epoch", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("operator", "Operator proposal", "N20", "cloud", ports = listOf( PortDefinition("intent", "P03", "DeviceIntentV1", PortPolarity.Offer), PortDefinition("principal", "P24", "PrincipalRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("order", "Order saga", "N06", "edge", ports = listOf( PortDefinition("intent", "P04", "OrderIntentV1", PortPolarity.Require), PortDefinition("authority", "P20", "CheckoutGrantV1", PortPolarity.Require), PortDefinition("reserve", "P02", "ReservationV1", PortPolarity.Require), PortDefinition("payment", "P02", "ChargeV1", PortPolarity.Require), PortDefinition("dispatch", "P03", "DispatchV1", PortPolarity.Offer), PortDefinition("compensation", "P24", "SagaRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("payment", "Payment adapter", "N30", "edge", ports = listOf( PortDefinition("charge", "P02", "ChargeV1", PortPolarity.Offer), PortDefinition("effect", "P24", "ExternalEffectRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("payment", "Payment provider", "N30", "data", ports = listOf( PortDefinition("charge", "P02", "ChargeV1", PortPolarity.Offer), PortDefinition("chargeRef", "P24", "ChargeRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("payment", "Payment service", "N19", "data", ports = listOf( PortDefinition("charge", "P02", "ChargeV1", PortPolarity.Offer), PortDefinition("refund", "P24", "CompensationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("pdf", "Reading edition store", "N26", "data", ports = listOf( PortDefinition("put", "P02", "EditionPutV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("permission", "Camera permission", "N33", "device", ports = listOf( PortDefinition("grant", "P20", "DeviceGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("physics", "Simulation kernel", "N16", "server", ports = listOf( PortDefinition("step", "P02", "SimulationStepV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("planner", "Fleet mission planner", "N01", "fleet", ports = listOf( PortDefinition("capacity", "P01", "FleetCapacityV1", PortPolarity.Require), PortDefinition("mission", "P01", "MissionProposalV1", PortPolarity.Offer), PortDefinition("demand", "P24", "DemandRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("planner", "Placement planner", "N28", "system", ports = listOf( PortDefinition("plan", "P24", "PlacementPlanV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Activation policy", "N33", "control", ports = listOf( PortDefinition("policy", "P24", "PolicyRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Capture / privacy policy", "N33", "control", ports = listOf( PortDefinition("grant", "P20", "CaptureGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Device policy", "N33", "cloud", ports = listOf( PortDefinition("grant", "P20", "DeviceGrantV1", PortPolarity.Offer), PortDefinition("policy", "P24", "PolicyRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Host capability gate", "N33", "js", ports = listOf( PortDefinition("grant", "P20", "HostGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Invocation policy", "N33", "control", ports = listOf( PortDefinition("grant", "P20", "ServiceGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Policy evaluator", "N33", "control", ports = listOf( PortDefinition("decision", "P20", "PolicyDecisionV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Publication authority", "N33", "control", ports = listOf( PortDefinition("evidence", "P24", "EvidenceSetV1", PortPolarity.Require), PortDefinition("decision", "P20", "PublishDecisionV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Row / resource policy", "N33", "data", ports = listOf( PortDefinition("grant", "P20", "DataGrantV1", PortPolarity.Offer), PortDefinition("policyRef", "P24", "PolicyRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Workload policy", "N33", "control", ports = listOf( PortDefinition("grant", "P20", "WorkloadGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Workspace policy", "N33", "edge", ports = listOf( PortDefinition("grant", "P20", "DocumentGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("policy", "Workspace policy", "N33", "edge", ports = listOf( PortDefinition("grant", "P20", "WorkspaceGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("pool", "Native buffer owner", "N26", "native", ports = listOf( PortDefinition("lease", "P17", "BufferLeaseV1", PortPolarity.Offer), PortDefinition("allocator", "P24", "AllocatorRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("pool", "Owned frame pool", "N26", "device", ports = listOf( PortDefinition("frame", "P16", "OwnedFrameV1", PortPolarity.Require), PortDefinition("borrow", "P17", "FrameLeaseV1", PortPolarity.Offer), PortDefinition("owner", "P24", "ResourceOwnerV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("pose", "Pose authority", "N21", "robot", ports = listOf( PortDefinition("update", "P09", "PoseEstimateV1", PortPolarity.Require), PortDefinition("snapshot", "P01", "PoseSnapshotV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("prediction", "Prediction / rendering", "N11", "client", ports = listOf( PortDefinition("intent", "P04", "InputIntentV1", PortPolarity.Require), PortDefinition("authoritative", "P01", "GameSnapshotV1", PortPolarity.Require), PortDefinition("ack", "P24", "AckPositionV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("presence", "Presence TTL view", "N22", "edge", ports = listOf( PortDefinition("events", "P04", "PresenceV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("primary", "Primary service", "N19", "data", ports = listOf( PortDefinition("api", "P02", "SearchV1", PortPolarity.Offer), PortDefinition("profile", "P24", "ServiceProfileV1", PortPolarity.Neutral), PortDefinition("implementation", "P24", "ImplementationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("queue", "Durable queue", "N24", "data", ports = listOf( PortDefinition("command", "P03", "WorkCommandV1", PortPolarity.Require), PortDefinition("delivery", "P04", "DeliveryV1", PortPolarity.Offer), PortDefinition("deliveryRef", "P24", "DeliveryRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("reader", "Native documentation reader", "N11", "browser", ports = listOf( PortDefinition("request", "P02", "DocumentationReadV1", PortPolarity.Require), PortDefinition("answer", "P01", "CitedAnswerV1", PortPolarity.Require), PortDefinition("questionRef", "P24", "QuestionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("reader", "Page renderer", "N11", "browser", ports = listOf( PortDefinition("route", "P11", "PageRouteV1", PortPolarity.Require), PortDefinition("fetch", "P02", "PageReadV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("receipt", "Audit receipt", "N37", "control", ports = listOf( PortDefinition("effect", "P24", "EffectReceiptV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("receipt", "Reconciliation evidence", "N37", "control", ports = listOf( PortDefinition("input", "P24", "ReconciliationReceiptV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("registry", "Placement registry", "N21", "control", ports = listOf( PortDefinition("map", "P01", "PlacementMapV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("replica", "Local CRDT replica", "N25", "browser", ports = listOf( PortDefinition("delta", "P04", "CRDTDeltaV1", PortPolarity.Require), PortDefinition("session", "P07", "DocumentSessionV1", PortPolarity.Require), PortDefinition("state", "P24", "ReplicaRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("result", "Result service", "N19", "control", ports = listOf( PortDefinition("receipt", "P03", "ComputeReceiptV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("retrieval", "Bounded section retrieval", "N22", "edge", ports = listOf( PortDefinition("documents", "P01", "SectionPackV1", PortPolarity.Require), PortDefinition("context", "P01", "CitedContextV1", PortPolarity.Offer), PortDefinition("sourceRefs", "P24", "SourceRefSetV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("review", "Exception review", "N20", "participants", ports = listOf( PortDefinition("proposal", "P03", "ResolutionProposalV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("robot", "Robot mission actor", "N05", "robot", ports = listOf( PortDefinition("mission", "P02", "MissionAssignV1", PortPolarity.Require), PortDefinition("motion", "P20", "MotionGrantV1", PortPolarity.Require), PortDefinition("actuate", "P02", "MotionCommandV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("rollout", "Rollout controller", "N40", "control", ports = listOf( PortDefinition("authority", "P20", "ReleaseDecisionV1", PortPolarity.Require), PortDefinition("a", "P02", "AdmissionRequestV1", PortPolarity.Require), PortDefinition("b", "P02", "AdmissionRequestV1", PortPolarity.Require), PortDefinition("reconciler", "P24", "ControllerRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("room", "Authoritative room actor", "N05", "server", ports = listOf( PortDefinition("command", "P04", "PlayerCommandV1", PortPolarity.Require), PortDefinition("physics", "P02", "SimulationStepV1", PortPolarity.Require), PortDefinition("tick", "P15", "TickV1", PortPolarity.Require), PortDefinition("snapshot", "P01", "GameSnapshotV1", PortPolarity.Offer), PortDefinition("event", "P04", "MatchEventV1", PortPolarity.Offer), PortDefinition("position", "P24", "TickPositionV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("room", "Room actor", "N05", "edge", ports = listOf( PortDefinition("session", "P07", "DocumentSessionV1", PortPolarity.Offer), PortDefinition("log", "P02", "DocumentAppendV1", PortPolarity.Require), PortDefinition("authority", "P20", "DocumentGrantV1", PortPolarity.Require), PortDefinition("presence", "P04", "PresenceV1", PortPolarity.Offer), PortDefinition("epoch", "P24", "ActivationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("route", "Account route", "N12", "feature", ports = listOf( PortDefinition("export", "P19", "AccountRouteV1", PortPolarity.Offer), PortDefinition("destination", "P11", "AccountRouteV1", PortPolarity.Offer), PortDefinition("authority", "P20", "RouteGrantV1", PortPolarity.Require), PortDefinition("owned", "P24", "DefinitionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("route", "App routes", "N12", "device", ports = listOf( PortDefinition("destination", "P11", "ConversationRouteV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("route", "Purchase route", "N12", "device", ports = listOf( PortDefinition("order", "P11", "OrderRouteV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("route", "URL routes", "N12", "browser", ports = listOf( PortDefinition("page", "P11", "PageRouteV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("route", "Workspace route", "N12", "browser", ports = listOf( PortDefinition("workspace", "P11", "WorkspaceRouteV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("router", "Key router", "N22", "control", ports = listOf( PortDefinition("placement", "P01", "PlacementMapV1", PortPolarity.Require), PortDefinition("a", "P02", "ActorCommandV1", PortPolarity.Require), PortDefinition("b", "P02", "ActorCommandV1", PortPolarity.Require), PortDefinition("keyspace", "P24", "KeyspaceRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("routes", "Feature route exports", "N12", "device", ports = listOf( PortDefinition("export", "P19", "RouteExportsV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("run", "Reconciliation workflow", "N06", "control", ports = listOf( PortDefinition("findings", "P01", "MismatchSetV1", PortPolarity.Require), PortDefinition("proposal", "P03", "ResolutionProposalV1", PortPolarity.Offer), PortDefinition("receipt", "P24", "ReconciliationReceiptV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("safety", "Local safety controller", "N33", "robot", ports = listOf( PortDefinition("grant", "P20", "MotionGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("sampler", "Sampling logic", "N01", "data", ports = listOf( PortDefinition("input", "P01", "RedactedSpanV1", PortPolarity.Require), PortDefinition("selected", "P04", "RedactedSpanV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("scheduler", "Regional scheduler", "N28", "control", ports = listOf( PortDefinition("allocate", "P02", "AllocateV1", PortPolarity.Offer), PortDefinition("region", "P24", "RegionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("schema", "Versioned service contract", "N31", "control", ports = listOf( PortDefinition("contract", "P24", "ContractRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("screen", "Account Surface", "N11", "feature", ports = listOf( PortDefinition("route", "P11", "AccountRouteV1", PortPolarity.Require), PortDefinition("approve", "P11", "ApprovalRouteV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("screen", "Conversation Surface", "N11", "device", ports = listOf( PortDefinition("route", "P11", "ConversationRouteV1", PortPolarity.Require), PortDefinition("intent", "P04", "MessageIntentV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("sensor", "Sensor firmware boundary", "N30", "device", ports = listOf( PortDefinition("sample", "P04", "SensorSampleV1", PortPolarity.Offer), PortDefinition("identity", "P24", "DeviceRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("series", "Time-series authority", "N21", "cloud", ports = listOf( PortDefinition("append", "P02", "SeriesAppendV1", PortPolarity.Offer), PortDefinition("receipt", "P24", "ReceiptRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("service", "Dashboard service", "N19", "edge", ports = listOf( PortDefinition("principal", "P20", "VerifiedContextV1", PortPolarity.Require), PortDefinition("dashboard", "P02", "DashboardReadV1", PortPolarity.Offer), PortDefinition("policy", "P20", "DataGrantV1", PortPolarity.Require), PortDefinition("storage", "P02", "ScopedQueryV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("service", "Privileged service", "N19", "data", ports = listOf( PortDefinition("operation", "P02", "PrivilegedOperationV1", PortPolarity.Offer), PortDefinition("resource", "P24", "ResourceRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("service", "Service export", "N19", "edge", ports = listOf( PortDefinition("compute", "P02", "ComputeV1", PortPolarity.Require), PortDefinition("export", "P24", "ContractRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("session", "Player session router", "N22", "server", ports = listOf( PortDefinition("a", "P02", "WorldSessionV1", PortPolarity.Require), PortDefinition("b", "P02", "WorldSessionV1", PortPolarity.Require), PortDefinition("session", "P07", "PlayerSessionV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("session", "Principal boundary", "N33", "edge", ports = listOf( PortDefinition("grant", "P20", "PurchaseGrantV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("shadow", "Shadow scenarios", "N36", "control", ports = listOf( PortDefinition("candidate", "P23", "ArtifactVectorV1", PortPolarity.Require), PortDefinition("evidence", "P24", "EvidenceSetV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("shell", "Stable app shell", "N27", "device", ports = listOf( PortDefinition("routes", "P19", "RouteExportsV1", PortPolarity.Require), PortDefinition("feature", "P02", "FeatureContractV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("state", "State authority", "N21", "data", ports = listOf( PortDefinition("conditional", "P02", "MigrationCommitV1", PortPolarity.Offer), PortDefinition("version", "P24", "StateVersionV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("state", "State authority", "N21", "native", ports = listOf( PortDefinition("conditional", "P02", "ConditionalStateV1", PortPolarity.Offer), PortDefinition("fence", "P24", "FenceRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("stock", "Inventory authority", "N21", "data", ports = listOf( PortDefinition("reserve", "P02", "ReservationV1", PortPolarity.Offer), PortDefinition("reservation", "P24", "ReservationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("stock", "Stock service", "N19", "data", ports = listOf( PortDefinition("reserve", "P02", "ReservationV1", PortPolarity.Offer), PortDefinition("release", "P24", "CompensationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("store", "Local durable store", "N21", "device", ports = listOf( PortDefinition("commit", "P02", "LocalMutationV1", PortPolarity.Offer), PortDefinition("pending", "P01", "PendingBatchV1", PortPolarity.Offer), PortDefinition("revision", "P24", "RevisionRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("supervisor", "Actor supervisor", "N05", "data", ports = listOf( PortDefinition("supervisor", "P24", "SupervisorRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("surface", "Capture Surface", "N11", "device", ports = listOf( PortDefinition("preview", "P08", "PreviewStateV1", PortPolarity.Require), PortDefinition("result", "P01", "DetectionV1", PortPolarity.Require), PortDefinition("upload", "P02", "MediaUploadV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("surface", "Dashboard Surface", "N11", "browser", ports = listOf( PortDefinition("route", "P11", "WorkspaceRouteV1", PortPolarity.Require), PortDefinition("read", "P02", "DashboardReadV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("sync", "Sync agent", "N25", "device", ports = listOf( PortDefinition("pending", "P01", "PendingBatchV1", PortPolarity.Require), PortDefinition("remote", "P02", "SyncBatchV1", PortPolarity.Require), PortDefinition("reconciler", "P24", "ImplementationRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("timer", "Deadline clock", "N09", "control", ports = listOf( PortDefinition("tick", "P15", "DeadlineV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("trace", "Telemetry collector", "N38", "control", ports = listOf( PortDefinition("span", "P24", "TraceV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("trace", "Trace exporter", "N38", "edge", ports = listOf( PortDefinition("span", "P24", "TraceEnvelopeV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("upload", "Upload service", "N19", "edge", ports = listOf( PortDefinition("put", "P02", "MediaUploadV1", PortPolarity.Offer), PortDefinition("store", "P02", "ObjectPutV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("verify", "Principal verifier", "N33", "edge", ports = listOf( PortDefinition("context", "P20", "VerifiedContextV1", PortPolarity.Offer), PortDefinition("principalRef", "P24", "PrincipalRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("view", "Checkout Surface", "N11", "browser", ports = listOf( PortDefinition("order", "P04", "OrderIntentV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("view", "Materialized view", "N22", "data", ports = listOf( PortDefinition("events", "P04", "CommittedEventV1", PortPolarity.Require) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("view", "Notebook Surface", "N11", "device", ports = listOf( PortDefinition("edit", "P04", "EditIntentV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("worker", "Processing actor", "N05", "data", ports = listOf( PortDefinition("delivery", "P04", "DeliveryV1", PortPolarity.Require), PortDefinition("effect", "P02", "EffectCommitV1", PortPolarity.Require), PortDefinition("span", "P24", "TraceV1", PortPolarity.Offer) ))</ID>
+    <ID>Wrapping:RepresentativeDefinitionsTest.kt:RepresentativeDefinitionsTest$("workflow", "Onboarding workflow", "N06", "control", ports = listOf( PortDefinition("proposal", "P03", "ReviewRequestV1", PortPolarity.Offer), PortDefinition("decision", "P03", "ReviewDecisionV1", PortPolarity.Require), PortDefinition("deadline", "P15", "DeadlineV1", PortPolarity.Require), PortDefinition("identity", "P02", "IdentityCreateV1", PortPolarity.Require), PortDefinition("state", "P02", "WorkflowCheckpointV1", PortPolarity.Require), PortDefinition("revision", "P24", "ProposalRefV1", PortPolarity.Neutral) ))</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$"Invalid subgraph metadata"</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$"Name this subgraph"</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$"Reasons must describe selected nodes"</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$"Select 1–500 distinct nodes"</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$"Select distinct relationships"</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$"The selection contains unavailable nodes or relationships"</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$"Use at most 100 distinct groups"</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$(</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$-&gt;</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$adjacent[from].orEmpty().sortedBy { it.first }.forEach { (id, edge) -&gt; if (id !in reasons) { if (reasons.size &lt; request.limit) { reasons[id] = "${edge.kind}: ${byId.getValue(from).label}"; next += id } else truncated = true } }</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$it in selection.nodes</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$it.from in byId &amp;&amp; it.to in byId &amp;&amp; (request.kinds.isEmpty() || it.kind in request.kinds)</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$it.from in reasons &amp;&amp; it.to in reasons &amp;&amp; (request.kinds.isEmpty() || it.kind in request.kinds)</ID>
+    <ID>Wrapping:Subgraph.kt:SearchGraph$it.id</ID>
+    <ID>Wrapping:Subgraph.kt:SubgraphResult$it.id</ID>
+    <ID>Wrapping:SubgraphTest.kt:SubgraphTest$graph.validate(grouped.copy(groups = grouped.groups + grouped.groups.first()))</ID>
+    <ID>Wrapping:SubgraphTest.kt:SubgraphTest$graph.validate(grouped.copy(groups = listOf(SubgraphGroup("bad", "Unknown", listOf("elsewhere")))))</ID>
+    <ID>Wrapping:Traversal.kt:"'$it'"</ID>
+    <ID>Wrapping:Traversal.kt:if (seen.add(it)) queue.addLast(Step.Enter(it, step.element, step.depth + 1))</ID>
+    <ID>Wrapping:Traversal.kt:it.isNotBlank()</ID>
+    <ID>Wrapping:Traversal.kt:true</ID>
+    <ID>Wrapping:TraversalTest.kt:TraversalTest$(</ID>
+    <ID>Wrapping:TraversalTest.kt:TraversalTest$(listOf( Step.Enter(root, null, 0), Step.Enter(left, root, 1), Step.Enter(leaf, left, 2), Step.Leave(leaf, left, 2), Step.Leave(left, root, 1), Step.Enter(right, root, 1), Step.Leave(right, root, 1), Step.Leave(root, null, 0), ), root.depthFirst(relation).toList())</ID>
+    <ID>Wrapping:TraversalTest.kt:TraversalTest$(listOf(Step.Enter(root, null, 0), Step.Enter(branch, root, 1), Step.Leave(branch, root, 1), Step.Leave(root, null, 0)), root.depthFirst(relation) { it !== branch }.toList())</ID>
+    <ID>Wrapping:TraversalTest.kt:TraversalTest$it !== left &amp;&amp; it !== right</ID>
+    <ID>Wrapping:TraversalTest.kt:TraversalTest$it.element</ID>
+    <ID>Wrapping:TraversalTest.kt:TraversalTest$when (it) { nodes[0] -&gt; sequenceOf(nodes[1]); nodes[1] -&gt; sequenceOf(nodes[0]); else -&gt; emptySequence() }</ID>
+    <ID>Wrapping:TraversalTest.kt:TraversalTest$when (it) { root -&gt; sequenceOf(branch); branch -&gt; sequenceOf(leaf); else -&gt; emptySequence() }</ID>
+    <ID>Wrapping:TraversalTest.kt:TraversalTest$when (it) { root -&gt; sequenceOf(left, right) left -&gt; sequenceOf(leaf) right -&gt; sequenceOf(leaf, root) else -&gt; emptySequence() }</ID>
+    <ID>Wrapping:TraversalTest.kt:TraversalTest$when (it) { root -&gt; sequenceOf(left, right); left -&gt; sequenceOf(leaf); right -&gt; sequenceOf(root, leaf); else -&gt; emptySequence() }</ID>
+  </CurrentIssues>
+</SmellBaseline>

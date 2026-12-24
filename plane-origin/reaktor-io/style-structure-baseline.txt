@@ -1,0 +1,4 @@
+# Pre-existing structural style debt ratcheted for reaktor-io.
+# Delete entries as packages are split into focused subpackages.
+PackageFileCeiling|dev.shibasis.reaktor.io.adapters
+PackageFileCeiling|dev.shibasis.reaktor.io.network

@@ -1,0 +1,20 @@
+syntax = "proto3";
+package bench.pb;
+
+option java_package = "bench.pb";
+option java_outer_classname = "PersonProto";
+
+message Person {
+  int64 id = 1;
+  double score = 2;
+  double balance = 3;
+  int32 age = 4;
+  int32 level = 5;
+  bool active = 6;
+  string name = 7;
+  string email = 8;
+}
+
+message PersonList {
+  repeated Person people = 1;
+}

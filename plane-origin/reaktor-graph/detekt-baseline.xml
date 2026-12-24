@@ -1,0 +1,190 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>BinaryExpressionWrapping:GraphLifecycleIntegrationTest.kt:GraphLifecycleIntegrationTest$it.name == "provider" &amp;&amp; it.node == provider.id.toString()</ID>
+    <ID>BinaryExpressionWrapping:GraphLifecycleIntegrationTest.kt:GraphLifecycleIntegrationTest$it.node == provider.id.toString()</ID>
+    <ID>BinaryExpressionWrapping:SessionSlotTest.kt:SessionSlotTest$key == "first"</ID>
+    <ID>BinaryExpressionWrapping:WebNavigationBridge.kt:WebNavigationBridge$graph.coroutineDispatcher + SupervisorJob(graph.coroutineScope.coroutineContext[Job])</ID>
+    <ID>BlankLineBetweenWhenConditions:ComposeRenderer.kt:when (direction) { TransitionDirection.Push -&gt; if (entering) { translationX = size.width * (1f - t) alpha = EnteringMinAlpha + (1f - EnteringMinAlpha) * t } else { val scale = 1f - (1f - DepthScale) * t translationX = -size.width * UnderlayShift * t scaleX = scale scaleY = scale } TransitionDirection.Pop -&gt; if (entering) { val scale = DepthScale + (1f - DepthScale) * t translationX = -size.width * UnderlayShift * (1f - t) scaleX = scale scaleY = scale alpha = ReturnMinAlpha + (1f - ReturnMinAlpha) * t } else { translationX = size.width * t alpha = 1f - PopExitFade * t } TransitionDirection.Replace -&gt; if (entering) { val scale = DepthScale + (1f - DepthScale) * t scaleX = scale scaleY = scale alpha = t } else { val scale = 1f - (1f - DepthScale) * t scaleX = scale scaleY = scale alpha = 1f - t } }</ID>
+    <ID>BlankLineBetweenWhenConditions:GraphContent.kt:when (node) { is ReactContainer -&gt; { +node.Content { childGraph, childFocused -&gt; GraphContentComponent.create { this.graph = childGraph this.isFocused = childFocused &amp;&amp; focused } } } is ReactContent -&gt; { +node.Content(null) } }</ID>
+    <ID>BlankLineBetweenWhenConditions:WebNavigationBridge.kt:WebNavigationBridge$when { size &gt; lastStackSize -&gt; window.history.pushState(null, "", url) size &lt; lastStackSize -&gt; { programmaticBack = true window.history.back() } size == lastStackSize &amp;&amp; size &gt; 0 -&gt; window.history.replaceState(null, "", url) }</ID>
+    <ID>ComplexCondition:ComposeRenderer.kt:node is Node &amp;&amp; node.kind != NodeKind.Container &amp;&amp; !LocalGraphPreview.current &amp;&amp; graph.presentsScreens</ID>
+    <ID>CyclomaticComplexMethod:ComposeRenderer.kt:@Composable fun GraphContent</ID>
+    <ID>CyclomaticComplexMethod:ComposeRenderer.kt:@Composable private fun EntryContent</ID>
+    <ID>CyclomaticComplexMethod:ComposeRenderer.kt:private fun Modifier.stackTransition: Modifier</ID>
+    <ID>CyclomaticComplexMethod:SessionSlot.kt:SessionSlot$fun start: Unit</ID>
+    <ID>EmptyClassBlock:ComposeNode.kt:View${ }</ID>
+    <ID>EmptyKotlinFile:BottomNavigationView.kt:dev.shibasis.reaktor.graph.ui.BottomNavigationView.kt</ID>
+    <ID>FinalNewline:ComposeNode.kt:dev.shibasis.reaktor.graph.ui.ComposeNode.kt</ID>
+    <ID>FinalNewline:ScreenContainer.android.kt:dev.shibasis.reaktor.graph.ui.ScreenContainer.android.kt</ID>
+    <ID>FinalNewline:ScreenContainer.jvm.kt:dev.shibasis.reaktor.graph.ui.ScreenContainer.jvm.kt</ID>
+    <ID>FinalNewline:SwitchTest.kt:dev.shibasis.reaktor.graph.SwitchTest.kt</ID>
+    <ID>FinalNewline:WindowSize.kt:dev.shibasis.reaktor.graph.ui.WindowSize.kt</ID>
+    <ID>FinalNewline:WindowSizeClass.kt:dev.shibasis.reaktor.graph.ui.WindowSizeClass.kt</ID>
+    <ID>FunctionExpressionBody:GraphContent.kt:{ return GraphContentComponent.create { this.graph = graph this.isFocused = isFocused } }</ID>
+    <ID>FunctionExpressionBody:ReactNode.kt:ReactNode${ return state.toReactState() }</ID>
+    <ID>FunctionExpressionBody:WebBottomNavigationContainer.kt:WebBottomNavigationContainer${ return WebBottomNavLayout.create { this.container = this@WebBottomNavigationContainer this.renderer = renderer } }</ID>
+    <ID>FunctionExpressionBody:WebTabbedContainer.kt:WebTabbedContainer${ return WebTabbedLayout.create { this.container = this@WebTabbedContainer this.renderer = renderer } }</ID>
+    <ID>FunctionExpressionBody:WindowSize.kt:WindowSize${ return "(width: ${width.name}, height: ${height.name})" }</ID>
+    <ID>FunctionLiteral:GraphLifecycleIntegrationTest.kt:GraphLifecycleIntegrationTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:SessionSlotTest.kt:SessionSlotTest.Activation$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:WindowSizeClass.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionNaming:GraphContent.kt:@JsExport fun ReactGraphContent: Component?</ID>
+    <ID>FunctionNaming:ReactContainer.kt:ReactContainer$fun Content: Component?</ID>
+    <ID>FunctionNaming:ReactNode.kt:@JsExport fun Logic</ID>
+    <ID>FunctionNaming:ReactNode.kt:@JsExport fun&lt;P: Payload, State&gt; ViewNode</ID>
+    <ID>FunctionNaming:ReactNode.kt:ReactContent$fun Content: Component?</ID>
+    <ID>FunctionNaming:WebHost.kt:WebHost$fun Content: Component?</ID>
+    <ID>ImportOrdering:BottomNavigationContainer.kt:import androidx.compose.foundation.layout.Box import androidx.compose.foundation.layout.WindowInsets import androidx.compose.foundation.layout.fillMaxSize import androidx.compose.foundation.layout.ime import androidx.compose.foundation.layout.padding import androidx.compose.material3.MaterialTheme import androidx.compose.material3.NavigationBar import androidx.compose.material3.NavigationBarItem import androidx.compose.material3.Scaffold import androidx.compose.material3.Text import androidx.compose.runtime.Composable import androidx.compose.runtime.key import androidx.compose.material3.Icon import androidx.compose.runtime.collectAsState import androidx.compose.runtime.getValue import androidx.compose.ui.Modifier import androidx.compose.ui.graphics.vector.ImageVector import androidx.compose.ui.platform.LocalDensity import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.io.network.RoutePattern import dev.shibasis.reaktor.portgraph.port.provides import kotlinx.coroutines.flow.MutableStateFlow import kotlinx.coroutines.flow.Flow</ID>
+    <ID>ImportOrdering:ComposeNode.kt:import androidx.compose.runtime.Composable import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.ControllerNode import dev.shibasis.reaktor.graph.core.node.RouteBinding import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.port.consumes import dev.shibasis.reaktor.graph.navigation.Payload import kotlinx.coroutines.flow.MutableStateFlow import kotlin.js.JsExport import dev.shibasis.reaktor.graph.core.NodeKind</ID>
+    <ID>ImportOrdering:GraphContent.kt:import co.touchlab.kermit.Logger import dev.shibasis.reaktor.graph.core.Graph import react.FC import react.Props import react.ReactNode as Component import react.create import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:GraphLifecycleIntegrationTest.kt:import dev.shibasis.reaktor.graph.core.node.currentRoute import dev.shibasis.reaktor.graph.capabilities.Lifecycle import dev.shibasis.reaktor.graph.core.input import dev.shibasis.reaktor.graph.core.provides import dev.shibasis.reaktor.graph.core.shape import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.graph.core.autoWire import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.graph.core.requireFullyWired import dev.shibasis.reaktor.graph.core.unconnectedConsumers import dev.shibasis.reaktor.graph.core.node.BasicNode import dev.shibasis.reaktor.graph.core.node.RouteBinding import dev.shibasis.reaktor.graph.core.node.RouteNode import dev.shibasis.reaktor.graph.di.DependencyAdapter import dev.shibasis.reaktor.graph.di.DependencyScopeCapability import dev.shibasis.reaktor.graph.navigation.Payload import dev.shibasis.reaktor.graph.navigation.Push import dev.shibasis.reaktor.graph.navigation.Pop import dev.shibasis.reaktor.graph.navigation.Return import dev.shibasis.reaktor.graph.navigation.Replace import dev.shibasis.reaktor.portgraph.graph.connect import dev.shibasis.reaktor.portgraph.port.consumes import dev.shibasis.reaktor.portgraph.port.provides import dev.shibasis.reaktor.service.Request import dev.shibasis.reaktor.service.Response import kotlinx.coroutines.test.runTest import kotlinx.coroutines.CompletableDeferred import kotlinx.serialization.Serializable import kotlin.reflect.KClass import kotlin.test.Test import kotlin.test.assertFalse import kotlin.test.assertSame import kotlin.test.assertEquals import kotlin.test.assertFailsWith import kotlin.test.assertTrue import dev.shibasis.reaktor.service.contract.Service</ID>
+    <ID>ImportOrdering:ReactContainer.kt:import dev.shibasis.reaktor.graph.core.Graph import react.ReactNode as Component import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:ReactNode.kt:import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.BasicNode import dev.shibasis.reaktor.graph.core.node.ControllerNode import dev.shibasis.reaktor.portgraph.port.KeyType import dev.shibasis.reaktor.graph.navigation.Payload import dev.shibasis.reaktor.graph.core.node.RouteBinding import dev.shibasis.reaktor.portgraph.port.consumes import js.internal.InternalApi import kotlinx.coroutines.flow.MutableStateFlow import react.ReactNode as Component import react.StateInstance</ID>
+    <ID>ImportOrdering:SessionSlot.kt:import androidx.compose.runtime.Composable import androidx.compose.runtime.DisposableEffect import androidx.compose.runtime.collectAsState import androidx.compose.runtime.getValue import androidx.compose.runtime.key import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.GraphShape import dev.shibasis.reaktor.graph.core.shape import dev.shibasis.reaktor.graph.core.node.ContainerNode import kotlinx.atomicfu.locks.SynchronizedObject import kotlinx.atomicfu.locks.synchronized import kotlinx.coroutines.CancellationException import kotlinx.coroutines.Dispatchers import kotlinx.coroutines.Job import kotlinx.coroutines.currentCoroutineContext import kotlinx.coroutines.ensureActive import kotlinx.coroutines.flow.MutableStateFlow import kotlinx.coroutines.flow.StateFlow import kotlinx.coroutines.flow.asStateFlow import kotlinx.coroutines.flow.collectLatest import kotlinx.coroutines.launch import kotlinx.coroutines.withContext import kotlinx.coroutines.flow.Flow</ID>
+    <ID>ImportOrdering:SessionSlotDeclarationTest.kt:import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.BasicNode import dev.shibasis.reaktor.graph.core.node.Route import dev.shibasis.reaktor.graph.core.node.RouteBinding import dev.shibasis.reaktor.graph.core.shape import dev.shibasis.reaktor.graph.di.KoinDependencyAdapter import dev.shibasis.reaktor.graph.ui.SessionSlot import dev.shibasis.reaktor.graph.navigation.Payload import dev.shibasis.reaktor.portgraph.graph.connect import dev.shibasis.reaktor.portgraph.port.KeyType import kotlinx.coroutines.Dispatchers import kotlinx.coroutines.ExperimentalCoroutinesApi import kotlinx.coroutines.Job import kotlinx.coroutines.flow.MutableStateFlow import kotlinx.coroutines.flow.filterNotNull import kotlinx.coroutines.flow.first import kotlinx.coroutines.isActive import kotlinx.coroutines.test.UnconfinedTestDispatcher import kotlinx.coroutines.test.resetMain import kotlinx.coroutines.test.runTest import kotlinx.coroutines.test.setMain import org.koin.dsl.koinApplication import kotlin.test.Test import kotlin.test.assertEquals import kotlin.test.assertFalse import kotlin.test.assertNull import kotlin.test.assertTrue</ID>
+    <ID>ImportOrdering:TabbedContainer.kt:import androidx.compose.foundation.layout.Box import androidx.compose.foundation.layout.Column import androidx.compose.foundation.layout.fillMaxSize import androidx.compose.material3.Icon import androidx.compose.material3.MaterialTheme import androidx.compose.material3.Tab import androidx.compose.material3.PrimaryTabRow import androidx.compose.material3.Text import androidx.compose.runtime.Composable import androidx.compose.runtime.collectAsState import androidx.compose.runtime.getValue import androidx.compose.runtime.key import androidx.compose.ui.Modifier import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.portgraph.port.provides import kotlinx.coroutines.flow.MutableStateFlow import kotlinx.coroutines.flow.Flow</ID>
+    <ID>ImportOrdering:WebBottomNavigationContainer.kt:import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.portgraph.port.provides import kotlinx.coroutines.flow.MutableStateFlow import react.FC import react.Props import react.ReactNode as Component import react.create import react.dom.html.ReactHTML.div import react.dom.html.ReactHTML.nav import react.dom.html.ReactHTML.button import react.dom.html.ReactHTML.span import js.objects.jso import web.cssom.* import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:WebHost.kt:import dev.shibasis.reaktor.graph.Reaktor import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.edge.NavigationEdge import dev.shibasis.reaktor.graph.navigation.* import react.ReactNode as Component import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:WebNavigationBridge.kt:import dev.shibasis.reaktor.graph.core.node.currentRoute import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.edge.NavigationEdge import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.graph.core.node.RouteNode import dev.shibasis.reaktor.io.network.RoutePattern import kotlinx.browser.window import kotlinx.coroutines.CoroutineScope import kotlinx.coroutines.CoroutineStart import kotlinx.coroutines.Job import kotlinx.coroutines.SupervisorJob import kotlinx.coroutines.cancel import kotlinx.coroutines.flow.collect import kotlinx.coroutines.launch import org.w3c.dom.events.Event import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:WebTabbedContainer.kt:import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.portgraph.port.provides import kotlinx.coroutines.flow.MutableStateFlow import react.FC import react.Props import react.ReactNode as Component import react.create import react.dom.html.ReactHTML.div import react.dom.html.ReactHTML.nav import react.dom.html.ReactHTML.button import js.objects.jso import web.cssom.* import kotlin.js.JsExport</ID>
+    <ID>Indentation:WindowSizeClass.kt: </ID>
+    <ID>InvalidPackageDeclaration:SwitchTest.kt:package dev.shibasis.reaktor.graph</ID>
+    <ID>MatchingDeclarationName:GraphContent.kt:GraphContentProps : Props</ID>
+    <ID>MaxLineLength:GraphLifecycleIntegrationTest.kt:GraphLifecycleIntegrationTest$assertTrue(shape.scopes.single { it.label == "config" }.outputs.any { it.name == "provider" &amp;&amp; it.node == provider.id.toString() })</ID>
+    <ID>MaxLineLength:SessionSlotTest.kt:SessionSlotTest$if (key == "first") { started.countDown(); check(release.await(5, TimeUnit.SECONDS)); discarded } else latest</ID>
+    <ID>MaxLineLength:SessionSlotTest.kt:SessionSlotTest.Activation$private</ID>
+    <ID>MaxLineLength:WebNavigationBridge.kt:WebNavigationBridge$private val scope = CoroutineScope(graph.coroutineDispatcher + SupervisorJob(graph.coroutineScope.coroutineContext[Job]))</ID>
+    <ID>MaxLineLength:WindowSize.kt:WindowSize$*</ID>
+    <ID>MaximumLineLength:GraphLifecycleIntegrationTest.kt:GraphLifecycleIntegrationTest$)</ID>
+    <ID>MaximumLineLength:SessionSlotTest.kt:SessionSlotTest$latest</ID>
+    <ID>MaximumLineLength:SessionSlotTest.kt:SessionSlotTest.Activation${</ID>
+    <ID>MaximumLineLength:WebNavigationBridge.kt:WebNavigationBridge$)</ID>
+    <ID>MixedConditionOperators:SessionSlot.kt:SessionSlot$activeIdentity == next &amp;&amp; failureState.value == null</ID>
+    <ID>MixedConditionOperators:SessionSlot.kt:SessionSlot$collector?.isActive == true &amp;&amp; failureState.value == null</ID>
+    <ID>MultiLineIfElse:ComposeRenderer.kt:SideEffect { val alive = children.mapTo(HashSet()) { it.id } rendered.filterNot { it in alive }.forEach { sections.removeState(it.toString()) } rendered.retainAll(alive) }</ID>
+    <ID>MultiLineIfElse:SessionSlot.kt:SessionSlot$shown[showing] = remaining</ID>
+    <ID>MultiLineIfElse:WebTabbedContainer.kt:Border(2.px, LineStyle.solid, Color("#1976d2"))</ID>
+    <ID>MultiLineIfElse:WebTabbedContainer.kt:Border(2.px, LineStyle.solid, Color("transparent"))</ID>
+    <ID>MultiStatementLine:ProcessGraphRaceTest.kt:ProcessGraphRaceTest$;</ID>
+    <ID>MultiStatementLine:ProcessGraphTest.kt:ProcessGraphTest$;</ID>
+    <ID>MultiStatementLine:SessionSlotDeclarationTest.kt:SessionSlotDeclarationTest$;</ID>
+    <ID>MultiStatementLine:SessionSlotTest.kt:SessionSlotTest$;</ID>
+    <ID>MultiStatementLine:SessionSlotTest.kt:SessionSlotTest.Activation$;</ID>
+    <ID>NewLineAtEndOfFile:ComposeNode.kt:dev.shibasis.reaktor.graph.ui.ComposeNode.kt</ID>
+    <ID>NewLineAtEndOfFile:ScreenContainer.android.kt:dev.shibasis.reaktor.graph.ui.ScreenContainer.android.kt</ID>
+    <ID>NewLineAtEndOfFile:ScreenContainer.jvm.kt:dev.shibasis.reaktor.graph.ui.ScreenContainer.jvm.kt</ID>
+    <ID>NewLineAtEndOfFile:SwitchTest.kt:dev.shibasis.reaktor.graph.SwitchTest.kt</ID>
+    <ID>NewLineAtEndOfFile:WindowSize.kt:dev.shibasis.reaktor.graph.ui.WindowSize.kt</ID>
+    <ID>NewLineAtEndOfFile:WindowSizeClass.kt:dev.shibasis.reaktor.graph.ui.WindowSizeClass.kt</ID>
+    <ID>NoBlankLineBeforeRbrace:ComposeNode.kt:View$ </ID>
+    <ID>NoBlankLineBeforeRbrace:WindowSize.kt:WindowSize.Companion$ </ID>
+    <ID>NoConsecutiveBlankLines:BackHandlerContainer.kt: </ID>
+    <ID>NoConsecutiveBlankLines:BottomNavigationContainer.kt: </ID>
+    <ID>NoConsecutiveBlankLines:BottomNavigationView.kt: </ID>
+    <ID>NoConsecutiveBlankLines:ComposeBindings.kt: </ID>
+    <ID>NoConsecutiveBlankLines:ComposeNode.kt: </ID>
+    <ID>NoConsecutiveBlankLines:ReactNode.kt: </ID>
+    <ID>NoConsecutiveBlankLines:SwitchTest.kt: </ID>
+    <ID>NoConsecutiveBlankLines:WindowSize.kt: </ID>
+    <ID>NoConsecutiveBlankLines:WindowSizeClass.kt: </ID>
+    <ID>NoEmptyClassBody:ComposeNode.kt:View${ }</ID>
+    <ID>NoEmptyFile:BottomNavigationView.kt:dev.shibasis.reaktor.graph.ui.BottomNavigationView.kt</ID>
+    <ID>NoMultipleSpaces:WindowSize.kt:WindowHeightClass$ </ID>
+    <ID>NoUnusedImports:BottomNavigationContainer.kt:dev.shibasis.reaktor.graph.ui.BottomNavigationContainer.kt</ID>
+    <ID>NoUnusedImports:ComposeNode.kt:dev.shibasis.reaktor.graph.ui.ComposeNode.kt</ID>
+    <ID>NoUnusedImports:ScreenContainer.android.kt:dev.shibasis.reaktor.graph.ui.ScreenContainer.android.kt</ID>
+    <ID>NoUnusedImports:ScreenContainer.jvm.kt:dev.shibasis.reaktor.graph.ui.ScreenContainer.jvm.kt</ID>
+    <ID>NoUnusedImports:WindowSizeClass.kt:dev.shibasis.reaktor.graph.ui.WindowSizeClass.kt</ID>
+    <ID>NoWildcardImports:SessionSlotTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:SessionSlotTest.kt:import kotlinx.coroutines.*</ID>
+    <ID>NoWildcardImports:SessionSlotTest.kt:import kotlinx.coroutines.test.*</ID>
+    <ID>NoWildcardImports:WebBottomNavigationContainer.kt:import web.cssom.*</ID>
+    <ID>NoWildcardImports:WebHost.kt:import dev.shibasis.reaktor.graph.navigation.*</ID>
+    <ID>NoWildcardImports:WebTabbedContainer.kt:import web.cssom.*</ID>
+    <ID>PropertyName:BrowserBack.kt:private const val GuardKey = "reaktorBrowserBack"</ID>
+    <ID>PropertyName:ComposeRenderer.kt:private const val DepthScale = .97f</ID>
+    <ID>PropertyName:ComposeRenderer.kt:private const val EnteringMinAlpha = .25f</ID>
+    <ID>PropertyName:ComposeRenderer.kt:private const val PopExitFade = .15f</ID>
+    <ID>PropertyName:ComposeRenderer.kt:private const val ReturnMinAlpha = .85f</ID>
+    <ID>PropertyName:ComposeRenderer.kt:private const val TransitionMillis = 220</ID>
+    <ID>PropertyName:ComposeRenderer.kt:private const val UnderlayDim = .12f</ID>
+    <ID>PropertyName:ComposeRenderer.kt:private const val UnderlayShift = .3f</ID>
+    <ID>PropertyName:ScreenContainer.ios.kt:private const val SettleMillis = 200</ID>
+    <ID>PropertyWrapping:WebNavigationBridge.kt:WebNavigationBridge$private val scope = CoroutineScope(graph.coroutineDispatcher + SupervisorJob(graph.coroutineScope.coroutineContext[Job]))</ID>
+    <ID>PublicMutableStateFlow:BottomNavigationContainer.kt:BottomNavigationContainer$val selected = MutableStateFlow(initialSelection)</ID>
+    <ID>PublicMutableStateFlow:BottomNavigationContainer.kt:Controller$val selected: MutableStateFlow&lt;String&gt;</ID>
+    <ID>PublicMutableStateFlow:ComposeNode.kt:StatelessComposeNode$override val state = MutableStateFlow(Unit)</ID>
+    <ID>PublicMutableStateFlow:ReactNode.kt:ReactNode$@JsExport.Ignore override val state = MutableStateFlow(build(this))</ID>
+    <ID>PublicMutableStateFlow:RouteNodeIntegrationTest.kt:RouteNodeIntegrationTest.RouteConsumer$override val state = MutableStateFlow(Unit)</ID>
+    <ID>PublicMutableStateFlow:TabbedContainer.kt:TabbedContainer$val selected = MutableStateFlow(initialSelection)</ID>
+    <ID>PublicMutableStateFlow:WebBottomNavigationContainer.kt:WebBottomNavigationContainer$val selected = MutableStateFlow(initialSelection)</ID>
+    <ID>PublicMutableStateFlow:WebTabbedContainer.kt:WebTabbedContainer$val selected = MutableStateFlow(initialSelection)</ID>
+    <ID>PublicMutableStateFlow:WindowSize.kt:WindowSize.Companion$val state = MutableStateFlow(WindowSize())</ID>
+    <ID>SpacingAroundColon:BottomNavigationContainer.kt:BottomNavigationContainer$:</ID>
+    <ID>SpacingAroundColon:BottomNavigationContainer.kt:BottomNavigationContainer.&lt;no name provided&gt;$:</ID>
+    <ID>SpacingAroundColon:BottomNavigationContainer.kt:ChildGraph$:</ID>
+    <ID>SpacingAroundColon:ComposeBindings.kt::</ID>
+    <ID>SpacingAroundColon:ComposeBindings.kt:ComposeContainerNode$:</ID>
+    <ID>SpacingAroundColon:ComposeNode.kt:ComposeContainer$:</ID>
+    <ID>SpacingAroundColon:ComposeNode.kt:ComposeContent$:</ID>
+    <ID>SpacingAroundColon:ComposeNode.kt:ComposeNode$:</ID>
+    <ID>SpacingAroundColon:ComposeNode.kt:StatelessComposeNode$:</ID>
+    <ID>SpacingAroundColon:ReactNode.kt::</ID>
+    <ID>SpacingAroundColon:ReactNode.kt:ReactContent$:</ID>
+    <ID>SpacingAroundColon:ReactNode.kt:ReactNode$:</ID>
+    <ID>SpacingAroundColon:ReactNode.kt:TestBasic$:</ID>
+    <ID>SpacingAroundColon:TabbedContainer.kt:TabbedContainer$:</ID>
+    <ID>SpacingAroundColon:TabbedContainer.kt:TabbedContainer.&lt;no name provided&gt;$:</ID>
+    <ID>SpacingAroundColon:WindowSize.kt:WindowSize.Companion$:</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:WebNavigationBridge.kt:WebNavigationBridge$@Suppress("UNCHECKED_CAST") val edge = graph.sentinel.edge(routeNode) as NavigationEdge&lt;Payload&gt;</ID>
+    <ID>StatementWrapping:ProcessGraphRaceTest.kt:ProcessGraphRaceTest$;</ID>
+    <ID>StatementWrapping:ProcessGraphRaceTest.kt:ProcessGraphRaceTest$gate.await(); holder.get()</ID>
+    <ID>StatementWrapping:ProcessGraphTest.kt:ProcessGraphTest$;</ID>
+    <ID>StatementWrapping:ProcessGraphTest.kt:ProcessGraphTest$builds++; Session(adapter)</ID>
+    <ID>StatementWrapping:SessionSlotDeclarationTest.kt:SessionSlotDeclarationTest$;</ID>
+    <ID>StatementWrapping:SessionSlotDeclarationTest.kt:SessionSlotDeclarationTest${ root.close(); dependencies.close() }</ID>
+    <ID>StatementWrapping:SessionSlotTest.kt:SessionSlotTest$;</ID>
+    <ID>StatementWrapping:SessionSlotTest.kt:SessionSlotTest$identity.value = "second"; yield()</ID>
+    <ID>StatementWrapping:SessionSlotTest.kt:SessionSlotTest${ release.countDown(); root.close(); dependencies.close(); Dispatchers.resetMain(); main.close() }</ID>
+    <ID>StatementWrapping:SessionSlotTest.kt:SessionSlotTest${ root.close(); dependencies.close(); Dispatchers.resetMain(); main.close() }</ID>
+    <ID>StatementWrapping:SessionSlotTest.kt:SessionSlotTest${ started.countDown(); check(release.await(5, TimeUnit.SECONDS)); discarded }</ID>
+    <ID>StatementWrapping:SessionSlotTest.kt:SessionSlotTest.Activation$;</ID>
+    <ID>StatementWrapping:SessionSlotTest.kt:SessionSlotTest.Activation${ closing(); closes.incrementAndGet(); super.close() }</ID>
+    <ID>StatementWrapping:WindowSizeClass.kt:if (state == value) state else value</ID>
+    <ID>ThreadSleepInTests:SessionSlotTest.kt:SessionSlotTest$Thread.sleep(200)</ID>
+    <ID>TooGenericExceptionCaught:SessionSlot.kt:SessionSlot$failure: Throwable</ID>
+    <ID>TopLevelPropertyNaming:BrowserBack.kt:private const val GuardKey = "reaktorBrowserBack"</ID>
+    <ID>TopLevelPropertyNaming:ComposeRenderer.kt:private const val DepthScale = .97f</ID>
+    <ID>TopLevelPropertyNaming:ComposeRenderer.kt:private const val EnteringMinAlpha = .25f</ID>
+    <ID>TopLevelPropertyNaming:ComposeRenderer.kt:private const val PopExitFade = .15f</ID>
+    <ID>TopLevelPropertyNaming:ComposeRenderer.kt:private const val ReturnMinAlpha = .85f</ID>
+    <ID>TopLevelPropertyNaming:ComposeRenderer.kt:private const val TransitionMillis = 220</ID>
+    <ID>TopLevelPropertyNaming:ComposeRenderer.kt:private const val UnderlayDim = .12f</ID>
+    <ID>TopLevelPropertyNaming:ComposeRenderer.kt:private const val UnderlayShift = .3f</ID>
+    <ID>TopLevelPropertyNaming:ScreenContainer.ios.kt:private const val SettleMillis = 200</ID>
+    <ID>TypeParameterListSpacing:ComposeBindings.kt:&lt;P: Payload&gt;</ID>
+    <ID>TypeParameterListSpacing:ReactNode.kt:&lt;P: Payload, State&gt;</ID>
+    <ID>TypeParameterListSpacing:WindowSizeClass.kt:&lt;T&gt;</ID>
+    <ID>WildcardImport:SessionSlotTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:SessionSlotTest.kt:import kotlinx.coroutines.*</ID>
+    <ID>WildcardImport:SessionSlotTest.kt:import kotlinx.coroutines.test.*</ID>
+    <ID>WildcardImport:WebBottomNavigationContainer.kt:import web.cssom.*</ID>
+    <ID>WildcardImport:WebHost.kt:import dev.shibasis.reaktor.graph.navigation.*</ID>
+    <ID>WildcardImport:WebTabbedContainer.kt:import web.cssom.*</ID>
+    <ID>Wrapping:BottomNavigationContainer.kt:BottomNavigationContainer$(</ID>
+    <ID>Wrapping:BottomNavigationContainer.kt:BottomNavigationContainer$ContainerNode( graph, pattern, ArrayList(children.values.map { it.graph }) ), ComposeContainer</ID>
+    <ID>Wrapping:GraphLifecycleIntegrationTest.kt:GraphLifecycleIntegrationTest$it.label == "config"</ID>
+    <ID>Wrapping:GraphLifecycleIntegrationTest.kt:GraphLifecycleIntegrationTest$it.name == "provider" &amp;&amp; it.node == provider.id.toString()</ID>
+    <ID>Wrapping:ReactNode.kt:TestBasic$(</ID>
+    <ID>Wrapping:ReactNode.kt:TestBasic$(PersonViewDataKey, ViewData { Person("Shibasis Patnaik", 30) })</ID>
+    <ID>Wrapping:SessionSlotTest.kt:SessionSlotTest.Activation</ID>
+    <ID>Wrapping:TabSelectionTest.kt:TabSelectionTest$(</ID>
+    <ID>Wrapping:TabSelectionTest.kt:TabSelectionTest$(root, "/home", linkedMapOf( "chats" to ChildGraph(chats, "chats", "Chats", icon), "you" to ChildGraph(you, "you", "You", icon), ), "chats")</ID>
+    <ID>Wrapping:TabbedContainer.kt:TabbedContainer$ContainerNode( graph, pattern, ArrayList(children.values.map { it.graph }) ), ComposeContainer</ID>
+    <ID>Wrapping:WebBottomNavigationContainer.kt:WebBottomNavigationContainer$ContainerNode( graph, pattern, ArrayList(children.values.map { it.graph }) ), ReactContainer</ID>
+    <ID>Wrapping:WebTabbedContainer.kt:WebTabbedContainer$ContainerNode( graph, pattern, ArrayList(children.values.map { it.graph }) ), ReactContainer</ID>
+    <ID>Wrapping:WindowSizeClass.kt:-&gt;</ID>
+  </CurrentIssues>
+</SmellBaseline>

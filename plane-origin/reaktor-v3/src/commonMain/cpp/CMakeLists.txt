@@ -1,0 +1,36 @@
+cmake_minimum_required(VERSION 3.20)
+project(reaktor_v3 LANGUAGES C CXX)
+
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS OFF)
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+option(RV3_SANITIZE "Enable AddressSanitizer and UndefinedBehaviorSanitizer" OFF)
+if(RV3_SANITIZE)
+    add_compile_options(-fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer)
+    add_link_options(-fsanitize=address,undefined -fno-sanitize-recover=all)
+endif()
+
+add_library(reaktor_v3 SHARED src/rv3.cpp src/snapshot.cpp)
+target_include_directories(reaktor_v3 PUBLIC include)
+target_compile_options(reaktor_v3 PRIVATE -Wall -Wextra -Wpedantic)
+
+include(CTest)
+if(BUILD_TESTING)
+    find_package(Threads REQUIRED)
+    add_executable(rv3_cpp_test ../../commonTest/cpp/Rv3Test.cpp)
+    target_compile_options(rv3_cpp_test PRIVATE -UNDEBUG)
+    target_link_libraries(rv3_cpp_test PRIVATE reaktor_v3 Threads::Threads)
+    add_test(NAME rv3_cpp_zero_uaf COMMAND rv3_cpp_test)
+
+    add_executable(rv3_c11_test ../../commonTest/cpp/Rv3CTest.c)
+    target_compile_options(rv3_c11_test PRIVATE -UNDEBUG)
+    target_link_libraries(rv3_c11_test PRIVATE reaktor_v3)
+    add_test(NAME rv3_c11_abi COMMAND rv3_c11_test)
+
+    add_executable(rv3_parity ../../commonTest/cpp/ParityCli.cpp)
+    target_link_libraries(rv3_parity PRIVATE reaktor_v3)
+endif()

@@ -1,0 +1,11 @@
+/bin/
+build/
+.gradle/
+.kotlin/
+.idea/
+node_modules/
+*.tsbuildinfo
+local.properties
+*.hprof
+hs_err_pid*
+replay_pid*

@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION ${DEPE_CMAKE_MINIMUM})
+include("${DEPE_CMAKE_API}")
+reaktor_platform()
+project(${DEPE_NATIVE_TARGET} LANGUAGES C CXX)
+reaktor_configuration()
+reaktor_library(${PROJECT_NAME})

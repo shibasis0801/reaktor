@@ -1,0 +1,2 @@
+# Pre-existing structural style debt ratcheted for reaktor-code-editor.
+PackageFileCeiling|dev.shibasis.reaktor.code.editor

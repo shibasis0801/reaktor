@@ -1,0 +1,54 @@
+{
+  "abiVersion": 1,
+  "statusCodes": {"Ok": 0, "InvalidArgument": 1, "NoTransition": 2},
+  "decisions": ["Allowed", "Ask", "Refused"],
+  "safetyClasses": {
+    "ReadOnly":             {"covers": "100000000000", "review": false, "aliases": ["SourceRead"]},
+    "LocalEphemeral":       {"covers": "110000000000", "review": false},
+    "LocalArtifactWrite":   {"covers": "111000000000", "review": false},
+    "SourceWrite":          {"covers": "111100000000", "review": true},
+    "DeviceWrite":          {"covers": "111110000000", "review": true},
+    "LiveRead":             {"covers": "100001000000", "review": false, "aliases": ["Read"]},
+    "NonProductionWrite":   {"covers": "111111100000", "review": true},
+    "ProductionReversibleWrite": {"covers": "111111110000", "review": true, "aliases": ["Write"]},
+    "CredentialWrite":      {"covers": "111111111000", "review": true},
+    "DataMigration":        {"covers": "111111111100", "review": true},
+    "Destructive":          {"covers": "111111111110", "review": true},
+    "UnknownRemoteEffect":  {"covers": "111111111111", "review": true}
+  },
+  "seatModes": {
+    "FullAccess": {"rule": "All", "allow": "UnknownRemoteEffect", "ask": "UnknownRemoteEffect"},
+    "Guarded": {"rule": "Ceilings", "allow": "LiveRead", "ask": "UnknownRemoteEffect"},
+    "OrganizationPolicy": {"rule": "Ceilings", "allow": "LocalArtifactWrite", "ask": "UnknownRemoteEffect"},
+    "ReadOnly": {"rule": "ReadOnly", "allow": "ReadOnly", "ask": "ReadOnly"}
+  },
+  "productionActions": {
+    "Ordinary": {"requiredEvidence": "None"},
+    "AppStoreRelease": {"requiredEvidence": "Hardware"},
+    "PlayStoreRelease": {"requiredEvidence": "Hardware"},
+    "IrreversibleDatabaseMutation": {"requiredEvidence": "Hardware"},
+    "IrreversibleDatabaseDelete": {"requiredEvidence": "Hardware"},
+    "StoreRelease": {"requiredEvidence": "Hardware"},
+    "ProductionDeployment": {"requiredEvidence": "Hardware"},
+    "CriticalIdentityOrBilling": {"requiredEvidence": "Hardware"},
+    "ProductionDatabaseWrite": {"requiredEvidence": "Hardware"}
+  },
+  "callerProofKinds": {
+    "UnsignedAgent": {"evidence": "None"},
+    "LocalUserClick": {"evidence": "Human"},
+    "DesktopTouchId": {"evidence": "Hardware"},
+    "MobileBiometric": {"evidence": "Hardware"}
+  },
+  "evidenceLevels": ["None", "Human", "Hardware"],
+  "approvalLifecycle": {
+    "states": ["Pending", "Approved", "Denied", "Used", "Expired"],
+    "initial": "Pending",
+    "final": ["Denied", "Used", "Expired"],
+    "transitions": {
+      "Approve": {"from": ["Pending"], "to": "Approved"},
+      "Use": {"from": ["Approved"], "to": "Used"},
+      "Deny": {"from": ["Pending", "Approved"], "to": "Denied"},
+      "Expire": {"from": ["Pending", "Approved"], "to": "Expired"}
+    }
+  }
+}

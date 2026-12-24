@@ -1,0 +1,3 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"reaktor-ffi","spec":"RffiNetPipeline","action":"Init","actor":"c1","state":{"credits":2}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"reaktor-ffi","spec":"RffiNetPipeline","action":"ClientSendHop","actor":"c1","state":{"credits":1}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":2,"module":"reaktor-ffi","spec":"RffiNetPipeline","action":"ClientSendHop","actor":"c1","state":{"credits":0}}

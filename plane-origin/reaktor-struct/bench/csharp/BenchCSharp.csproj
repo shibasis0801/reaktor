@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Optimize>true</Optimize>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DefineConstants>$(DefineConstants);ENABLE_SPAN_T;UNSAFE_BYTEBUFFER</DefineConstants>
+    <FlatBuffersNetDir Condition="'$(FlatBuffersNetDir)' == ''">../../../../.github_modules/flatbuffers/net/FlatBuffers</FlatBuffersNetDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Google.Protobuf" Version="3.36.*" />
+    <Compile Include="../gen/csharp/Person.cs" />
+    <Compile Include="../gen/csharp/bench/fb/Person.cs" />
+    <Compile Include="../gen/csharp/bench/fb/PersonList.cs" />
+    <Compile Include="$(FlatBuffersNetDir)/*.cs" />
+  </ItemGroup>
+</Project>

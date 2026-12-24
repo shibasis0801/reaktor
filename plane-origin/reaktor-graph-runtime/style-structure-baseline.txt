@@ -1,0 +1,3 @@
+# Pre-existing structural style debt ratcheted for reaktor-graph-runtime.
+# Delete entries as packages are split into focused subpackages.
+PackageFileCeiling|dev.shibasis.reaktor.graph

@@ -1,0 +1,117 @@
+# Canonical Reaktor Detekt 2.0 + KtLint configuration.
+# Derived from `reaktor/plane-agentic/reaktor-exemplar`.
+
+config:
+  validation: true
+  warningsAsErrors: false
+
+complexity:
+  LongMethod:
+    active: true
+    allowedLines: 50
+  LongParameterList:
+    active: true
+    allowedFunctionParameters: 6
+    allowedConstructorParameters: 11
+    ignoreDefaultParameters: false
+  NestedBlockDepth:
+    active: true
+    allowedDepth: 3
+  LargeClass:
+    active: true
+    allowedLines: 400
+  TooManyFunctions:
+    active: true
+    allowedFunctionsPerFile: 18
+    allowedFunctionsPerClass: 18
+    allowedFunctionsPerInterface: 15
+    allowedFunctionsPerObject: 15
+    ignorePrivate: false
+    ignoreOverridden: true
+  CyclomaticComplexMethod:
+    active: true
+    allowedComplexity: 12
+
+style:
+  # Disabled here because ktlint.MaxLineLength and ktlint.NoWildcardImports enforce the exact same
+  # rules with auto-formatting support, preventing double-counted baseline noise.
+  MaxLineLength:
+    active: false
+  WildcardImport:
+    active: false
+  MagicNumber:
+    active: false
+  ReturnCount:
+    active: false
+  NewLineAtEndOfFile:
+    active: true
+  UnusedImport:
+    active: true
+
+naming:
+  FunctionNaming:
+    active: true
+    ignoreAnnotated:
+      - Composable
+
+ktlint:
+  active: true
+  Filename:
+    active: false
+  ClassSignature:
+    active: false
+  FunctionSignature:
+    active: false
+  FunctionNaming:
+    active: false
+  TrailingCommaOnCallSite:
+    active: false
+  TrailingCommaOnDeclarationSite:
+    active: false
+  ArgumentListWrapping:
+    active: false
+  ParameterListWrapping:
+    active: false
+  MaxLineLength:
+    active: true
+    maxLineLength: 120
+  NoWildcardImports:
+    active: true
+  NoSemicolons:
+    active: true
+  ImportOrdering:
+    active: true
+
+reaktor:
+  active: true
+  TooManyStateFlags:
+    active: true
+    maxStateBooleans: 4
+    maxComposableStates: 4
+  RawStringStateField:
+    active: true
+  MultiStatementLine:
+    active: true
+  StringWhenDispatch:
+    active: true
+    maxStringBranches: 6
+  CommentCrutch:
+    active: true
+  MixedLayerConcerns:
+    active: true
+  EnterpriseNoiseName:
+    active: true
+  RedundantPackagePrefix:
+    active: true
+  SuspendRunCatching:
+    active: true
+  ForbiddenCoroutineApi:
+    active: true
+  PublicMutableStateFlow:
+    active: true
+  HardcodedHexColor:
+    active: true
+  ThreadSleepInTests:
+    active: true
+  NonAtomicPersistentWrite:
+    active: true

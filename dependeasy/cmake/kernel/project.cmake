@@ -1,0 +1,7 @@
+function(init)
+    if(NOT DEPE_NATIVE_SCHEMA EQUAL 1 OR NOT DEPE_NATIVE_CONTRACT)
+        message(FATAL_ERROR "A generated Dependeasy native contract is required")
+    endif()
+    set(DEPE_NATIVE_CONFIGURE_TARGETS TRUE)
+    include("${DEPE_NATIVE_CONTRACT}")
+endfunction()

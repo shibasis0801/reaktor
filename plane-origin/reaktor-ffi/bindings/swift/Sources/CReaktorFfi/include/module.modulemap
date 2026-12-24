@@ -1,0 +1,4 @@
+module CReaktorFfi {
+    header "reaktor_ffi_umbrella.h"
+    export *
+}

@@ -1,0 +1,683 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>BinaryExpressionWrapping:AdmissionTest.kt:AdmissionTest$"value" to "100"</ID>
+    <ID>BinaryExpressionWrapping:AdmissionTest.kt:AdmissionTest$key to Record("d", owner.actor, 1, "once", project.scope)</ID>
+    <ID>BinaryExpressionWrapping:AdmissionTest.kt:AdmissionTest$v.beam to Subject(Kind.STATE, "beam B-7", Construction, "Element", Box(0, 9, 10, 12).json(), v.project.scope)</ID>
+    <ID>BinaryExpressionWrapping:Columns.kt:Column$((chunk shl SHIFT) or offset) to value as T</ID>
+    <ID>BinaryExpressionWrapping:Columns.kt:Column$value != null</ID>
+    <ID>BinaryExpressionWrapping:CommitmentTest.kt:CommitmentTest$it.second.part == paintedQuery &amp;&amp; it.second.whole == done.second</ID>
+    <ID>BinaryExpressionWrapping:CommitmentTest.kt:CommitmentTest$it.second.proposition == done.second &amp;&amp; it.second.verdict == Truth.FAILS</ID>
+    <ID>BinaryExpressionWrapping:CommitmentTest.kt:CommitmentTest$it.second.verdict == Truth.FAILS</ID>
+    <ID>BinaryExpressionWrapping:CommitmentTest.kt:CommitmentTest$it.second.whole == done.second</ID>
+    <ID>BinaryExpressionWrapping:Evidence.kt:closure(actor) { if (it == Store.ENGINE) emptyList() else grantors(it) } - actor</ID>
+    <ID>BinaryExpressionWrapping:Evidence.kt:it == Store.ENGINE</ID>
+    <ID>BinaryExpressionWrapping:EvidenceTest.kt:EvidenceTest$it.second.independence == Independence.SELF</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$!x.inReview &amp;&amp; terms.temporal == Temporal.ACHIEVE &amp;&amp; terms.deadline != NEVER</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$(x.reviewSince ?: NEVER) + x.terms.review</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$element.state == State.ACTIVE</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$terms.heartbeat != NEVER &amp;&amp; !x.atRisk</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$view.now &gt; (x.reviewSince ?: NEVER) + x.terms.review</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$view.now &gt; x.terms.deadline</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$x.inReview &amp;&amp; (terms.deemedAccepted || x.escalation == null)</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$x.inReview &amp;&amp; x.escalation == null &amp;&amp; view.now &gt; (x.reviewSince ?: NEVER) + x.terms.review</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$x.inReview &amp;&amp; x.terms.deemedAccepted &amp;&amp; view.now &gt; (x.reviewSince ?: NEVER) + x.terms.review</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$x.state == State.ACTIVE &amp;&amp; !x.inReview &amp;&amp; x.terms.temporal == Temporal.ACHIEVE &amp;&amp; view.now &gt; x.terms.deadline</ID>
+    <ID>BinaryExpressionWrapping:Liveness.kt:Reactor$x.terms.heartbeat != NEVER &amp;&amp; quiet &gt; x.terms.heartbeat &amp;&amp; it.applies(view(snapshot, now), x)</ID>
+    <ID>BinaryExpressionWrapping:Markets.kt:entry.digest == chain(previous, index, entry.revision, entry.verb, entry.actor).also { previous = it }</ID>
+    <ID>BinaryExpressionWrapping:Markets.kt:entry.sequence == index &amp;&amp; entry.digest == chain(previous, index, entry.revision, entry.verb, entry.actor).also { previous = it }</ID>
+    <ID>BinaryExpressionWrapping:Markets.kt:previous = it</ID>
+    <ID>BinaryExpressionWrapping:Model.kt:"about $i" to id</ID>
+    <ID>BinaryExpressionWrapping:Model.kt:"condition" to it</ID>
+    <ID>BinaryExpressionWrapping:Model.kt:"review" to it</ID>
+    <ID>BinaryExpressionWrapping:Model.kt:listOf("evidence" to evidence, "proposition" to proposition, "verifier" to verifier) + about.mapIndexed { i, id -&gt; "about $i" to id }</ID>
+    <ID>BinaryExpressionWrapping:Progress.kt:(x.closedAt ?: NEVER) &lt;= x.terms.deadline</ID>
+    <ID>BinaryExpressionWrapping:Progress.kt:0L to emptyList()</ID>
+    <ID>BinaryExpressionWrapping:Progress.kt:due.count { (_, x) -&gt; x.state == State.DISCHARGED &amp;&amp; (x.closedAt ?: NEVER) &lt;= x.terms.deadline }.toDouble() / due.size</ID>
+    <ID>BinaryExpressionWrapping:Progress.kt:prerequisites(c, open.getValue(c), parts, open).map(::longest).maxByOrNull { it.first } ?: (0L to emptyList())</ID>
+    <ID>BinaryExpressionWrapping:Progress.kt:x.closedAt ?: NEVER</ID>
+    <ID>BinaryExpressionWrapping:Progress.kt:x.state !in setOf(State.PROPOSED, State.DECLINED)</ID>
+    <ID>BinaryExpressionWrapping:Progress.kt:x.state == State.DISCHARGED &amp;&amp; (x.closedAt ?: NEVER) &lt;= x.terms.deadline</ID>
+    <ID>BinaryExpressionWrapping:Progress.kt:x.terms.temporal == Temporal.ACHIEVE &amp;&amp; x.terms.deadline &lt;= now &amp;&amp; x.state !in setOf(State.PROPOSED, State.DECLINED)</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:View$attestation.atRevision == current.atRevision</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:View$attestation.atRevision == current.atRevision &amp;&amp; id.slot &gt; best!!.first.slot</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:View$current == null || attestation.atRevision &gt; current.atRevision || (attestation.atRevision == current.atRevision &amp;&amp; id.slot &gt; best!!.first.slot)</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:View$expr.requireFresh &amp;&amp; attestation.about.any { about -&gt; read(about); snapshot.lastWrite(about.predicate) &gt; attestation.atRevision }</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:View$id to it</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:View$id.slot &gt; best!!.first.slot</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:View$it.choice == expr.choice</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:View$snapshot.lastWrite(about.predicate) &gt; attestation.atRevision</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:decision.decider in rule.holders</ID>
+    <ID>BinaryExpressionWrapping:QueryExpr.kt:decision.stance == Stance.VETO &amp;&amp; rule is DecisionRule.Veto &amp;&amp; decision.decider in rule.holders</ID>
+    <ID>BinaryExpressionWrapping:QueryExprTest.kt:QueryExprTest$"\"type\":\"quorum\"" in WorkGraphJson.encodeToString(Write.serializer(), Write(WorkId(0), elements.first()))</ID>
+    <ID>BinaryExpressionWrapping:QueryExprTest.kt:QueryExprTest$q to Proposition("q", project.scope, query = QueryExpr.Holds(p))</ID>
+    <ID>BinaryExpressionWrapping:QueryTest.kt:QueryTest$it.second.debtor == cheat.actor &amp;&amp; it.second.state == State.DISCHARGED</ID>
+    <ID>BinaryExpressionWrapping:QueryTest.kt:QueryTest$it.second.state == State.DISCHARGED</ID>
+    <ID>BinaryExpressionWrapping:Retirement.kt:evidence in (this[it] as? Proposition)?.query?.evidenceTargets().orEmpty()</ID>
+    <ID>BinaryExpressionWrapping:RetirementTest.kt:RetirementTest$graph.store.allocate() to Proposition("old source", scope, query = QueryExpr.Holds(actor))</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$WorkId(slot) to element</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$activeUpdates[id.slot] = transition.at</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$id !in retired &amp;&amp; ((updates[id] ?: get(id)) as? Commits)?.state == State.ACTIVE</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$leaseUpdates[p.slot] = id</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$new != null &amp;&amp; new.state in LIVE</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$new is Commits &amp;&amp; new.holdsLease</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$new is Grants &amp;&amp; new.revoked &amp;&amp; (old as? Grants)?.revoked != true</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$new.terms.lease.mapTo(HashSet()) { it.predicate } + newObserved</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$old != null &amp;&amp; old.state in LIVE</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$old.terms.lease.mapTo(HashSet()) { it.predicate } + observedBy(id)</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$revokedUpdates[id.slot] = transition.at</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$updates[id] = merge(updates[id] ?: get(id) ?: refuse(id, "nothing to merge into"))</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot$updates[id] ?: get(id) ?: refuse(id, "nothing to merge into")</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot.Companion$element is Grants &amp;&amp; element.revoked</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot.Companion$image.highWater ?: maxOf(image.elements.maxOfOrNull { it.id.slot } ?: 0, image.keys.maxOfOrNull { it.index } ?: 0)</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot.Companion$image.keys.maxOfOrNull { it.index } ?: 0</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:Snapshot.Companion$it.index to it.value</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:it !in WITHDRAWN</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:it == null || it !in WITHDRAWN</ID>
+    <ID>BinaryExpressionWrapping:Snapshot.kt:use.authority == grant &amp;&amp; (get(use.commitment) as? Commits)?.state.let { it == null || it !in WITHDRAWN }</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:(get(d) as? Commits)?.terms?.consequent?.let { it in covered } == true</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:(get(it) as? Commits)?.state == State.CONDITIONAL &amp;&amp; c.predicate in observedBy(it)</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:1 + dependents.count { d -&gt; (get(d) as? Commits)?.terms?.consequent?.let { it in covered } == true }</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:Triple(id, c.creditor, "overdue while blocked") to c.terms.deadline</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:Triple(id, c.terms.arbiter.takeIf { now &gt; reviewEnds } ?: c.creditor, "awaits acceptance") to reviewEnds</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:a.slot &lt; b.slot</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:c.predicate in observedBy(it)</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:current = observedBy(current).map { it.id }.firstOrNull { (get(it) as? Commits)?.state.let { s -&gt; s != null &amp;&amp; s != State.DISCHARGED } } ?: return current</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:due.count { it.state == State.DISCHARGED &amp;&amp; (it.closedAt ?: NEVER) &lt;= it.terms.deadline }.toDouble() / due.size</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:found += if (a.slot &lt; b.slot) Coupling.CoDesign(a, b) else Coupling.CoDesign(b, a)</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:frontier = all&lt;Grants&gt;().filter { it.second.grantor in frontier &amp;&amp; it.second.grantor != actor &amp;&amp; !it.second.revoked }.mapNotNullTo(HashSet()) { (_, grant) -&gt; grant.grantee.takeIf { trusted.add(it) } }</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:it in covered</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:it.debtor == actor &amp;&amp; it.creditor != actor &amp;&amp; it.creditor in trusted &amp;&amp; it.state in setOf(State.DISCHARGED, State.VIOLATED)</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:it.second.grantor in frontier &amp;&amp; it.second.grantor != actor &amp;&amp; !it.second.revoked</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:it.state !in setOf(State.PROPOSED, State.DECLINED)</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:it.state in setOf(State.DISCHARGED, State.VIOLATED)</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:it.terms.temporal == Temporal.ACHIEVE &amp;&amp; it.terms.deadline in from until to &amp;&amp; it.state !in setOf(State.PROPOSED, State.DECLINED)</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:observedBy(current).map { it.id }.firstOrNull { (get(it) as? Commits)?.state.let { s -&gt; s != null &amp;&amp; s != State.DISCHARGED } } ?: return current</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:outcome.weight * (1 + dependents.count { d -&gt; (get(d) as? Commits)?.terms?.consequent?.let { it in covered } == true })</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:s != State.DISCHARGED</ID>
+    <ID>BinaryExpressionWrapping:Status.kt:s != null &amp;&amp; s != State.DISCHARGED</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$!patch.allowsVerbal(id) &amp;&amp; (element.verbal || old.verbal)</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$(element is Subject || element is Structural || element is TransitionEdge) &amp;&amp; Right.WRITE !in grant.rights</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$(old is Attests || old is Decides || old is Record) &amp;&amp; old != element</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$Right.WRITE !in grant.rights</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$at.available(resource, uses.minOf { it.from }, uses.maxOf { it.until }, sub.now) &lt; wanted</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$at.evaluate(it, sub.now, budget, rules).truth != Truth.HOLDS</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$at.spent(sub.grant, resource) + wanted &gt; (grant.budget[resource] ?: 0L)</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$at[sub.grant] as? Grants ?: return Witness(Clause.AUTHORITY, sub.grant, reason = "${sub.grant} is not a grant")</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$attempts &gt;= irrevocableAfter</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$before == null</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$before.checker != element.checker</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$before.factors != element.factors || before.checker != element.checker</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$delegated != null &amp;&amp; delegated.state == State.ACTIVE &amp;&amp; id in delegated.terms.lease &amp;&amp; view.actsFor(sub.actor, delegated.debtor)</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$existing != null &amp;&amp; !at.within(existing.scope, grant.over)</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$outcome !is Outcome.Refused || outcome.witness.clause != Clause.FRESHNESS</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$removed != null</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$updates.keys.asSequence() + updates.values.asSequence().flatMap { it.references() }</ID>
+    <ID>BinaryExpressionWrapping:Store.kt:Store$witness.clause == Clause.VALIDITY</ID>
+    <ID>BinaryExpressionWrapping:SubjectSpaceTest.kt:SubjectSpaceTest$1..19</ID>
+    <ID>BinaryExpressionWrapping:SubjectSpaceTest.kt:SubjectSpaceTest$id to view.get&lt;Subject&gt;(id).with("changed")</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:DeclarationSubjects$lines == null || (span.firstLine &lt;= lines.last &amp;&amp; span.lastLine &gt;= lines.first)</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:DeclarationSubjects$span.firstLine &lt;= lines.last &amp;&amp; span.lastLine &gt;= lines.first</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:DeclarationSubjects$span.lastLine &gt;= lines.first</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:Migration$Disagreement.FALSE_REFUSAL to authoritative.witness</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:Migration$Disagreement.MISSED_CONFLICT to trial.witness</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:Migration$disagreements += Disagreement.FALSE_REFUSAL to authoritative.witness</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:Migration$disagreements += Disagreement.MISSED_CONFLICT to trial.witness</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:SubjectSpaces$adapters[address.scheme] ?: refuse(null, "no subject space serves ${address.scheme}:")</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:SubjectSpaces$admitted?.let(Outcome::Admitted) ?: Outcome.Refused(Witness(Clause.FRESHNESS, other, reason = "$other is being created"))</ID>
+    <ID>BinaryExpressionWrapping:Subjects.kt:SubjectSpaces$other to (admitted?.let(Outcome::Admitted) ?: Outcome.Refused(Witness(Clause.FRESHNESS, other, reason = "$other is being created")))</ID>
+    <ID>BinaryExpressionWrapping:TransactionTest.kt:TransactionTest$"value" to "20"</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$!view.actsFor(actor, x.debtor) &amp;&amp; !view.actsFor(actor, x.creditor)</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$(call.state !in OPEN &amp;&amp; call.state != State.VIOLATED) || !standingEditor(view, call)</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$Right.DECIDE in authority.rights</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$actor != Store.ENGINE || !review.inReview</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$actor != owed.debtor || owed.state !in LIVE || owed.inReview</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$attestation to Attests(record, proposition, actor, verdict, about, view.snapshot.sequence, target.scope, level)</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$c to x.close(State.DECLINED, now, "rejected by the creditor")</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$c to x.copy(authority = grant, state = if (ready) State.ACTIVE else State.CONDITIONAL)</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$creditor || arbiter || reviewGrant</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$id to Decides(actor, choice, grant, stance, considered, party, supersedes, authority.over)</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$id to edit</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$other.respondsTo == call &amp;&amp; other.state == State.PROPOSED</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$prior.state in OPEN || !standingEditor(view, prior)</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$view.accepted(x.terms) != Truth.HOLDS</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$writes[offer] = other.close(State.DECLINED, now, "another offer was selected")</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$x.inReview &amp;&amp; authority.review == c &amp;&amp; authority.grantor == Store.ENGINE &amp;&amp; Right.DECIDE in authority.rights</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$x.state != State.ACTIVE &amp;&amp; !(standing &amp;&amp; x.state == State.CONDITIONAL)</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$x.state !in LIVE || !x.inReview || !standingEditor(view, x)</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$x.state !in setOf(State.CONDITIONAL, State.ACTIVE, State.VIOLATED)</ID>
+    <ID>BinaryExpressionWrapping:Verbs.kt:Party$x.state == State.ACTIVE &amp;&amp; (x.inReview || x.terms.creditorDecides) &amp;&amp; (creditor || arbiter || reviewGrant)</ID>
+    <ID>BlankLineBetweenWhenConditions:Model.kt:when (this) { is Commits -&gt; listOfNotNull( terms.debtor?.let { "debtor" to it }, "creditor" to terms.creditor, "consequent" to terms.consequent, terms.antecedent?.let { "antecedent" to it }, terms.acceptance?.let { "acceptance" to it }, "authority" to authority, ) + terms.lease.mapIndexed { i, id -&gt; "lease $i" to id } is Attests -&gt; listOf("evidence" to evidence, "proposition" to proposition, "verifier" to verifier) + about.mapIndexed { i, id -&gt; "about $i" to id } is Decides -&gt; listOfNotNull( "decider" to decider, "choice" to choice, "authority" to authority, party?.let { "party" to it }, supersedes?.let { "supersedes" to it }, ) + considered.mapIndexed { i, id -&gt; "considered $i" to id } is Grants -&gt; listOfNotNull("grantor" to grantor, "grantee" to grantee, "over" to over, condition?.let { "condition" to it }, review?.let { "review" to it }) + budgets.mapIndexed { i, budget -&gt; "budget $i" to budget.resource } is Contributes -&gt; listOf("part" to part, "whole" to whole) is Uses -&gt; listOf("commitment" to commitment, "resource" to resource, "authority" to authority) is TransitionEdge -&gt; pre.mapIndexed { i, id -&gt; "pre $i" to id } + post.mapIndexed { i, id -&gt; "post $i" to id } + listOfNotNull(trigger?.let { "trigger" to it }) is Structural -&gt; ends.mapIndexed { i, id -&gt; "end $i" to id } is Scope -&gt; listOfNotNull(parent?.let { "parent" to it }) else -&gt; emptyList() }</ID>
+    <ID>BlankLineBetweenWhenConditions:QueryExpr.kt:View$when (expr) { is QueryExpr.Const -&gt; expr.truth is QueryExpr.All -&gt; all(expr.items) is QueryExpr.AnyOf -&gt; anyOf(expr.items) is QueryExpr.Not -&gt; when (evaluate(expr.expr)) { Truth.HOLDS -&gt; Truth.FAILS Truth.FAILS -&gt; Truth.HOLDS Truth.UNKNOWN -&gt; Truth.UNKNOWN } is QueryExpr.Quorum -&gt; quorum(expr.needed, expr.items) is QueryExpr.Holds -&gt; truth(expr.proposition) is QueryExpr.CommitmentState -&gt; truthOf(get&lt;Commits&gt;(expr.commitment).state in expr.allowed) is QueryExpr.Attested -&gt; attested(expr) is QueryExpr.Decided -&gt; decided(expr) is QueryExpr.Rule -&gt; (rules[expr.name] ?: refuse(null, "no rule is named ${expr.name}")).evaluate(this, expr.subjects, expr.args) }</ID>
+    <ID>BlankLineBetweenWhenConditions:Retirement.kt:when (element) { is Commits -&gt; element.state !in OPEN &amp;&amp; element.closedAt?.let { it &lt;= cutoff } == true is Uses -&gt; { val commitment = this[element.commitment] as? Commits val grant = this[element.authority] as? Grants val stillSpent = grant?.live(cutoff) == true &amp;&amp; commitment?.state !in WITHDRAWN !stillSpent &amp;&amp; (element.until &lt;= cutoff || commitment?.let { closed(element.commitment, it, cutoff) } == true) } is Grants -&gt; id != Store.ENGINE_GRANT &amp;&amp; (element.expiry &lt;= cutoff &amp;&amp; element.expiry != NEVER || element.revoked &amp;&amp; revokedAt(id)?.let { it &lt;= cutoff } == true) is Record -&gt; element.at &lt;= cutoff is Scope -&gt; element.parent != null &amp;&amp; element.parent != ROOT is Actor -&gt; element.role in setOf(ActorRole.SERVICE, ActorRole.AGENT) &amp;&amp; element.scope != ROOT is Resource -&gt; element.scope != ROOT is Contributes -&gt; listOf(element.part, element.whole).all { target -&gt; val entry = this[target] entry !is Commits || closed(target, entry, cutoff) } is Proposition, is Subject, is Attests, is Decides, is TransitionEdge -&gt; true else -&gt; false }</ID>
+    <ID>BlankLineBetweenWhenConditions:Retirement.kt:when (val element = this@references) { is Proposition -&gt; addAll(element.query.references()) is Record -&gt; add(element.source) is Commits -&gt; { add(element.proposer) listOfNotNull(element.parent, element.respondsTo, element.terms.arbiter, element.terms.standingAward).forEach { add(it) } addAll(element.delegates) addAll(element.escalation?.to.orEmpty()) element.pending?.let { amendment -&gt; val terms = amendment.terms addAll(listOfNotNull(terms.debtor, terms.creditor, terms.consequent, terms.antecedent, terms.acceptance, terms.arbiter, terms.standingAward)) addAll(terms.lease) addAll(amendment.consents) } } is Grants -&gt; when (val rule = element.rule) { DecisionRule.Authority -&gt; Unit is DecisionRule.Quorum -&gt; addAll(rule.members) is DecisionRule.Veto -&gt; addAll(rule.holders) } else -&gt; Unit }</ID>
+    <ID>BlankLineBetweenWhenConditions:Verbs.kt:Party$when { stance == Stance.PERMIT &amp;&amp; creditor -&gt; emptyMap() x.state == State.PROPOSED &amp;&amp; stance == Stance.ADOPT &amp;&amp; (creditor || standingAward(view, authority, x)) -&gt; award(view, c, x, considered, now) x.state == State.PROPOSED &amp;&amp; stance == Stance.REJECT &amp;&amp; creditor -&gt; mapOf(c to x.close(State.DECLINED, now, "rejected by the creditor")) (reviewing || standingReview) &amp;&amp; stance == Stance.ADOPT -&gt; { if (view.accepted(x.terms) != Truth.HOLDS) refuse(x.terms.acceptanceQuery, "the acceptance query of $c does not hold") mapOf(c to x.close(State.DISCHARGED, now)) } reviewing &amp;&amp; stance == Stance.REJECT &amp;&amp; x.inReview -&gt; { if (considered.isEmpty()) refuse(c, "a rejection cites the defects it found") mapOf(c to x.resumeAfterReview(now)) } else -&gt; refuse(c, "$actor cannot $stance $c while it is ${x.state}") }</ID>
+    <ID>ComplexCondition:Liveness.kt:Reactor$terms.temporal == Temporal.MAINTAIN &amp;&amp; terms.deadline != NEVER &amp;&amp; (now &lt; terms.deadline || view(snapshot, now).accepted(terms) == Truth.HOLDS)</ID>
+    <ID>ComplexCondition:QueryExpr.kt:View$current == null || attestation.atRevision &gt; current.atRevision || (attestation.atRevision == current.atRevision &amp;&amp; id.slot &gt; best!!.first.slot)</ID>
+    <ID>ComplexCondition:Store.kt:Store$(element is Subject || element is Structural || element is TransitionEdge) &amp;&amp; Right.WRITE !in grant.rights</ID>
+    <ID>ComplexCondition:Store.kt:Store$(old is Attests || old is Decides || old is Record) &amp;&amp; old != element</ID>
+    <ID>ComplexCondition:Store.kt:Store$patch.verb != "decide" || !patch.byVerb || patch.commitment != choice || decision == null || decision.choice != choice || decision.stance !in setOf(Stance.ADOPT, Stance.REJECT)</ID>
+    <ID>ComplexCondition:Verbs.kt:Party$(!view.actsFor(actor, x.debtor) &amp;&amp; !delegated &amp;&amp; !standing) || (confirmsDelivery &amp;&amp; !standing)</ID>
+    <ID>CyclomaticComplexMethod:Liveness.kt:Reactor$fun nextDue: Long?</ID>
+    <ID>CyclomaticComplexMethod:Model.kt:fun Element.roles: List&lt;Pair&lt;String, WorkId&gt;&gt;</ID>
+    <ID>CyclomaticComplexMethod:Progress.kt:fun Snapshot.retrospective: Retrospective</ID>
+    <ID>CyclomaticComplexMethod:QueryExpr.kt:View$fun evaluate: Truth</ID>
+    <ID>CyclomaticComplexMethod:QueryExpr.kt:View$private fun attested: Truth</ID>
+    <ID>CyclomaticComplexMethod:Retirement.kt:private fun Snapshot.closed: Boolean</ID>
+    <ID>CyclomaticComplexMethod:Snapshot.kt:Snapshot$internal fun apply: Snapshot</ID>
+    <ID>CyclomaticComplexMethod:Snapshot.kt:Snapshot.Companion$fun of: Snapshot</ID>
+    <ID>CyclomaticComplexMethod:Status.kt:fun Snapshot.attention: List&lt;Attention&gt;</ID>
+    <ID>CyclomaticComplexMethod:Store.kt:Store$private fun admitCore: Pair&lt;Outcome, Published?&gt;</ID>
+    <ID>CyclomaticComplexMethod:Store.kt:Store$private fun authority: Witness?</ID>
+    <ID>CyclomaticComplexMethod:Store.kt:Store$private fun families</ID>
+    <ID>CyclomaticComplexMethod:Store.kt:Store$private fun guard: Guarded</ID>
+    <ID>CyclomaticComplexMethod:Store.kt:Store$private fun lease: Witness?</ID>
+    <ID>CyclomaticComplexMethod:Transaction.kt:TxScope$private fun applyStep</ID>
+    <ID>CyclomaticComplexMethod:Verbs.kt:Party$internal fun buildReport: Patch</ID>
+    <ID>CyclomaticComplexMethod:Verbs.kt:Party$private fun settle: Map&lt;WorkId, Element&gt;</ID>
+    <ID>EnumWrapping:Model.kt:Family</ID>
+    <ID>FunctionLiteral:AdmissionTest.kt:AdmissionTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:CommitmentTest.kt:CommitmentTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ConcurrencyTest.kt:ConcurrencyTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Evidence.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:EvidenceTest.kt:EvidenceTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Liveness.kt:Reactor$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Markets.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:MigrationTest.kt:MigrationTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Model.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ModelTest.kt:ModelTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Progress.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ProgressTest.kt:ProgressTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:QueryExpr.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:QueryExpr.kt:Rules.Companion$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:QueryExpr.kt:View$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:QueryTest.kt:QueryTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Retirement.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Snapshot.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Snapshot.kt:Snapshot$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Snapshot.kt:Snapshot.Companion$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:StandingPlanTermsTest.kt:StandingPlanTermsTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Status.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Store.kt:Store$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Store.kt:Store.Companion$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:SubjectSpaceTest.kt:SubjectSpaceTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Subjects.kt:DeclarationSubjects$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Subjects.kt:Migration$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Transaction.kt:TxScope$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Verbs.kt:Party$&lt;anonymous&gt;</ID>
+    <ID>ImportOrdering:Journal.kt:import kotlin.concurrent.atomics.AtomicReference import kotlin.concurrent.atomics.ExperimentalAtomicApi import kotlinx.serialization.EncodeDefault import kotlinx.serialization.Serializable import kotlinx.serialization.json.Json</ID>
+    <ID>ImportOrdering:Model.kt:import kotlin.jvm.JvmInline import kotlinx.serialization.SerialName import kotlinx.serialization.Serializable import kotlinx.serialization.json.JsonElement</ID>
+    <ID>ImportOrdering:Store.kt:import kotlin.concurrent.atomics.AtomicBoolean import kotlin.concurrent.atomics.AtomicInt import kotlin.concurrent.atomics.AtomicLong import kotlin.concurrent.atomics.AtomicReference import kotlin.concurrent.atomics.ExperimentalAtomicApi import kotlinx.coroutines.CancellationException import kotlinx.coroutines.CompletableDeferred import kotlinx.coroutines.yield</ID>
+    <ID>ImportOrdering:Subjects.kt:import kotlin.concurrent.atomics.AtomicReference import kotlin.concurrent.atomics.ExperimentalAtomicApi import kotlinx.serialization.json.JsonElement import kotlinx.serialization.json.buildJsonObject import kotlinx.serialization.json.put</ID>
+    <ID>LargeClass:Store.kt:Store</ID>
+    <ID>LongMethod:Snapshot.kt:Snapshot$internal fun apply: Snapshot</ID>
+    <ID>LongMethod:Store.kt:Store$private fun admitCore: Pair&lt;Outcome, Published?&gt;</ID>
+    <ID>LongMethod:TransitionAndLawTest.kt:TransitionAndLawTest$@Test fun storeLawRefusesIllegalTransitionAndJoinsReadSetForFreshness</ID>
+    <ID>LongMethod:TransitionAndLawTest.kt:TransitionAndLawTest$@Test fun transitionEdgePreservesRolesFamilyAndJournalRoundTrip</ID>
+    <ID>LoopWithTooManyJumpStatements:Liveness.kt:Reactor$for</ID>
+    <ID>LoopWithTooManyJumpStatements:Progress.kt:for</ID>
+    <ID>LoopWithTooManyJumpStatements:QueryExpr.kt:View$for</ID>
+    <ID>LoopWithTooManyJumpStatements:Snapshot.kt:Snapshot.Companion$for</ID>
+    <ID>LoopWithTooManyJumpStatements:Status.kt:for</ID>
+    <ID>LoopWithTooManyJumpStatements:Store.kt:Store$for</ID>
+    <ID>LoopWithTooManyJumpStatements:TransitionAndLawTest.kt:TransitionAndLawTest$for</ID>
+    <ID>MaxLineLength:ActingForTest.kt:ActingForTest$assertEquals("a grant cannot pass on rights it lacks", pair.grant(third.actor, setOf(Right.ACT_FOR, Right.DECIDE), project.scope, 2).refusal().reason)</ID>
+    <ID>MaxLineLength:ActingForTest.kt:ActingForTest$assertEquals("a grant cannot pass on rights it lacks", pair.grant(third.actor, setOf(Right.DECIDE), project.scope, 1).refusal().reason)</ID>
+    <ID>MaxLineLength:ActingForTest.kt:ActingForTest$assertEquals("a grant cannot reach beyond its own scope", member.grant(pair.actor, setOf(Right.ACT_FOR), ROOT, 3).refusal().reason)</ID>
+    <ID>MaxLineLength:AdmissionTest.kt:AdmissionTest$Patch("write", mapOf(v.beam to Subject(Kind.STATE, "beam B-7", Construction, "Element", Box(0, 9, 10, 12).json(), v.project.scope)))</ID>
+    <ID>MaxLineLength:AdmissionTest.kt:AdmissionTest$Terms(debtor = planner.actor, creditor = couple.actor, consequent = listed, lease = setOf(rsvps), creditorDecides = true, merge = MergeLaw.COMMUTATIVE)</ID>
+    <ID>MaxLineLength:AdmissionTest.kt:AdmissionTest$Terms(debtor = v.electrical.actor, creditor = v.general.actor, consequent = v.clashFree, lease = setOf(v.beam), creditorDecides = true)</ID>
+    <ID>MaxLineLength:AdmissionTest.kt:AdmissionTest$assertEquals(Witness(Clause.GUARD, v.clashFree, c, v.electrical.actor, v.general.actor, refused.reason), refused)</ID>
+    <ID>MaxLineLength:AdmissionTest.kt:AdmissionTest$val fast = project.proposition("p95 stays below 100 ms", query = QueryExpr.Rule("below", listOf(latency), mapOf("value" to "100")))</ID>
+    <ID>MaxLineLength:AdmissionTest.kt:AdmissionTest$val inside = project.engine.add(Subject(Kind.STATE, "shelf", Construction, "Element", Box(0, 0, 1, 1).json(), annex), 0).admitted()</ID>
+    <ID>MaxLineLength:AdmissionTest.kt:AdmissionTest$val outside = project.engine.add(Subject(Kind.STATE, "door", Construction, "Element", Box(0, 0, 1, 1).json(), ROOT), 0).admitted()</ID>
+    <ID>MaxLineLength:AdmissionTest.kt:AdmissionTest$val submission = Submission(owner.actor, owner.grant, 1, { Patch("add", mapOf(key to Record("d", owner.actor, 1, "once", project.scope))) }, key)</ID>
+    <ID>MaxLineLength:AdmissionTest.kt:AdmissionTest.Void$Terms(debtor = electrical.actor, creditor = general.actor, consequent = clashFree, lease = setOf(tray), deadline = 1_000, creditorDecides = true, timeout = timeout)</ID>
+    <ID>MaxLineLength:Columns.kt:Column$for ((offset, value) in values.withIndex()) if (value != null) yield(((chunk shl SHIFT) or offset) to value as T)</ID>
+    <ID>MaxLineLength:CommitmentTest.kt:CommitmentTest$assertTrue(project.snapshot.all&lt;Attests&gt;().any { it.second.proposition == done.second &amp;&amp; it.second.verdict == Truth.FAILS })</ID>
+    <ID>MaxLineLength:CommitmentTest.kt:CommitmentTest$assertTrue(project.snapshot.all&lt;Contributes&gt;().any { it.second.part == paintedQuery &amp;&amp; it.second.whole == done.second })</ID>
+    <ID>MaxLineLength:CommitmentTest.kt:CommitmentTest$val child = builder.delegate(parent, Terms(debtor = agent.actor, creditor = builder.actor, consequent = paintedQuery, lease = setOf(wall)), 2).admitted()</ID>
+    <ID>MaxLineLength:CommitmentTest.kt:CommitmentTest$val standing = client.agree(work.copy(temporal = Temporal.MAINTAIN, deadline = NEVER, consequent = project.flag("safe", true).second), builder)</ID>
+    <ID>MaxLineLength:ConcurrencyTest.kt:ConcurrencyTest$actors[i].agree(Terms(debtor = actors[i].actor, creditor = actors[i].actor, consequent = flags[i].second), actors[i])</ID>
+    <ID>MaxLineLength:ConcurrencyTest.kt:ConcurrencyTest$agents.indices.map { i -&gt; thread { outcomes[i] = agents[i].reserve(tasks[i], money, 1, 0, 100, 2).second } }.forEach { it.join() }</ID>
+    <ID>MaxLineLength:ConcurrencyTest.kt:ConcurrencyTest$val</ID>
+    <ID>MaxLineLength:Evidence.kt:fun View.lineage: Set&lt;WorkId&gt;</ID>
+    <ID>MaxLineLength:Evidence.kt:if (debtors.any { debtor -&gt; debtor in controllers || actsFor(debtor, verifier) || factors(debtor).any { it in mine } }) return Independence.RELATED</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertEquals(Clause.AUTHORITY, builder.add(Record("x", ci.actor, 8, "ci says ok", project.scope), 8).refusal().clause)</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertEquals(Clause.VALIDITY, builder.add(Grants(Store.ENGINE, builder.actor, Right.entries.toSet(), ROOT), 3).refusal().clause)</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertEquals(Clause.VALIDITY, builder.write(builder.actor, 7) { (it as Actor).copy(checker = true) }.refusal().clause)</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertEquals(Clause.VALIDITY, builder.write(c, 6) { (it as Commits).close(State.DISCHARGED, 6) }.refusal().clause)</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertEquals(Clause.VALIDITY, builder.write(mine, 5) { (it as Attests).copy(independence = Independence.MECHANICAL) }.refusal().clause)</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertEquals(Independence.INDEPENDENT, level(lateCi.attest(shipped, "late run", Truth.HOLDS, 3, about = setOf(code)).admitted()))</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertEquals(Independence.INDEPENDENT, level(reviewer.attest(shipped, "reviewed", Truth.HOLDS, 5, about = setOf(code)).admitted()))</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertEquals(Independence.RELATED, level(colleague.attest(shipped, "looks right", Truth.HOLDS, 4, about = setOf(code)).admitted()))</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertEquals(Independence.SELF, level(assistant.attest(shipped, "done for the builder", Truth.HOLDS, 5).admitted()))</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$assertTrue(project.snapshot.all&lt;Attests&gt;().filter { it.second.verifier == builder.actor }.all { it.second.independence == Independence.SELF })</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$private val builder = project.actor("builder", ActorRole.AGENT, rights = Right.entries.toSet(), factors = setOf("model:opus"))</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$val child = builder.delegate(c, Terms(helper.actor, builder.actor, project.flag("painted").second), 6).admitted()</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$val ever = project.proposition("verified at some point", query = QueryExpr.Attested(shipped, requireFresh = false))</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$val forged = Attests(shipped, shipped, ci.actor, Truth.HOLDS, emptySet(), project.snapshot.revision, project.scope, Independence.MECHANICAL)</ID>
+    <ID>MaxLineLength:EvidenceTest.kt:EvidenceTest$val mine = builder.attest(shipped, "all tests pass on my machine", Truth.HOLDS, 3, about = setOf(code)).admitted()</ID>
+    <ID>MaxLineLength:InternalV3Api.kt:InternalV3Api$@Target(AnnotationTarget.CLASS, AnnotationTarget.FUNCTION, AnnotationTarget.PROPERTY, AnnotationTarget.CONSTRUCTOR, AnnotationTarget.TYPEALIAS)</ID>
+    <ID>MaxLineLength:Journal.kt:Ordered$private</ID>
+    <ID>MaxLineLength:JournalTest.kt:JournalTest$val restored = Store.replay(entries, Snapshot.of(WorkGraphJson.decodeFromString(SnapshotImage.serializer(), text)))</ID>
+    <ID>MaxLineLength:Liveness.kt:Reactor$?:</ID>
+    <ID>MaxLineLength:Liveness.kt:Reactor$Reaction</ID>
+    <ID>MaxLineLength:Liveness.kt:Reactor$if (!x.inReview &amp;&amp; terms.temporal == Temporal.ACHIEVE &amp;&amp; terms.deadline != NEVER) consider(after(terms.deadline, 0))</ID>
+    <ID>MaxLineLength:Liveness.kt:Reactor$if (element is Commits) if (element.state == State.ACTIVE) graph.liveness.track(write.id, now) else graph.liveness.untrack(write.id)</ID>
+    <ID>MaxLineLength:Liveness.kt:Reactor$if (terms.heartbeat != NEVER &amp;&amp; !x.atRisk) consider(after(graph.liveness.lastReport(c) ?: now, terms.heartbeat))</ID>
+    <ID>MaxLineLength:Liveness.kt:Reactor$if (x.inReview &amp;&amp; (terms.deemedAccepted || x.escalation == null)) consider(after(x.reviewSince ?: now, terms.review))</ID>
+    <ID>MaxLineLength:Liveness.kt:Reactor$private val lapsed = Reaction("lapse", { _, x -&gt; x.state == State.ACTIVE &amp;&amp; !x.atRisk }) { x, _ -&gt; x.copy(atRisk = true) }</ID>
+    <ID>MaxLineLength:Liveness.kt:Reactor$x.state == State.ACTIVE &amp;&amp; !x.inReview &amp;&amp; x.terms.temporal == Temporal.ACHIEVE &amp;&amp; view.now &gt; x.terms.deadline</ID>
+    <ID>MaxLineLength:Liveness.kt:Reactor$}</ID>
+    <ID>MaxLineLength:LivenessTest.kt:LivenessTest$private val work = Terms(debtor = agent.actor, creditor = client.actor, consequent = done.second, deadline = 50, heartbeat = 10)</ID>
+    <ID>MaxLineLength:LivenessTest.kt:LivenessTest$val c = client.agree(Terms(debtor = agent.actor, creditor = client.actor, consequent = safe, temporal = Temporal.MAINTAIN, deadline = 30), agent)</ID>
+    <ID>MaxLineLength:LivenessTest.kt:LivenessTest$val c = client.agree(work.copy(heartbeat = NEVER, creditorDecides = true, review = 20, arbiter = arbiter.actor), agent)</ID>
+    <ID>MaxLineLength:LivenessTest.kt:LivenessTest$val c = client.agree(work.copy(heartbeat = NEVER, creditorDecides = true, review = 5, deemedAccepted = true), agent)</ID>
+    <ID>MaxLineLength:LivenessTest.kt:LivenessTest$val safe = project.proposition("site is safe", query = QueryExpr.AnyOf(listOf(QueryExpr.Const(Truth.UNKNOWN), isSet(flag))))</ID>
+    <ID>MaxLineLength:MarketTest.kt:MarketTest$assertEquals(Clause.VALIDITY, vendors[0].offer(call, Terms(null, vendors[1].actor, inspected), 2).refusal().clause)</ID>
+    <ID>MaxLineLength:Markets.kt:Entry(sequence, t.revision, t.verb, t.actor, chain(previous, sequence, t.revision, t.verb, t.actor).also { previous = it })</ID>
+    <ID>MaxLineLength:Markets.kt:Mode$data</ID>
+    <ID>MaxLineLength:Markets.kt:entry.sequence == index &amp;&amp; entry.digest == chain(previous, index, entry.revision, entry.verb, entry.actor).also { previous = it }</ID>
+    <ID>MaxLineLength:Markets.kt:fun</ID>
+    <ID>MaxLineLength:Markets.kt:private fun chain</ID>
+    <ID>MaxLineLength:Markets.kt:val delivered = Proposition("${contract.work} is discharged", scope, query = QueryExpr.CommitmentState(contract.work, setOf(State.DISCHARGED)))</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$assertEquals(listOf(Disagreement.FALSE_REFUSAL, Disagreement.MISSED_CONFLICT), migration.disagreements.map { it.first })</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$ductPlaced to Proposition("duct D-12 is placed clear of tray T-4", project.scope, query = clear(duct, tray))</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$fun installed</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$migration.shadow(store, migrated.store, ductwork.writes(ceiling, 4, "rev B"), ductwork.writes(duct, 4, Box(0, 1, 10, 3))).admitted()</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$private fun subject</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$trayPlaced to Proposition("tray T-4 is placed clear of duct D-12", project.scope, query = clear(tray, duct))</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$val coordinated = project.proposition("the ceiling is coordinated", query = QueryExpr.Not(equals(ceiling, "\"clash\"")))</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$val d = owner.agree(Terms(mechanical.actor, owner.actor, ductPlaced, lease = setOf(ducts), creditorDecides = true), mechanical)</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$val migrated = Migration(mapOf(trays to setOf(tray), ducts to setOf(duct))).migrate(before, finer, emptyList(), 5, TestRules)</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$val t = owner.agree(Terms(electrical.actor, owner.actor, trayPlaced, lease = setOf(trays), creditorDecides = true), electrical)</ID>
+    <ID>MaxLineLength:MigrationTest.kt:MigrationTest$val wet = migration.shadow(store, migrated.store, plumber.writes(floor, 3, listOf("west")), plumber.writes(west, 3, true))</ID>
+    <ID>MaxLineLength:Model.kt:Proposition$data</ID>
+    <ID>MaxLineLength:Model.kt:Record$data</ID>
+    <ID>MaxLineLength:Model.kt:is Attests -&gt; listOf("evidence" to evidence, "proposition" to proposition, "verifier" to verifier) + about.mapIndexed { i, id -&gt; "about $i" to id }</ID>
+    <ID>MaxLineLength:Model.kt:is Grants</ID>
+    <ID>MaxLineLength:ModelTest.kt:ModelTest$assertEquals(listOf(Independence.SELF, Independence.RELATED, Independence.INDEPENDENT, Independence.MECHANICAL), Independence.entries)</ID>
+    <ID>MaxLineLength:ModelTest.kt:ModelTest$assertEquals(listOf(Kind.SCOPE, Kind.ACTOR, Kind.PROPOSITION, Kind.RECORD, Kind.RESOURCE, Kind.OPERATOR), nodes.map { it.kind })</ID>
+    <ID>MaxLineLength:ModelTest.kt:ModelTest$assertions.forEach { element -&gt; assertEquals(element.roles().size, element.roles().map { it.first }.toSet().size, "$element repeats a role") }</ID>
+    <ID>MaxLineLength:ModelTest.kt:ModelTest$listOf(Family.COMMITS, Family.ATTESTS, Family.DECIDES, Family.GRANTS, Family.CONTRIBUTES, Family.USES, Family.REFINES)</ID>
+    <ID>MaxLineLength:Progress.kt:GraphEta</ID>
+    <ID>MaxLineLength:Progress.kt:percentComplete = if (due.isEmpty()) null else due.count { (_, x) -&gt; x.state == State.DISCHARGED &amp;&amp; (x.closedAt ?: NEVER) &lt;= x.terms.deadline }.toDouble() / due.size</ID>
+    <ID>MaxLineLength:Progress.kt:private</ID>
+    <ID>MaxLineLength:Progress.kt:val before = prerequisites(c, open.getValue(c), parts, open).map(::longest).maxByOrNull { it.first } ?: (0L to emptyList())</ID>
+    <ID>MaxLineLength:Progress.kt:val due = inside.filter { (_, x) -&gt; x.terms.temporal == Temporal.ACHIEVE &amp;&amp; x.terms.deadline &lt;= now &amp;&amp; x.state !in setOf(State.PROPOSED, State.DECLINED) }</ID>
+    <ID>MaxLineLength:Progress.kt:val onTime = inside.filter { (_, x) -&gt; x.state == State.DISCHARGED &amp;&amp; (x.closedAt ?: NEVER) &lt;= x.terms.deadline }.map { it.first }</ID>
+    <ID>MaxLineLength:ProgressTest.kt:ProgressTest$private</ID>
+    <ID>MaxLineLength:ProgressTest.kt:ProgressTest$val (_, walls) = job("walls", 0) { Terms(crew.actor, client.actor, it, antecedent = poured, estimatedMillis = 30) }</ID>
+    <ID>MaxLineLength:ProgressTest.kt:ProgressTest$val dropped = client.agree(Terms(agent.actor, client.actor, project.flag("abandoned").second, deadline = 100), agent, 1)</ID>
+    <ID>MaxLineLength:ProgressTest.kt:ProgressTest$val poured = project.proposition("foundation accepted", query = QueryExpr.CommitmentState(slab, setOf(State.DISCHARGED)))</ID>
+    <ID>MaxLineLength:QueryExpr.kt:QueryExpr.Rule$data</ID>
+    <ID>MaxLineLength:QueryExpr.kt:Rules.Companion$"equals" to SubjectRule { view, subjects, args -&gt; truthOf(subjects.all { view.extent(it) == args.json() }) }</ID>
+    <ID>MaxLineLength:QueryExpr.kt:View$class</ID>
+    <ID>MaxLineLength:QueryExpr.kt:View$if</ID>
+    <ID>MaxLineLength:QueryExpr.kt:View$if (expr.requireFresh &amp;&amp; attestation.about.any { about -&gt; read(about); snapshot.lastWrite(about.predicate) &gt; attestation.atRevision }) continue</ID>
+    <ID>MaxLineLength:QueryExpr.kt:View$is QueryExpr.Rule -&gt; (rules[expr.name] ?: refuse(null, "no rule is named ${expr.name}")).evaluate(this, expr.subjects, expr.args)</ID>
+    <ID>MaxLineLength:QueryExpr.kt:View$val decisions = incident(expr.choice).mapNotNull { id -&gt; (snapshot[id] as? Decides)?.takeIf { it.choice == expr.choice }?.let { id to it } }</ID>
+    <ID>MaxLineLength:QueryExpr.kt:fun</ID>
+    <ID>MaxLineLength:QueryExpr.kt:fun refuse: Nothing</ID>
+    <ID>MaxLineLength:QueryExpr.kt:if (votes.any { (decision, rule) -&gt; decision.stance == Stance.VETO &amp;&amp; rule is DecisionRule.Veto &amp;&amp; decision.decider in rule.holders }) return false</ID>
+    <ID>MaxLineLength:QueryExpr.kt:return</ID>
+    <ID>MaxLineLength:QueryExprTest.kt:QueryExprTest$Attests(WorkId(11), WorkId(4), WorkId(2), Truth.HOLDS, setOf(WorkId(12)), 7, WorkId(3), Independence.RELATED)</ID>
+    <ID>MaxLineLength:QueryExprTest.kt:QueryExprTest$Commits(Terms(WorkId(2), WorkId(1), WorkId(4), minIndependence = Independence.INDEPENDENT, estimatedMillis = 60_000), WorkId(10), WorkId(1), WorkId(3))</ID>
+    <ID>MaxLineLength:QueryExprTest.kt:QueryExprTest$Grants(WorkId(1), WorkId(2), setOf(Right.WRITE), WorkId(3), budgets = listOf(Budget(WorkId(9), 5)), rule = DecisionRule.Quorum(setOf(WorkId(1)), 1))</ID>
+    <ID>MaxLineLength:QueryExprTest.kt:QueryExprTest$Patch("add", mapOf(p to Proposition("p", project.scope, query = QueryExpr.Holds(q)), q to Proposition("q", project.scope, query = QueryExpr.Holds(p))))</ID>
+    <ID>MaxLineLength:QueryExprTest.kt:QueryExprTest$Subject(Kind.STATE, "tray", Construction, "Element", Box(0, 0, 1, 1).json(), WorkId(3), address = "file:tray.ifc")</ID>
+    <ID>MaxLineLength:QueryExprTest.kt:QueryExprTest$assertTrue("\"type\":\"quorum\"" in WorkGraphJson.encodeToString(Write.serializer(), Write(WorkId(0), elements.first())))</ID>
+    <ID>MaxLineLength:QueryExprTest.kt:QueryExprTest$val both = project.proposition("a and b", query = QueryExpr.All(listOf(QueryExpr.Holds(aSet), QueryExpr.Holds(bSet))))</ID>
+    <ID>MaxLineLength:QueryExprTest.kt:QueryExprTest$val c = owner.agree(Terms(crew.actor, owner.actor, project.flag("vendor A onboarded").second, antecedent = approved), crew)</ID>
+    <ID>MaxLineLength:QueryTest.kt:QueryTest$assertEquals(10, project.snapshot.all&lt;Commits&gt;().count { it.second.debtor == cheat.actor &amp;&amp; it.second.state == State.DISCHARGED })</ID>
+    <ID>MaxLineLength:QueryTest.kt:QueryTest$owner.agree(Terms(debtor.actor, owner.actor, clearOf(element, other), lease = setOf(element), creditorDecides = true), debtor)</ID>
+    <ID>MaxLineLength:QueryTest.kt:QueryTest$owner.agree(Terms(trades.actor, owner.actor, project.flag("trade $i fitted out").second, antecedent = accepted, deadline = 20), trades)</ID>
+    <ID>MaxLineLength:QueryTest.kt:QueryTest$private fun contributes</ID>
+    <ID>MaxLineLength:QueryTest.kt:QueryTest$return members.map { project.graph.party(it, project.engine.grant(it, setOf(Right.DECIDE), project.scope, 0, rule = decided).admitted()) }</ID>
+    <ID>MaxLineLength:QueryTest.kt:QueryTest$val accepted = project.proposition("level 4 slab is accepted", query = QueryExpr.CommitmentState(slab, setOf(State.DISCHARGED)))</ID>
+    <ID>MaxLineLength:QueryTest.kt:QueryTest$val members = List(size) { project.engine.add(Actor("member $it", ActorRole.PERSON, project.scope), 0).admitted() }</ID>
+    <ID>MaxLineLength:QueryTest.kt:QueryTest$val signage = owner.agree(Terms(crew.actor, owner.actor, project.flag("signage installed").second, deadline = 100, heartbeat = 5), crew)</ID>
+    <ID>MaxLineLength:Retirement.kt:(referencesTo(target) + target).filter { evidence in (this[it] as? Proposition)?.query?.evidenceTargets().orEmpty() }</ID>
+    <ID>MaxLineLength:Retirement.kt:addAll(listOfNotNull(terms.debtor, terms.creditor, terms.consequent, terms.antecedent, terms.acceptance, terms.arbiter, terms.standingAward))</ID>
+    <ID>MaxLineLength:Retirement.kt:listOfNotNull(element.parent, element.respondsTo, element.terms.arbiter, element.terms.standingAward).forEach { add(it) }</ID>
+    <ID>MaxLineLength:RetirementTest.kt:RetirementTest$Patch("stale", mapOf(graph.store.allocate() to Proposition("old source", scope, query = QueryExpr.Holds(actor))))</ID>
+    <ID>MaxLineLength:RetirementTest.kt:RetirementTest$assertEquals(Clause.AUTHORITY, assertIs&lt;Outcome.Refused&gt;(graph.party(actor, grant).retire(closed.region, 5)).witness.clause)</ID>
+    <ID>MaxLineLength:RetirementTest.kt:RetirementTest$val result = engine.add(Proposition("ready for review", scope, query = QueryExpr.Const(Truth.UNKNOWN)), 0).admitted()</ID>
+    <ID>MaxLineLength:RetirementTest.kt:RetirementTest$val result = graph.engine.add(Proposition("completed", scope, query = QueryExpr.Const(Truth.UNKNOWN)), 6).admitted()</ID>
+    <ID>MaxLineLength:Snapshot.kt:.</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$entry.observed.associate { it.commitment to it.predicates.toSet() }</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$for ((id, merge) in patch.merges) updates[id] = merge(updates[id] ?: get(id) ?: refuse(id, "nothing to merge into"))</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$for ((id, new) in updates) if (new is Commits &amp;&amp; new.holdsLease) for (p in new.terms.lease) leaseUpdates[p.slot] = id</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$for (end in oldEnds - newEnds) incidenceUpdates.getOrPut(end.slot) { incident(end).toMutableList() }.remove(id)</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$fun elements: Sequence&lt;Pair&lt;WorkId, Element&gt;&gt;</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$if (id !in retired &amp;&amp; ((updates[id] ?: get(id)) as? Commits)?.state == State.ACTIVE) activeUpdates[id.slot] = transition.at</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$if (new is Grants &amp;&amp; new.revoked &amp;&amp; (old as? Grants)?.revoked != true) revokedUpdates[id.slot] = transition.at</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$val</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$val newRegion = if (new != null &amp;&amp; new.state in LIVE) new.terms.lease.mapTo(HashSet()) { it.predicate } + newObserved else emptySet()</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$val oldRegion = if (old != null &amp;&amp; old.state in LIVE) old.terms.lease.mapTo(HashSet()) { it.predicate } + observedBy(id) else emptySet()</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot$val removedPredicates = retired.flatMap { listOf(it.predicate.index, it.dependents.index) }.associateWith { null }</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot.Companion$Column&lt;Transition&gt;().with(image.history.takeLast(HistoryLimit).associateBy { historyIndex(it.revision) })</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot.Companion$if (element is Grants &amp;&amp; element.revoked) history[written[id.predicate.index]]?.at?.let { Cell(id.slot, it) } else null</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot.Companion$image.highWater ?: maxOf(image.elements.maxOfOrNull { it.id.slot } ?: 0, image.keys.maxOfOrNull { it.index } ?: 0)</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot.Companion$last[id.slot]?.takeIf { element is Commits &amp;&amp; element.state == State.ACTIVE }?.let { Cell(id.slot, it) }</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot.Companion$private fun &lt;T : Any&gt; Column&lt;T&gt;.cells: List&lt;Cell&lt;T&gt;&gt;</ID>
+    <ID>MaxLineLength:Snapshot.kt:Snapshot.Companion$private fun &lt;T : Any&gt; column: Column&lt;T&gt;</ID>
+    <ID>MaxLineLength:StandingPlanTermsTest.kt:StandingPlanTermsTest$project.engine.write(id, 0) { (it as Proposition).copy(query = QueryExpr.Attested(id, Independence.SELF)) }.admitted()</ID>
+    <ID>MaxLineLength:Status.kt:.</ID>
+    <ID>MaxLineLength:Status.kt:Attention</ID>
+    <ID>MaxLineLength:Status.kt:Attention(root, decider, why, costOfDelay(weight, dependents.size, effective[root] ?: now, now, minimumSlack), dependents)</ID>
+    <ID>MaxLineLength:Status.kt:Obligation(id, c.debtor, c.creditor, c.terms.consequent, c.terms.temporal, c.terms.deadline, c.state, c.inReview, c.atRisk)</ID>
+    <ID>MaxLineLength:Status.kt:OutcomeStatus</ID>
+    <ID>MaxLineLength:Status.kt:c.inReview -&gt; Triple(id, c.terms.arbiter.takeIf { now &gt; reviewEnds } ?: c.creditor, "awaits acceptance") to reviewEnds</ID>
+    <ID>MaxLineLength:Status.kt:c.state == State.CONDITIONAL &amp;&amp; now &gt; c.terms.deadline -&gt; Triple(id, c.creditor, "overdue while blocked") to c.terms.deadline</ID>
+    <ID>MaxLineLength:Status.kt:current = observedBy(current).map { it.id }.firstOrNull { (get(it) as? Commits)?.state.let { s -&gt; s != null &amp;&amp; s != State.DISCHARGED } } ?: return current</ID>
+    <ID>MaxLineLength:Status.kt:frontier</ID>
+    <ID>MaxLineLength:Status.kt:fun</ID>
+    <ID>MaxLineLength:Status.kt:guardsOf(c.predicate).filterTo(HashSet()) { (get(it) as? Commits)?.state == State.CONDITIONAL &amp;&amp; c.predicate in observedBy(it) }</ID>
+    <ID>MaxLineLength:Status.kt:internal fun Snapshot.parts: Map&lt;WorkId, List&lt;WorkId&gt;&gt;</ID>
+    <ID>MaxLineLength:Status.kt:it.debtor == actor &amp;&amp; it.creditor != actor &amp;&amp; it.creditor in trusted &amp;&amp; it.state in setOf(State.DISCHARGED, State.VIOLATED)</ID>
+    <ID>MaxLineLength:Status.kt:outcome.weight * (1 + dependents.count { d -&gt; (get(d) as? Commits)?.terms?.consequent?.let { it in covered } == true })</ID>
+    <ID>MaxLineLength:Status.kt:transitions().filter { it.verb in setOf("amend", "release", "cancel", "decide", "violate", "miss", "escalate") }.toList()</ID>
+    <ID>MaxLineLength:Status.kt:val states = all&lt;Commits&gt;().filter { it.second.terms.consequent in covered }.groupingBy { it.second.state }.eachCount()</ID>
+    <ID>MaxLineLength:Status.kt:y.terms.lease.any { it.predicate in observedBy(a) } -&gt; found += if (a.slot &lt; b.slot) Coupling.CoDesign(a, b) else Coupling.CoDesign(b, a)</ID>
+    <ID>MaxLineLength:Store.kt:Guarded</ID>
+    <ID>MaxLineLength:Store.kt:Store$delegated != null &amp;&amp; delegated.state == State.ACTIVE &amp;&amp; id in delegated.terms.lease &amp;&amp; view.actsFor(sub.actor, delegated.debtor)</ID>
+    <ID>MaxLineLength:Store.kt:Store$for ((_, expr) in element.terms.conditions()) reads.addAll(candidate.evaluate(expr, sub.now, rules = rules).reads)</ID>
+    <ID>MaxLineLength:Store.kt:Store$fun evaluate</ID>
+    <ID>MaxLineLength:Store.kt:Store$fun refused</ID>
+    <ID>MaxLineLength:Store.kt:Store$grant.condition?.let { if (at.evaluate(it, sub.now, budget, rules).truth != Truth.HOLDS) return refused("the credential behind ${sub.grant} does not hold", it) }</ID>
+    <ID>MaxLineLength:Store.kt:Store$guarded.observed.map { (commitment, predicates) -&gt; Observed(commitment, predicates.sortedBy { it.index }) }</ID>
+    <ID>MaxLineLength:Store.kt:Store$if (!allowed) return Witness(Clause.LEASE, id, holder, c.debtor, c.creditor, "$id is leased to ${c.debtor} under $holder")</ID>
+    <ID>MaxLineLength:Store.kt:Store$if (!patch.allowsVerbal(id) &amp;&amp; (element.verbal || old.verbal)) refuse(id, "$id is ${(old ?: element).family} and changes only through its verbs")</ID>
+    <ID>MaxLineLength:Store.kt:Store$if (!withinWithPatch(element.scope, grant.over, writes, at)) return refused("$id lies outside ${grant.over}", id)</ID>
+    <ID>MaxLineLength:Store.kt:Store$if ((element is Subject || element is Structural || element is TransitionEdge) &amp;&amp; Right.WRITE !in grant.rights) return refused("${sub.grant} cannot write the subject", id)</ID>
+    <ID>MaxLineLength:Store.kt:Store$if ((old is Attests || old is Decides || old is Record) &amp;&amp; old != element) refuse(id, "$id is evidence or a decision and is never rewritten")</ID>
+    <ID>MaxLineLength:Store.kt:Store$if (at.available(resource, uses.minOf { it.from }, uses.maxOf { it.until }, sub.now) &lt; wanted) return refused("$resource lacks $wanted free units", resource)</ID>
+    <ID>MaxLineLength:Store.kt:Store$if (at.spent(sub.grant, resource) + wanted &gt; (grant.budget[resource] ?: 0L)) return refused("${sub.grant} has no budget left on $resource", resource)</ID>
+    <ID>MaxLineLength:Store.kt:Store$if (existing != null &amp;&amp; !at.within(existing.scope, grant.over)) return refused("$id lies outside ${grant.over}", id)</ID>
+    <ID>MaxLineLength:Store.kt:Store$if (outcome !is Outcome.Refused || outcome.witness.clause != Clause.FRESHNESS) return outcome.recordRefusal()</ID>
+    <ID>MaxLineLength:Store.kt:Store$if (removed != null) throw Refusal(Witness(Clause.FRESHNESS, removed, reason = "$removed has been retired"))</ID>
+    <ID>MaxLineLength:Store.kt:Store$private</ID>
+    <ID>MaxLineLength:Store.kt:Store$return Witness(Clause.LEASE, predicate, other, holder?.debtor, holder?.creditor, "$predicate is already leased under $other")</ID>
+    <ID>MaxLineLength:Store.kt:Store$return formed?.let { Witness(Clause.FRESHNESS, commitment = it, reason = "$it began guarding this region after revision ${base.revision}") }</ID>
+    <ID>MaxLineLength:Store.kt:Store$throw Refusal(Witness(Clause.AUTHORITY, id, holder = element.source, reason = "${sub.actor} cannot record for ${element.source}"))</ID>
+    <ID>MaxLineLength:Store.kt:Store$throw Refusal(Witness(Clause.GUARD, condition, id, c.debtor, c.creditor, "$id needs asynchronous verification"))</ID>
+    <ID>MaxLineLength:Store.kt:Store$throw Refusal(Witness(Clause.GUARD, predicate?.id, id, c.debtor, c.creditor, "the change breaks $condition of $id"))</ID>
+    <ID>MaxLineLength:Store.kt:Store$throw Refusal(Witness(Clause.VALIDITY, after.reads.predicates().firstOrNull { it.id in patch.footprint }?.id, reason = "check ${check.name} fails"))</ID>
+    <ID>MaxLineLength:Store.kt:Store$throw Refusal(if (witness.clause == Clause.VALIDITY) witness else witness.copy(clause = Clause.VALIDITY))</ID>
+    <ID>MaxLineLength:Store.kt:Store$val</ID>
+    <ID>MaxLineLength:Store.kt:Store$val candidate = base.apply(updates, transition(base, patch, sub), emptyMap(), null, patch.retired, patch.renewed, touched)</ID>
+    <ID>MaxLineLength:Store.kt:Store$val declares = if (before == null) false else before.factors != element.factors || before.checker != element.checker</ID>
+    <ID>MaxLineLength:Store.kt:Store$val demand = patch.writes.filter { (id, element) -&gt; element is Uses &amp;&amp; at[id] == null }.values.filterIsInstance&lt;Uses&gt;()</ID>
+    <ID>MaxLineLength:Store.kt:Store$val grant = at[sub.grant] as? Grants ?: return Witness(Clause.AUTHORITY, sub.grant, reason = "${sub.grant} is not a grant")</ID>
+    <ID>MaxLineLength:Store.kt:Store$val next = HeadState(state.snapshot, holder = state.holder, queue = state.queue.filter { it.id != ticket.id })</ID>
+    <ID>MaxLineLength:Store.kt:Store$val next = current.apply(writes, transition, guarded.observed, sub.key, patch.retired, patch.renewed, touched)</ID>
+    <ID>MaxLineLength:Store.kt:Store$val outcome = if (attempts &gt;= irrevocableAfter) admitIrrevocable(submission) else admit(submission, publish = true)</ID>
+    <ID>MaxLineLength:Store.kt:Store$val staged = entries.map { entry -&gt; entry.copy(transition = entry.transition.copy(publication = journal.publication)) }</ID>
+    <ID>MaxLineLength:Store.kt:Store$waiting.exchange(emptyList()).map { submit(Submission(it.actor, it.grant, it.now, it.change, it.key, budget = budget)) }</ID>
+    <ID>MaxLineLength:Store.kt:Store.Companion$check(entry.revision == snapshot.sequence + 1) { "the journal skips from transition ${snapshot.sequence} to ${entry.revision}" }</ID>
+    <ID>MaxLineLength:StoreTest.kt:StoreTest$val order = if (firstLeft) listOf(change(left, 10), change(right, 20)) else listOf(change(right, 20), change(left, 10))</ID>
+    <ID>MaxLineLength:SubjectSpaceTest.kt:SubjectSpaceTest$Subject(Kind.STATE, address.toString(), subjects.vocabulary, subjects.level(address), subjects.extent(address), project.scope, address = address.toString())</ID>
+    <ID>MaxLineLength:SubjectSpaceTest.kt:SubjectSpaceTest$assertEquals(setOf(index.address(first), index.address(second), index.file("a.kt")), index.region("a.kt", 7..10))</ID>
+    <ID>MaxLineLength:SubjectSpaceTest.kt:SubjectSpaceTest$assertEquals(setOf(index.address(left), index.address(right), index.address(aliases)), index.region("a.kt", 6..6))</ID>
+    <ID>MaxLineLength:SubjectSpaceTest.kt:SubjectSpaceTest$assertEquals(setOf(index.address(outer), index.address(member), index.address(second)), index.region("a.kt", 1..19))</ID>
+    <ID>MaxLineLength:SubjectSpaceTest.kt:SubjectSpaceTest$val lease = owner.agree(Terms(holder.actor, owner.actor, goal, lease = setOf(file), temporal = Temporal.MAINTAIN), holder)</ID>
+    <ID>MaxLineLength:SubjectSpaceTest.kt:SubjectSpaceTest$val write = Submission(writer.actor, writer.grant, 3, { view -&gt; Patch("write", mapOf(id to view.get&lt;Subject&gt;(id).with("changed"))) })</ID>
+    <ID>MaxLineLength:Subjects.kt:DeclarationSubjects$val matched = declarations.filter { span -&gt; lines == null || (span.firstLine &lt;= lines.last &amp;&amp; span.lastLine &gt;= lines.first) }</ID>
+    <ID>MaxLineLength:Subjects.kt:Migration$authoritative is Outcome.Admitted &amp;&amp; trial is Outcome.Refused -&gt; disagreements += Disagreement.MISSED_CONFLICT to trial.witness</ID>
+    <ID>MaxLineLength:Subjects.kt:Migration$authoritative is Outcome.Refused &amp;&amp; trial is Outcome.Admitted -&gt; disagreements += Disagreement.FALSE_REFUSAL to authoritative.witness</ID>
+    <ID>MaxLineLength:Subjects.kt:Migration$c.terms.conditions().flatMapTo(HashSet()) { (_, expr) -&gt; moved.evaluate(expr, now, rules = rules).reads.toSet() }</ID>
+    <ID>MaxLineLength:Subjects.kt:Migration$fun</ID>
+    <ID>MaxLineLength:Subjects.kt:Migration$val indexed = moved.next(Patch("recompute regions", live), moved.revision + 1, Store.ENGINE, now, observed).inherit(from)</ID>
+    <ID>MaxLineLength:Subjects.kt:SubjectSpace</ID>
+    <ID>MaxLineLength:Subjects.kt:SubjectSpaces$fun adapter: SubjectSpaceAdapter</ID>
+    <ID>MaxLineLength:Subjects.kt:SubjectSpaces$return other to (admitted?.let(Outcome::Admitted) ?: Outcome.Refused(Witness(Clause.FRESHNESS, other, reason = "$other is being created")))</ID>
+    <ID>MaxLineLength:Subjects.kt:SubjectSpaces$val subject = Subject(adapter.kind(address), key.second, adapter.vocabulary, adapter.level(address), adapter.extent(address), scope, Modality.OBSERVED, key.second)</ID>
+    <ID>MaxLineLength:Subjects.kt:val (id, proposed) = propose(Terms(debtor = actor, creditor = actor, consequent = proposition, temporal = Temporal.MAINTAIN), now)</ID>
+    <ID>MaxLineLength:Transaction.kt:TxScope$fun</ID>
+    <ID>MaxLineLength:TransactionTest.kt:TransactionTest$val c = owner.propose(Terms(debtor = owner.actor, creditor = owner.actor, consequent = prop, temporal = Temporal.MAINTAIN), 1).admitted()</ID>
+    <ID>MaxLineLength:TransactionTest.kt:TransactionTest$val prop = project.proposition("target stays below 20", query = QueryExpr.Rule("below", listOf(target), mapOf("value" to "20")))</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$Patch("release", mapOf(c to call.close(State.RELEASED, now, reason)), commitment = c, exempt = setOf(c)).asVerb()</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$achieve &amp;&amp; x.terms.creditorDecides &amp;&amp; timely &amp;&amp; !x.inReview -&gt; x.copy(inReview = true, reviewSince = now, atRisk = false)</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$attestation to Attests(record, proposition, actor, verdict, about, view.snapshot.sequence, target.scope, level)</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$fun</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$fun escalate</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$fun merge</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$fun observe</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$fun propose</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$fun submit: Outcome</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if (!view.actsFor(actor, x.debtor) &amp;&amp; !view.actsFor(actor, x.creditor)) refuse(c, "only a party reserves for $c")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if ((call.state !in OPEN &amp;&amp; call.state != State.VIOLATED) || !standingEditor(view, call)) refuse(c, "only open work under standing terms may be released")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if (actor != Store.ENGINE || !review.inReview) refuse(choice, "only the engine assigns authority for an open review")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if (actor != owed.debtor || owed.state !in LIVE || owed.inReview) refuse(c, "only the working debtor can renew $c")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if (other.respondsTo == call &amp;&amp; other.state == State.PROPOSED) writes[offer] = other.close(State.DECLINED, now, "another offer was selected")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if (prior.state in OPEN || !standingEditor(view, prior)) refuse(c, "only a closed commitment under standing terms may be reposted")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if (view.accepted(x.terms) != Truth.HOLDS) refuse(x.terms.acceptanceQuery, "the acceptance query of $c does not hold")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if (x.state != State.ACTIVE &amp;&amp; !(standing &amp;&amp; x.state == State.CONDITIONAL)) refuse(c, "only an active commitment takes reports")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if (x.state !in LIVE || !x.inReview || !standingEditor(view, x)) refuse(c, "only work under standing review may be withdrawn")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$if (x.state !in setOf(State.CONDITIONAL, State.ACTIVE, State.VIOLATED)) refuse(c, "$c cannot be amended while ${x.state}")</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$internal</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$private</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$return Patch("cancel", mapOf(c to x.close(State.CANCELLED, now, notice)), commitment = c, exempt = setOf(c)).asVerb()</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$return Patch("commit", mapOf(c to x.copy(authority = grant, state = if (ready) State.ACTIVE else State.CONDITIONAL)), commitment = c).asVerb()</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$return Patch("decide", writes, commitment = choice.takeIf { view.snapshot[it] is Commits }, cites = considered).asVerb()</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$return Patch("propose", mapOf(id to Commits(terms, grant, actor, authority.over, respondsTo = respondsTo)), commitment = id).asVerb()</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$return Patch("release", mapOf(c to x.close(if (unbroken) State.DISCHARGED else State.RELEASED, now)), commitment = c, exempt = setOf(c)).asVerb()</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$return Patch("reserve", mapOf(id to Uses(c, resource, amount, from, until, grant, x.scope)), commitment = c).asVerb()</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$val (_, outcome) = creating(now) { record, view -&gt; buildAttest(view, proposition, record, attestation, content, verdict, now, about) }</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$val (_, outcome) = creating(now) { record, view -&gt; buildReport(view, c, record, attestation, content, now, about, confirmsDelivery) }</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$val agreed = x.copy(terms = terms, pending = null, state = state, atRisk = false, escalation = null, closedAt = null)</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$val reviewGrant = x.inReview &amp;&amp; authority.review == c &amp;&amp; authority.grantor == Store.ENGINE &amp;&amp; Right.DECIDE in authority.rights</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$val reviewing = x.state == State.ACTIVE &amp;&amp; (x.inReview || x.terms.creditorDecides) &amp;&amp; (creditor || arbiter || reviewGrant)</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$val writes = mutableMapOf&lt;WorkId, Element&gt;(id to Decides(actor, choice, grant, stance, considered, party, supersedes, authority.over))</ID>
+    <ID>MaxLineLength:Verbs.kt:Party$x.state == State.PROPOSED &amp;&amp; stance == Stance.REJECT &amp;&amp; creditor -&gt; mapOf(c to x.close(State.DECLINED, now, "rejected by the creditor"))</ID>
+    <ID>MaximumLineLength:ActingForTest.kt:ActingForTest$)</ID>
+    <ID>MaximumLineLength:AdmissionTest.kt:AdmissionTest$)</ID>
+    <ID>MaximumLineLength:AdmissionTest.kt:AdmissionTest$,</ID>
+    <ID>MaximumLineLength:AdmissionTest.kt:AdmissionTest.Void$,</ID>
+    <ID>MaximumLineLength:Columns.kt:Column$)</ID>
+    <ID>MaximumLineLength:CommitmentTest.kt:CommitmentTest$)</ID>
+    <ID>MaximumLineLength:ConcurrencyTest.kt:ConcurrencyTest$)</ID>
+    <ID>MaximumLineLength:ConcurrencyTest.kt:ConcurrencyTest${</ID>
+    <ID>MaximumLineLength:ConcurrencyTest.kt:ConcurrencyTest$}</ID>
+    <ID>MaximumLineLength:Evidence.kt:RELATED</ID>
+    <ID>MaximumLineLength:Evidence.kt:actor</ID>
+    <ID>MaximumLineLength:EvidenceTest.kt:EvidenceTest$)</ID>
+    <ID>MaximumLineLength:InternalV3Api.kt:InternalV3Api$)</ID>
+    <ID>MaximumLineLength:Journal.kt:Ordered${</ID>
+    <ID>MaximumLineLength:JournalTest.kt:JournalTest$)</ID>
+    <ID>MaximumLineLength:Liveness.kt:Reactor$)</ID>
+    <ID>MaximumLineLength:Liveness.kt:Reactor$,</ID>
+    <ID>MaximumLineLength:Liveness.kt:Reactor$-&gt;</ID>
+    <ID>MaximumLineLength:Liveness.kt:Reactor$deadline</ID>
+    <ID>MaximumLineLength:Liveness.kt:Reactor$}</ID>
+    <ID>MaximumLineLength:LivenessTest.kt:LivenessTest$)</ID>
+    <ID>MaximumLineLength:MarketTest.kt:MarketTest$)</ID>
+    <ID>MaximumLineLength:Markets.kt:)</ID>
+    <ID>MaximumLineLength:Markets.kt:Mode${</ID>
+    <ID>MaximumLineLength:Markets.kt:{</ID>
+    <ID>MaximumLineLength:Markets.kt:}</ID>
+    <ID>MaximumLineLength:MigrationTest.kt:MigrationTest$)</ID>
+    <ID>MaximumLineLength:MigrationTest.kt:MigrationTest$,</ID>
+    <ID>MaximumLineLength:Model.kt:+</ID>
+    <ID>MaximumLineLength:Model.kt:Proposition$Element</ID>
+    <ID>MaximumLineLength:Model.kt:Record$Element</ID>
+    <ID>MaximumLineLength:Model.kt:}</ID>
+    <ID>MaximumLineLength:ModelTest.kt:ModelTest$)</ID>
+    <ID>MaximumLineLength:ModelTest.kt:ModelTest$,</ID>
+    <ID>MaximumLineLength:ModelTest.kt:ModelTest$}</ID>
+    <ID>MaximumLineLength:Progress.kt:)</ID>
+    <ID>MaximumLineLength:Progress.kt:,</ID>
+    <ID>MaximumLineLength:Progress.kt:GraphEta$)</ID>
+    <ID>MaximumLineLength:Progress.kt:{</ID>
+    <ID>MaximumLineLength:Progress.kt:}</ID>
+    <ID>MaximumLineLength:ProgressTest.kt:ProgressTest$)</ID>
+    <ID>MaximumLineLength:ProgressTest.kt:ProgressTest${</ID>
+    <ID>MaximumLineLength:ProgressTest.kt:ProgressTest$}</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:)</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:-&gt;</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:=</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:QueryExpr.Rule$QueryExpr</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:Rules.Companion$,</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:View$)</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:View$continue</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:View${</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:View$}</ID>
+    <ID>MaximumLineLength:QueryExpr.kt:false</ID>
+    <ID>MaximumLineLength:QueryExprTest.kt:QueryExprTest$)</ID>
+    <ID>MaximumLineLength:QueryExprTest.kt:QueryExprTest$,</ID>
+    <ID>MaximumLineLength:QueryTest.kt:QueryTest$)</ID>
+    <ID>MaximumLineLength:QueryTest.kt:QueryTest$}</ID>
+    <ID>MaximumLineLength:Retirement.kt:)</ID>
+    <ID>MaximumLineLength:Retirement.kt:}</ID>
+    <ID>MaximumLineLength:RetirementTest.kt:RetirementTest$)</ID>
+    <ID>MaximumLineLength:Snapshot.kt:Snapshot$)</ID>
+    <ID>MaximumLineLength:Snapshot.kt:Snapshot$-&gt;</ID>
+    <ID>MaximumLineLength:Snapshot.kt:Snapshot$at</ID>
+    <ID>MaximumLineLength:Snapshot.kt:Snapshot$id</ID>
+    <ID>MaximumLineLength:Snapshot.kt:Snapshot$}</ID>
+    <ID>MaximumLineLength:Snapshot.kt:Snapshot.Companion$)</ID>
+    <ID>MaximumLineLength:Snapshot.kt:Snapshot.Companion$,</ID>
+    <ID>MaximumLineLength:Snapshot.kt:Snapshot.Companion$null</ID>
+    <ID>MaximumLineLength:Snapshot.kt:Snapshot.Companion$}</ID>
+    <ID>MaximumLineLength:Snapshot.kt:}</ID>
+    <ID>MaximumLineLength:StandingPlanTermsTest.kt:StandingPlanTermsTest$)</ID>
+    <ID>MaximumLineLength:Status.kt:)</ID>
+    <ID>MaximumLineLength:Status.kt:-&gt;</ID>
+    <ID>MaximumLineLength:Status.kt:=</ID>
+    <ID>MaximumLineLength:Status.kt:Attention$)</ID>
+    <ID>MaximumLineLength:Status.kt:OutcomeStatus$)</ID>
+    <ID>MaximumLineLength:Status.kt:current</ID>
+    <ID>MaximumLineLength:Status.kt:deadline</ID>
+    <ID>MaximumLineLength:Status.kt:reviewEnds</ID>
+    <ID>MaximumLineLength:Status.kt:}</ID>
+    <ID>MaximumLineLength:Store.kt:Guarded$)</ID>
+    <ID>MaximumLineLength:Store.kt:Store$)</ID>
+    <ID>MaximumLineLength:Store.kt:Store$,</ID>
+    <ID>MaximumLineLength:Store.kt:Store$checker</ID>
+    <ID>MaximumLineLength:Store.kt:Store${</ID>
+    <ID>MaximumLineLength:Store.kt:Store$}</ID>
+    <ID>MaximumLineLength:Store.kt:Store.Companion$}</ID>
+    <ID>MaximumLineLength:StoreTest.kt:StoreTest$)</ID>
+    <ID>MaximumLineLength:SubjectSpaceTest.kt:SubjectSpaceTest$)</ID>
+    <ID>MaximumLineLength:Subjects.kt:)</ID>
+    <ID>MaximumLineLength:Subjects.kt:DeclarationSubjects$}</ID>
+    <ID>MaximumLineLength:Subjects.kt:Migration$)</ID>
+    <ID>MaximumLineLength:Subjects.kt:Migration$witness</ID>
+    <ID>MaximumLineLength:Subjects.kt:Migration${</ID>
+    <ID>MaximumLineLength:Subjects.kt:Migration$}</ID>
+    <ID>MaximumLineLength:Subjects.kt:SubjectSpace$)</ID>
+    <ID>MaximumLineLength:Subjects.kt:SubjectSpaces$)</ID>
+    <ID>MaximumLineLength:Transaction.kt:TxScope$-&gt;</ID>
+    <ID>MaximumLineLength:TransactionTest.kt:TransactionTest$)</ID>
+    <ID>MaximumLineLength:Verbs.kt:Party$)</ID>
+    <ID>MaximumLineLength:Verbs.kt:Party$,</ID>
+    <ID>MaximumLineLength:Verbs.kt:Party$-&gt;</ID>
+    <ID>MaximumLineLength:Verbs.kt:Party$rights</ID>
+    <ID>MaximumLineLength:Verbs.kt:Party${</ID>
+    <ID>MaximumLineLength:Verbs.kt:Party$}</ID>
+    <ID>MixedConditionOperators:Retirement.kt:element.expiry &lt;= cutoff &amp;&amp; element.expiry != NEVER</ID>
+    <ID>MixedConditionOperators:Retirement.kt:element.revoked &amp;&amp; revokedAt(id)?.let { it &lt;= cutoff } == true</ID>
+    <ID>MixedConditionOperators:Snapshot.kt:Snapshot$base[predicate.id] != null &amp;&amp; this[predicate.id] == null</ID>
+    <ID>MultiLineIfElse:Liveness.kt:Reactor$consider(terms.deadline)</ID>
+    <ID>MultiLineIfElse:Store.kt:Store$return refused("${sub.grant} decides only the review of $choice")</ID>
+    <ID>MultiLineIfElse:Subjects.kt:DeclarationSubjects$true</ID>
+    <ID>MultiLineIfElse:Verbs.kt:Party$refuse(c, "only the debtor or a delegate reports")</ID>
+    <ID>MultiStatementLine:QueryExpr.kt:View$;</ID>
+    <ID>MultilineLoop:QueryExpr.kt:View$when (evaluate(item)) { Truth.FAILS -&gt; return Truth.FAILS Truth.UNKNOWN -&gt; unknown = true Truth.HOLDS -&gt; Unit }</ID>
+    <ID>MultilineLoop:QueryExpr.kt:View$when (evaluate(item)) { Truth.HOLDS -&gt; return Truth.HOLDS Truth.UNKNOWN -&gt; unknown = true Truth.FAILS -&gt; Unit }</ID>
+    <ID>MultilineLoop:Snapshot.kt:Snapshot$if (end.retires) { referenceUpdates.getOrPut(end.slot) { referencesTo(end).toMutableSet() }.add(id) }</ID>
+    <ID>MultilineLoop:Snapshot.kt:Snapshot$if (end.retires) { referenceUpdates.getOrPut(end.slot) { referencesTo(end).toMutableSet() }.remove(id) }</ID>
+    <ID>MultilineLoop:Snapshot.kt:Snapshot.Companion$for (target in element.references()) { if (target != id &amp;&amp; target.retires) references.getOrPut(target.slot, ::LinkedHashSet).add(id) }</ID>
+    <ID>MultilineLoop:Status.kt:for (b in guardsOf(leased.predicate)) { if (b == a || leased.predicate !in observedBy(b)) continue val y = get(b) as? Commits ?: continue when { y.terms.lease.any { it.predicate in observedBy(a) } -&gt; found += if (a.slot &lt; b.slot) Coupling.CoDesign(a, b) else Coupling.CoDesign(b, a) b.predicate !in observedBy(a) -&gt; found += Coupling.Dependency(a, b) } }</ID>
+    <ID>NestedBlockDepth:Status.kt:fun Snapshot.couplings: List&lt;Coupling&gt;</ID>
+    <ID>NestedBlockDepth:Store.kt:Store$private fun guard: Guarded</ID>
+    <ID>NestedBlockDepth:Transaction.kt:suspend fun &lt;T&gt; Party.transactAwaiting: Pair&lt;T?, Outcome&gt;</ID>
+    <ID>PropertyName:Snapshot.kt:Snapshot.Companion$private const val HistoryLimit = 4096</ID>
+    <ID>PropertyWrapping:AdmissionTest.kt:AdmissionTest$val submission = Submission(owner.actor, owner.grant, 1, { Patch("add", mapOf(key to Record("d", owner.actor, 1, "once", project.scope))) }, key)</ID>
+    <ID>PropertyWrapping:EvidenceTest.kt:EvidenceTest$val forged = Attests(shipped, shipped, ci.actor, Truth.HOLDS, emptySet(), project.snapshot.revision, project.scope, Independence.MECHANICAL)</ID>
+    <ID>PropertyWrapping:Liveness.kt:Reactor$private val lapsed = Reaction("lapse", { _, x -&gt; x.state == State.ACTIVE &amp;&amp; !x.atRisk }) { x, _ -&gt; x.copy(atRisk = true) }</ID>
+    <ID>PropertyWrapping:LivenessTest.kt:LivenessTest$private val work = Terms(debtor = agent.actor, creditor = client.actor, consequent = done.second, deadline = 50, heartbeat = 10)</ID>
+    <ID>PropertyWrapping:Markets.kt:val delivered = Proposition("${contract.work} is discharged", scope, query = QueryExpr.CommitmentState(contract.work, setOf(State.DISCHARGED)))</ID>
+    <ID>PropertyWrapping:QueryTest.kt:QueryTest$val members = List(size) { project.engine.add(Actor("member $it", ActorRole.PERSON, project.scope), 0).admitted() }</ID>
+    <ID>PropertyWrapping:Store.kt:Store$val next = HeadState(state.snapshot, holder = state.holder, queue = state.queue.filter { it.id != ticket.id })</ID>
+    <ID>PropertyWrapping:SubjectSpaceTest.kt:SubjectSpaceTest$val write = Submission(writer.actor, writer.grant, 3, { view -&gt; Patch("write", mapOf(id to view.get&lt;Subject&gt;(id).with("changed"))) })</ID>
+    <ID>PropertyWrapping:Subjects.kt:SubjectSpaces$val subject = Subject(adapter.kind(address), key.second, adapter.vocabulary, adapter.level(address), adapter.extent(address), scope, Modality.OBSERVED, key.second)</ID>
+    <ID>PropertyWrapping:Verbs.kt:Party$val writes = mutableMapOf&lt;WorkId, Element&gt;(id to Decides(actor, choice, grant, stance, considered, party, supersedes, authority.over))</ID>
+    <ID>StatementWrapping:QueryExpr.kt:View$;</ID>
+    <ID>StatementWrapping:QueryExpr.kt:View$read(about); snapshot.lastWrite(about.predicate) &gt; attestation.atRevision</ID>
+    <ID>StatementWrapping:Snapshot.kt:Snapshot.Companion$image.elements.mapNotNull { (id, element) -&gt; last[id.slot]?.takeIf { element is Commits &amp;&amp; element.state == State.ACTIVE }?.let { Cell(id.slot, it) } }</ID>
+    <ID>TooGenericExceptionCaught:Store.kt:Store$error: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Verbs.kt:WorkGraph$error: Throwable</ID>
+    <ID>TooManyFunctions:Snapshot.kt:Snapshot</ID>
+    <ID>TooManyFunctions:Store.kt:Store</ID>
+    <ID>TooManyFunctions:Transaction.kt:TxScope</ID>
+    <ID>TooManyFunctions:Verbs.kt:Party</ID>
+    <ID>Wrapping:AdmissionTest.kt:AdmissionTest$Patch("add", mapOf(key to Record("d", owner.actor, 1, "once", project.scope)))</ID>
+    <ID>Wrapping:CommitmentTest.kt:CommitmentTest$it.second.proposition == done.second &amp;&amp; it.second.verdict == Truth.FAILS</ID>
+    <ID>Wrapping:ConcurrencyTest.kt:ConcurrencyTest$it.join()</ID>
+    <ID>Wrapping:ConcurrencyTest.kt:ConcurrencyTest$outcomes[i] = agents[i].reserve(tasks[i], money, 1, 0, 100, 2).second</ID>
+    <ID>Wrapping:Evidence.kt:(</ID>
+    <ID>Wrapping:Evidence.kt:if (it == Store.ENGINE) emptyList() else grantors(it)</ID>
+    <ID>Wrapping:Evidence.kt:it in mine</ID>
+    <ID>Wrapping:EvidenceTest.kt:EvidenceTest$(it as Attests).copy(independence = Independence.MECHANICAL)</ID>
+    <ID>Wrapping:EvidenceTest.kt:EvidenceTest$it.second.independence == Independence.SELF</ID>
+    <ID>Wrapping:EvidenceTest.kt:EvidenceTest$it.second.verifier == builder.actor</ID>
+    <ID>Wrapping:Liveness.kt:Reactor$(</ID>
+    <ID>Wrapping:Markets.kt:previous = it</ID>
+    <ID>Wrapping:Model.kt:"condition" to it</ID>
+    <ID>Wrapping:Model.kt:"review" to it</ID>
+    <ID>Wrapping:ModelTest.kt:ModelTest$it.first</ID>
+    <ID>Wrapping:ModelTest.kt:ModelTest$it.kind</ID>
+    <ID>Wrapping:Progress.kt:it.first</ID>
+    <ID>Wrapping:ProgressTest.kt:ProgressTest$Terms(crew.actor, client.actor, it)</ID>
+    <ID>Wrapping:QueryExpr.kt:View$id to it</ID>
+    <ID>Wrapping:QueryExpr.kt:View$it.choice == expr.choice</ID>
+    <ID>Wrapping:QueryExpr.kt:it.first.decider</ID>
+    <ID>Wrapping:QueryExpr.kt:it.first.stance == Stance.ADOPT</ID>
+    <ID>Wrapping:QueryExpr.kt:it.second</ID>
+    <ID>Wrapping:QueryTest.kt:QueryTest$it.second.debtor == cheat.actor &amp;&amp; it.second.state == State.DISCHARGED</ID>
+    <ID>Wrapping:QueryTest.kt:QueryTest$project.graph.party(it, project.engine.grant(it, setOf(Right.DECIDE), project.scope, 0, rule = decided).admitted())</ID>
+    <ID>Wrapping:Retirement.kt:(</ID>
+    <ID>Wrapping:Retirement.kt:add(it)</ID>
+    <ID>Wrapping:RetirementTest.kt:RetirementTest$(</ID>
+    <ID>Wrapping:RetirementTest.kt:RetirementTest$(Proposition("checks prior work", scope, query = QueryExpr.CommitmentState(closed.id, setOf(State.RELEASED))), 5)</ID>
+    <ID>Wrapping:RetirementTest.kt:RetirementTest$(Store.ENGINE, Store.ENGINE_GRANT, 7, Change { Patch("stale", mapOf(graph.store.allocate() to Proposition("old source", scope, query = QueryExpr.Holds(actor)))) }, base = before)</ID>
+    <ID>Wrapping:Snapshot.kt:Snapshot$(</ID>
+    <ID>Wrapping:Snapshot.kt:Snapshot$it !in retired &amp;&amp; (updates[it] ?: get(it)) is Commits</ID>
+    <ID>Wrapping:Snapshot.kt:Snapshot$it.commitment to it.predicates.toSet()</ID>
+    <ID>Wrapping:Snapshot.kt:Snapshot$it.predicate</ID>
+    <ID>Wrapping:Snapshot.kt:Snapshot.Companion$(</ID>
+    <ID>Wrapping:Snapshot.kt:Snapshot.Companion$-&gt;</ID>
+    <ID>Wrapping:Snapshot.kt:Snapshot.Companion$image.elements.mapNotNull { (id, element) -&gt; last[id.slot]?.takeIf { element is Commits &amp;&amp; element.state == State.ACTIVE }?.let { Cell(id.slot, it) } }</ID>
+    <ID>Wrapping:Snapshot.kt:Snapshot.Companion$it.index to it.value</ID>
+    <ID>Wrapping:Snapshot.kt:it == null || it !in WITHDRAWN</ID>
+    <ID>Wrapping:Status.kt:(get(it) as? Commits)?.state == State.CONDITIONAL &amp;&amp; c.predicate in observedBy(it)</ID>
+    <ID>Wrapping:Status.kt:(get(it) as? Commits)?.state.let { s -&gt; s != null &amp;&amp; s != State.DISCHARGED }</ID>
+    <ID>Wrapping:Status.kt:it.debtor.toString()</ID>
+    <ID>Wrapping:Status.kt:it.id</ID>
+    <ID>Wrapping:Status.kt:it.part</ID>
+    <ID>Wrapping:Status.kt:it.predicate in observedBy(a)</ID>
+    <ID>Wrapping:Status.kt:it.second</ID>
+    <ID>Wrapping:Status.kt:it.second.grantor in frontier &amp;&amp; it.second.grantor != actor &amp;&amp; !it.second.revoked</ID>
+    <ID>Wrapping:Status.kt:it.state == State.DISCHARGED &amp;&amp; (it.closedAt ?: NEVER) &lt;= it.terms.deadline</ID>
+    <ID>Wrapping:Status.kt:it.terms.temporal == Temporal.ACHIEVE &amp;&amp; it.terms.deadline in from until to &amp;&amp; it.state !in setOf(State.PROPOSED, State.DECLINED)</ID>
+    <ID>Wrapping:Status.kt:it.verb in setOf("amend", "release", "cancel", "decide", "violate", "miss", "escalate")</ID>
+    <ID>Wrapping:Status.kt:it.whole</ID>
+    <ID>Wrapping:Store.kt:Store$(</ID>
+    <ID>Wrapping:Store.kt:Store$Witness(Clause.FRESHNESS, commitment = it, reason = "$it began guarding this region after revision ${base.revision}")</ID>
+    <ID>Wrapping:Store.kt:Store$if (at.evaluate(it, sub.now, budget, rules).truth != Truth.HOLDS) return refused("the credential behind ${sub.grant} does not hold", it)</ID>
+    <ID>Wrapping:Store.kt:Store$it.from</ID>
+    <ID>Wrapping:Store.kt:Store$it.id in patch.footprint</ID>
+    <ID>Wrapping:Store.kt:Store$it.until</ID>
+    <ID>Wrapping:Store.kt:Store.Companion$"the journal skips from transition ${snapshot.sequence} to ${entry.revision}"</ID>
+    <ID>Wrapping:SubjectSpaceTest.kt:SubjectSpaceTest$(</ID>
+    <ID>Wrapping:SubjectSpaceTest.kt:SubjectSpaceTest$("code", listOf( DeclarationExtent("document.kt", "first()", 2, 5), DeclarationExtent("document.kt", "second()", 7, 9), ))</ID>
+    <ID>Wrapping:Verbs.kt:Party$(</ID>
+    <ID>Wrapping:Verbs.kt:Party$(debtor = null, creditorDecides = prior.terms.creditorDecides || (view.read(prior.creditor) as? Actor)?.role == ActorRole.PERSON)</ID>
+    <ID>Wrapping:Verbs.kt:Party$Patch("merge", merges = mapOf(id to edit))</ID>
+    <ID>Wrapping:Verbs.kt:Party$Patch("observe", mapOf(id to element), observation = true)</ID>
+  </CurrentIssues>
+</SmellBaseline>

@@ -1,0 +1,32 @@
+{
+  "kernel": "core",
+  "abiVersion": 1,
+  "library": "reaktor_core",
+  "symbolPrefix": "rcore",
+  "statusCodes": {"Ok": 0, "InvalidArgument": 1, "Rejected": 2},
+  "truthClasses": ["Live", "Source", "Inferred", "Imported", "Stale", "Partial", "Fixture", "Failed", "Unknown"],
+  "truthLattice": {
+    "provesHealth": ["Live", "Imported"],
+    "rank": "classes that prove health come first; each group keeps declaration order",
+    "join": "the operand with the greater rank",
+    "emptyJoin": "Unknown"
+  },
+  "stableId": {
+    "codeUnit": "utf16",
+    "nodeNamespace": "reaktor.node:",
+    "namespaceTerminator": ":",
+    "pathSeparator": ".",
+    "lanes": [
+      {"seed": "0xcbf29ce484222325", "addend": "0x0", "multiplier": "0x100000001b3"},
+      {"seed": "0x100000001b3", "addend": "0x9e3779b97f4a7c15", "multiplier": "0xc2b2ae3d27d4eb4f"}
+    ],
+    "mostSignificant": {"clear": "0xffffffffffff0fff", "set": "0x5000"},
+    "leastSignificant": {"clear": "0x3fffffffffffffff", "set": "0x8000000000000000"}
+  },
+  "clock": {
+    "maxCounter": 999999,
+    "order": ["wallMillis", "counter"],
+    "negativeNowReadsAs": 0,
+    "carry": "a counter past maxCounter borrows the next millisecond; the last representable millisecond cannot carry"
+  }
+}

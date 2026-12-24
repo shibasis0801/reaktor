@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>BlankLineBetweenWhenConditions:ActorGraphExtensions.kt:when (color[next] ?: 0) { 1 -&gt; { val idx = stack.indexOf(next) if (idx &gt;= 0) { val cycle = stack.subList(idx, stack.size).map { it.address } + next.address val canonical = canonicalCycle(cycle) if (seenCanonical.add(canonical)) { cycles.add(cycle) } } } 0 -&gt; dfs(next) }</ID>
+    <ID>BlankLineBetweenWhenConditions:ActorNode.kt:ActorNode$when (effectiveDirective) { ActorDirective.Resume -&gt; null ActorDirective.Restart -&gt; { val scope = (decidingGraph ?: graph).actorSupervisionScope performRestart( triggerMessage = message, cause = error, triggerSiblings = scope == ActorSupervisionScope.OneForAll, ) } ActorDirective.Stop -&gt; ActorTerminationReason.Stopped ActorDirective.Escalate -&gt; { mutableStatus.value = ActorStatus.Failed(error) ActorTerminationReason.Escalated(error) } }</ID>
+    <ID>BlankLineBetweenWhenConditions:ActorNode.kt:ActorNode$when (escalatedDirective) { ActorDirective.Stop -&gt; ActorTerminationReason.Stopped else -&gt; { mutableStatus.value = ActorStatus.Failed(cause) ActorTerminationReason.Escalated(cause) } }</ID>
+    <ID>BlankLineBetweenWhenConditions:ActorNode.kt:ActorNode$when (signal) { is ActorSignal.Pause -&gt; { if (generation &lt;= signal.targetGeneration) PauseExit else null } is ActorSignal.Stop -&gt; signal.reason is ActorSignal.Restart -&gt; { performRestart( triggerMessage = signal, cause = signal.cause ?: IllegalStateException("Sibling restart requested"), triggerSiblings = false, ) } is ActorSignal.Terminated -&gt; { onTerminated(signal.actor, signal.reason) null } }</ID>
+    <ID>BlankLineBetweenWhenConditions:ActorNodeTest.kt:ActorNodeTest.&lt;no name provided&gt;$when (message) { RestartMsg.Tick -&gt; ticks += 1 RestartMsg.Fail -&gt; { dirtyState = 99 error("boom") } is RestartMsg.Ping -&gt; message.reply.complete(dirtyState) }</ID>
+    <ID>BlankLineBetweenWhenConditions:ActorNodeTest.kt:ActorNodeTest.&lt;no name provided&gt;$when (message) { SaveMsg.Slow -&gt; { events += "slow:start" turnStarted.complete(Unit) releaseTurn.await() events += "slow:end" } is SaveMsg.Step -&gt; events += "step:${message.id}" is SaveMsg.Done -&gt; message.reply.complete(events.toList()) }</ID>
+    <ID>BlankLineBetweenWhenConditions:ActorNodeTest.kt:ActorNodeTest.&lt;no name provided&gt;$when (message) { TimeoutMsg.Block -&gt; gate.await() is TimeoutMsg.Query -&gt; { handledLabels += message.label message.reply.complete("ok:${message.label}") } }</ID>
+    <ID>BlankLineBetweenWhenConditions:ActorNodeTest.kt:CycleActorA$when (message) { is CycleMsg.Compute -&gt; pipeTo( block = { message.x * 2 }, toMessage = { res -&gt; CycleMsg.Computed(res.getOrThrow(), message.reply) }, ) is CycleMsg.Computed -&gt; message.reply.complete(message.value) }</ID>
+    <ID>ComplexCondition:ActorIdentity.kt:char.isLetterOrDigit() || char == '.' || char == '_' || char == '-' || char == ':'</ID>
+    <ID>CyclomaticComplexMethod:ActorGraphExtensions.kt:fun Graph.findActorPortCycles: List&lt;List&lt;ActorAddress&gt;&gt;</ID>
+    <ID>CyclomaticComplexMethod:ActorNode.kt:ActorNode$@Suppress("UNCHECKED_CAST") private suspend fun handleItem: ActorTerminationReason?</ID>
+    <ID>CyclomaticComplexMethod:ActorNode.kt:ActorNode$private suspend fun performRestart: ActorTerminationReason?</ID>
+    <ID>CyclomaticComplexMethod:ActorNode.kt:ActorNode$private suspend fun runLoop</ID>
+    <ID>LargeClass:ActorNode.kt:ActorNode&lt;M : Any&gt; : BasicNodeActorRefShapeAttributes</ID>
+    <ID>LongMethod:ActorBenchmarkTest.kt:ActorBenchmarkTest$@Test fun benchmarkActorCorePaths</ID>
+    <ID>LongMethod:ActorNode.kt:ActorNode$@Suppress("UNCHECKED_CAST") private suspend fun handleItem: ActorTerminationReason?</ID>
+    <ID>LongMethod:ActorNode.kt:ActorNode$final override suspend fun &lt;R&gt; ask: R</ID>
+    <ID>LongMethod:ActorNode.kt:ActorNode$private suspend fun performRestart: ActorTerminationReason?</ID>
+    <ID>LongMethod:ActorNode.kt:ActorNode$private suspend fun runLoop</ID>
+    <ID>LoopWithTooManyJumpStatements:ActorNode.kt:ActorNode$while</ID>
+    <ID>MultiLineIfElse:ActorNode.kt:ActorNode$LoopEvent.Item(res.getOrThrow())</ID>
+    <ID>MultiLineIfElse:ActorNode.kt:ActorNode$LoopEvent.MailboxClosed</ID>
+    <ID>NestedBlockDepth:ActorGraphExtensions.kt:fun Graph.findActorPortCycles: List&lt;List&lt;ActorAddress&gt;&gt;</ID>
+    <ID>NestedBlockDepth:ActorNode.kt:ActorNode$private suspend fun runLoop</ID>
+    <ID>ThrowingExceptionFromFinally:ActorNode.kt:ActorNode$throw error</ID>
+    <ID>ThrowsCount:ActorNode.kt:ActorNode$final override suspend fun &lt;R&gt; ask: R</ID>
+    <ID>ThrowsCount:ActorNode.kt:ActorNode$final override suspend fun send</ID>
+    <ID>ThrowsCount:ActorNode.kt:ActorNode$private suspend fun runLoop</ID>
+    <ID>TooGenericExceptionCaught:ActorNode.kt:ActorNode$error: Throwable</ID>
+    <ID>TooGenericExceptionCaught:ActorNode.kt:ActorNode$restartError: Throwable</ID>
+    <ID>TooManyFunctions:ActorNode.kt:ActorNode&lt;M : Any&gt; : BasicNodeActorRefShapeAttributes</ID>
+  </CurrentIssues>
+</SmellBaseline>

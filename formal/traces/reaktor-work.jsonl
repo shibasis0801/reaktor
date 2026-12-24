@@ -1,0 +1,6 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"reaktor-work","spec":"CursorExpiry","action":"Init","actor":"runtime","state":{"value":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"reaktor-work","spec":"CursorExpiry","action":"Tick","actor":"runtime","state":{"value":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":2,"module":"reaktor-work","spec":"CursorExpiry","action":"Tick","actor":"runtime","state":{"value":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":3,"module":"reaktor-work","spec":"CursorExpiry","action":"Tick","actor":"runtime","state":{"value":1}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":4,"module":"reaktor-work","spec":"CursorExpiry","action":"Tick","actor":"runtime","state":{"value":1}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":5,"module":"reaktor-work","spec":"CursorExpiry","action":"Tick","actor":"runtime","state":{"value":1}}

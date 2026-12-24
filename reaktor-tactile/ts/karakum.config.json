@@ -1,5 +1,0 @@
-{
-    "input": "index.ts",
-    "output": "import",
-    "libraryName": "reaktor-db"
-}

@@ -1,0 +1,106 @@
+{
+  "kernel": "reaktor-work",
+  "abiVersion": 1,
+  "canonicalSignature": "reaktor.work.spec.v1|abi=1|runs=Running,Waiting,Blocked,Compensating,Succeeded,Failed,Cancelled,Quarantined|steps=Pending,Running,Waiting,Succeeded,Failed,Skipped,TimedOut,Unknown,Cancelled,Undoing,Undone|adoption=Same,Pinned,Compatible,Migrate,Quarantine|max_attempts=3|full-step-results,explicit-times,fenced-events,parent-ack,sticky-compensation,length-delimited-utf8",
+  "specFingerprint": "3ce6db043db96c68",
+  "specFingerprintDecimal": 4388435698181041256,
+  "statusCodes": {
+    "Ok": 0,
+    "InvalidArgument": 1,
+    "BufferTooSmall": 2,
+    "Internal": 3
+  },
+  "runStates": [
+    "Running",
+    "Waiting",
+    "Blocked",
+    "Compensating",
+    "Succeeded",
+    "Failed",
+    "Cancelled",
+    "Quarantined"
+  ],
+  "stepStates": [
+    "Pending",
+    "Running",
+    "Waiting",
+    "Succeeded",
+    "Failed",
+    "Skipped",
+    "TimedOut",
+    "Unknown",
+    "Cancelled",
+    "Undoing",
+    "Undone"
+  ],
+  "events": [
+    "Tick",
+    "StepSucceeded",
+    "StepFailed",
+    "StepInterrupted",
+    "StepSkipped",
+    "UndoSucceeded",
+    "UndoInterrupted",
+    "CancelRequested",
+    "SignalDelivered",
+    "LeaseExpired",
+    "ParentNotified"
+  ],
+  "commands": {
+    "None": 0,
+    "ClaimStep": 1,
+    "StartUndo": 2,
+    "ScheduleWake": 4,
+    "NotifyParent": 8,
+    "QuarantineRun": 16
+  },
+  "adoptionKinds": [
+    "Same",
+    "Pinned",
+    "Compatible",
+    "Migrate",
+    "Quarantine"
+  ],
+  "consumerPhases": [
+    "Leased",
+    "Expired"
+  ],
+  "effectActions": [
+    "Forward",
+    "Undo"
+  ],
+  "limits": {
+    "maxAttempts": 3,
+    "maxBackoffMillis": 60000,
+    "baseBackoffMillis": 1000
+  },
+  "runFlags": {
+    "cancelRequested": 1,
+    "hasParent": 2,
+    "parentNotified": 4,
+    "compensating": 8
+  },
+  "timePresenceBits": {
+    "lease": 1,
+    "due": 2,
+    "ended": 4
+  },
+  "invariants": {
+    "nextState": "Return all next step snapshots and run flags. Commands for each claimed step or undo use the corresponding input index.",
+    "eventFence": "Expiry is processed before an attempt event. Forward and undo completion or interruption require the current fence and matching step state.",
+    "capacity": "Capacity is the allowance for new attempts in this reduction. Claims use ascending input order.",
+    "reverseUndo": "Greatest (endedAtMillis or 0, step index) among succeeded compensable steps. A backed-off undo retains priority.",
+    "compensation": "The compensation flag persists across blocked states. Cancelled runs keep the cancellation flag.",
+    "deadline": "Step deadlines saturate at INT64_MAX. Claims with exhausted attempts, fences or clock block without issuing effects.",
+    "cursorLease": "Lease duration is positive. Expire at now >= seenAt + lease; if the sum is out of range the lease stays live.",
+    "adoptionPrecedence": [
+      "installed",
+      "exact target",
+      "exact pinned",
+      "no in-flight steps",
+      "compatible migration",
+      "compatible shape"
+    ],
+    "effects": "SHA-256 lowercase hex. Forward epoch zero preserves NUL-delimited v1. Other keys use v2 UTF-16 code unit lengths, UTF-8 bytes, decimal epoch and distinct Forward/Undo actions. Explicit empty overrides are retained."
+  }
+}

@@ -1,0 +1,37 @@
+{
+    "name": "reaktor-workspace",
+    "private": true,
+    "reaktor": {
+        "name": "reaktor"
+    },
+    "packageManager": "pnpm@12.10.1",
+    "scripts": {
+        "buildToolingTypes": "./gradlew :buildToolingTypes",
+        "checkBuildTooling": "./gradlew :checkBuildTooling"
+    },
+    "dependencies": {
+        "@reaktor/dependeasy": "link:./dependeasy/javascript"
+    },
+    "dependeasy": {
+        "generatedScripts": [
+            "buildToolingTypes",
+            "checkBuildTooling"
+        ],
+        "generatedPackages": [
+            "plane-agentic/reaktor-mcp/package.json",
+            "plane-cloud/reaktor-cloud/ts/package.json",
+            "plane-cloud/reaktor-cloudflare/ts/package.json",
+            "plane-data/reaktor-db/ts/package.json",
+            "plane-identity/reaktor-auth/ts/package.json",
+            "plane-identity/reaktor-security/ts/package.json",
+            "plane-observability/reaktor-performance/package.json",
+            "plane-origin/reaktor-core/package.json",
+            "plane-origin/reaktor-ffi/package.json",
+            "plane-origin/reaktor-graph-port/package.json",
+            "plane-origin/reaktor-graph/ts/package.json",
+            "plane-platform/reaktor-google/ts/package.json",
+            "plane-platform/reaktor-web/package.json",
+            "plane-surface/reaktor-tactile/ts/package.json"
+        ]
+    }
+}

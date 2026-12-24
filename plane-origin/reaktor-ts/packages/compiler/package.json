@@ -1,0 +1,9 @@
+{
+  "name": "@reaktor/compiler",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./unplugin": "./src/unplugin.ts"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "kernel": "reaktor-v3",
+  "abiVersion": 1,
+  "canonicalSignature": "reaktor.v3.spec.v1|abi=1|states=PROPOSED,CONDITIONAL,ACTIVE,DISCHARGED,VIOLATED,RELEASED,CANCELLED,DECLINED|indep=SELF,RELATED,INDEPENDENT,MECHANICAL|rights=WRITE,DECIDE,ACCEPT,RESERVE,ACT_FOR,ATTEST|snapshots=u64-token,admission-laws,scope-i64-parent|grant-chain|internal-status",
+  "specFingerprint": "fe2a309b8cfb4809",
+  "specFingerprintDecimal": 18314504279298885641,
+  "statusCodes": {
+    "Ok": 0,
+    "InvalidArgument": 1,
+    "CapacityExceeded": 2,
+    "CycleDetected": 3,
+    "InvalidHold": 4,
+    "AuthorityDenied": 5,
+    "LawDenied": 6,
+    "Internal": 7
+  },
+  "states": [
+    "PROPOSED",
+    "CONDITIONAL",
+    "ACTIVE",
+    "DISCHARGED",
+    "VIOLATED",
+    "RELEASED",
+    "CANCELLED",
+    "DECLINED"
+  ],
+  "stateSets": {
+    "LIVE": [
+      "CONDITIONAL",
+      "ACTIVE"
+    ],
+    "OPEN": [
+      "PROPOSED",
+      "CONDITIONAL",
+      "ACTIVE"
+    ],
+    "WITHDRAWN": [
+      "DECLINED",
+      "CANCELLED",
+      "RELEASED"
+    ]
+  },
+  "clauses": [
+    "VALIDITY",
+    "FRESHNESS",
+    "AUTHORITY",
+    "LEASE",
+    "GUARD"
+  ],
+  "truth": [
+    "HOLDS",
+    "FAILS",
+    "UNKNOWN"
+  ],
+  "independence": [
+    "SELF",
+    "RELATED",
+    "INDEPENDENT",
+    "MECHANICAL"
+  ],
+  "rights": [
+    "WRITE",
+    "DECIDE",
+    "ACCEPT",
+    "RESERVE",
+    "ACT_FOR",
+    "ATTEST"
+  ],
+  "grantAttenuationReasons": [
+    "OK",
+    "RIGHTS_ESCALATION",
+    "SCOPE_ESCAPE",
+    "EXPIRY_ESCALATION",
+    "RULE_RELAXATION",
+    "NEGATIVE_BUDGET",
+    "BUDGET_EXCEEDED",
+    "PARENT_NOT_LIVE"
+  ],
+  "invariants": {
+    "effectiveIndependenceFormula": "minOf(stored, reDerived)",
+    "halfOpenIntervalReleaseBeforeAcquire": true,
+    "positiveHoldRequiresAmountGt0AndFromLtUntil": true,
+    "snapshotMemoryModel": "Each nonzero token pins immutable copied data. Retain mints a new token. Released tokens never alias new snapshots. Reads and admission pin atomically with respect to release.",
+    "snapshotRevision": "Unsigned 64-bit successor modulo 2^64, carried as identical bits in Kotlin Long.",
+    "admissionOrder": [
+      "hold validity",
+      "scope integrity",
+      "resource validity",
+      "guard",
+      "freshness",
+      "authority",
+      "capacity",
+      "lease"
+    ],
+    "failedLawBits": {
+      "freshness": 2,
+      "authority": 4,
+      "lease": 8,
+      "guard": 16
+    },
+    "scopeAndGrantRootSentinel": "INT64_MIN. All signed 32-bit ids are valid. Missing links and cycles deny traversal.",
+    "grantLive": "Every link is unrevoked, condition holds, and now < expiry.",
+    "scopeWithin": "The ancestor must occur on the path from an existing scope to a root."
+  }
+}

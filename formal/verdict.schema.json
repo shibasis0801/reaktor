@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reaktor.build/schemas/formal-verdict-v1.json",
+  "title": "Reaktor V3 Formal Verification Verdict",
+  "description": "Mechanical evidence record attesting a Refines/satisfies edge in the Reaktor V3 evidence spine.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "module",
+    "plane",
+    "tier",
+    "specPath",
+    "specDigest",
+    "implAnchors",
+    "implDigest",
+    "checker",
+    "checkerVersion",
+    "evidenceLevel",
+    "bondStatus",
+    "metrics",
+    "assumptions",
+    "elapsedSeconds",
+    "modelPassed",
+    "implementationVerdict",
+    "configDigest",
+    "registryDigest",
+    "toolchainDigest",
+    "runnerDigest",
+    "traceDigests",
+    "vectorDigests",
+    "evidenceDigest",
+    "passed",
+    "generatedAtUtc"
+  ],
+  "allOf": [
+    {
+      "if": { "properties": { "passed": { "const": true } } },
+      "then": {
+        "properties": { "modelPassed": { "const": true }, "failureSummary": { "type": "null" } },
+        "if": { "properties": { "bondStatus": { "const": "bonded" } } },
+        "then": {
+          "if": { "properties": { "checker": { "const": "lean4" } } },
+          "then": {
+            "properties": {
+              "implementationVerdict": { "const": "vectors-match" },
+              "vectorDigests": { "minProperties": 1 },
+              "metrics": { "required": ["valuesCompared"] }
+            }
+          },
+          "else": {
+            "properties": { "implementationVerdict": { "enum": ["recordings-replayed", "declared-edges-match"] } }
+          }
+        },
+        "else": { "properties": { "implementationVerdict": { "const": "not-checked" } } }
+      }
+    }
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "reaktor.formal.verdict/v1"
+    },
+    "module": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plane": {
+      "type": "string",
+      "pattern": "^plane-[a-z]+$"
+    },
+    "tier": {
+      "type": "string",
+      "enum": ["A", "B"]
+    },
+    "specPath": {
+      "type": "string",
+      "minLength": 1
+    },
+    "configPath": {
+      "type": ["string", "null"]
+    },
+    "modelPassed": { "type": "boolean" },
+    "implementationVerdict": {
+      "enum": ["not-checked", "recordings-replayed", "declared-edges-match", "vectors-match", "failed"]
+    },
+    "configDigest": { "type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$" },
+    "registryDigest": { "$ref": "#/properties/specDigest" },
+    "toolchainDigest": { "$ref": "#/properties/specDigest" },
+    "runnerDigest": { "$ref": "#/properties/specDigest" },
+    "vectorDigests": { "type": "object", "additionalProperties": { "$ref": "#/properties/specDigest" } },
+    "traceDigests": { "type": "object", "additionalProperties": { "$ref": "#/properties/specDigest" } },
+    "evidenceDigest": { "$ref": "#/properties/specDigest" },
+    "specDigest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "implAnchors": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "implDigest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "checker": {
+      "type": "string",
+      "enum": ["lean4", "tlc"]
+    },
+    "checkerVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidenceLevel": {
+      "type": "string",
+      "const": "mechanical"
+    },
+    "bondStatus": {
+      "type": "string",
+      "enum": ["bonded", "design-only"]
+    },
+    "bondEvidence": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "theoremsCount": { "type": "integer", "minimum": 0 },
+        "sorryCount": { "type": "integer", "minimum": 0 },
+        "customAxiomCount": { "type": "integer", "minimum": 0 },
+        "statesGenerated": { "type": "integer", "minimum": 0 },
+        "distinctStates": { "type": "integer", "minimum": 0 },
+        "valuesCompared": { "type": "integer", "minimum": 1 },
+        "edgesCompared": { "type": "integer", "minimum": 1 },
+        "searchDepth": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "elapsedSeconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "passed": {
+      "type": "boolean"
+    },
+    "failureSummary": {
+      "type": ["string", "null"]
+    },
+    "generatedAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

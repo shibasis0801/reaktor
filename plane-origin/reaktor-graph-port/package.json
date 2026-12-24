@@ -1,0 +1,45 @@
+{
+    "name": "reaktor-graph-port",
+    "version": "1.0.0",
+    "description": "Port graph data structure with React Flow visualization",
+    "main": "./ts/index.ts",
+    "scripts": {
+        "typecheck": "../../gradlew :reaktor-graph-port:checkGraphPortTypeScriptTypes"
+    },
+    "dependencies": {
+        "reaktor-reaktor-graph-port": "link:build/dependeasy/kotlin/library"
+    },
+    "devDependencies": {
+        "@types/react": "^19.2.2",
+        "@types/react-dom": "^19.2.0",
+        "@xyflow/react": "12.10.0",
+        "typescript": "6.0.3",
+        "typescript-native": "npm:typescript@7.0.2"
+    },
+    "peerDependencies": {
+        "@xyflow/react": ">=12 <13",
+        "react": ">=18",
+        "react-dom": ">=18"
+    },
+    "packageManager": "pnpm@12.10.1",
+    "exports": {
+        ".": "./ts/index.ts",
+        "./components/PortGraphFlow": "./src/jsMain/typescript/components/PortGraphFlow.tsx",
+        "./components/PortNodeComponent": "./src/jsMain/typescript/components/PortNodeComponent.tsx",
+        "./scope/ScopeGraphCanvas": "./src/jsMain/typescript/scope/ScopeGraphCanvas.tsx",
+        "./scope/ScopeGraphFlow": "./src/jsMain/typescript/scope/ScopeGraphFlow.tsx",
+        "./*": "./src/jsMain/typescript/*.ts",
+        "./*.css": "./src/jsMain/typescript/*.css",
+        "./document": "./src/jsMain/typescript/document.ts"
+    },
+    "dependeasy": {
+        "generatedScripts": [
+            "typecheck"
+        ],
+        "generatedLinks": {
+            "dependencies": [
+                "reaktor-reaktor-graph-port"
+            ]
+        }
+    }
+}

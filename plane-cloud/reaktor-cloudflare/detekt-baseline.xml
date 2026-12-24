@@ -1,0 +1,847 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>AnnotationOnSeparateLine:CloudflareWorkflowsTest.kt:@file:OptIn(kotlinx.coroutines.DelicateCoroutinesApi::class)</ID>
+    <ID>AnnotationOnSeparateLine:CloudflareWorkflowsTest.kt:ProofFs$@JsModule("node:fs") private external</ID>
+    <ID>AnnotationOnSeparateLine:CloudflareWorkflowsTest.kt:ProofModule$@JsModule("node:module") private external</ID>
+    <ID>AnnotationOnSeparateLine:CloudflareWorkflowsTest.kt:ProofOs$@JsModule("node:os") private external</ID>
+    <ID>AnnotationOnSeparateLine:CloudflareWorkflowsTest.kt:ProofProcess$@JsModule("node:process") private external</ID>
+    <ID>AnnotationOnSeparateLine:D1WorkStoreTest.kt:@file:OptIn(kotlinx.coroutines.DelicateCoroutinesApi::class)</ID>
+    <ID>AnnotationOnSeparateLine:D1WorkStoreTest.kt:WorkTestFs$@JsModule("node:fs") private external</ID>
+    <ID>AnnotationOnSeparateLine:D1WorkStoreTest.kt:WorkTestOs$@JsModule("node:os") private external</ID>
+    <ID>AnnotationOnSeparateLine:MiniflareBindings.kt:@file:JsModule("miniflare")</ID>
+    <ID>AnnotationOnSeparateLine:PostgresTransactionTest.kt:@file:OptIn(kotlinx.coroutines.DelicateCoroutinesApi::class)</ID>
+    <ID>AnnotationOnSeparateLine:PostgresWireTest.kt:WireNet$@JsModule("node:net") private external</ID>
+    <ID>BinaryExpressionWrapping:BindingEngine.kt:"https://durable.object/" + js("encodeURIComponent")(name).unsafeCast&lt;String&gt;()</ID>
+    <ID>BinaryExpressionWrapping:BindingEngine.kt:DurableObjectEngine$segments.drop(1).joinToString("/", prefix = "/") + url.encodedQuery.takeIf { it.isNotEmpty() }?.let { "?$it" }.orEmpty()</ID>
+    <ID>BinaryExpressionWrapping:Bindings.kt:CloudflareContext$durableObjectOrNull(name) ?: missingBinding(name, "DurableObjectNamespace")</ID>
+    <ID>BinaryExpressionWrapping:Bindings.kt:CloudflareContext$hyperdriveOrNull(name) ?: missingBinding(name, "Hyperdrive")</ID>
+    <ID>BinaryExpressionWrapping:ClickHouse.kt:ClickHouse$deduplicationToken != null</ID>
+    <ID>BinaryExpressionWrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$it.step("fetch").state == StepState.Succeeded &amp;&amp; it.step("rest").state == StepState.Succeeded</ID>
+    <ID>BinaryExpressionWrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$it.step("rest").state == StepState.Succeeded</ID>
+    <ID>BinaryExpressionWrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$joda.substringBeforeLast('/') + "/js-joda.esm.js"</ID>
+    <ID>BinaryExpressionWrapping:CloudflareWorkflowsTest.kt:proof.work.run(proof.chores, key).record()?.let { json.encodeToString(RunRecord.serializer(), it) } ?: "null"</ID>
+    <ID>BinaryExpressionWrapping:Contracts.kt:cloudflareOrNull ?: error("${subject} did not arrive through a Cloudflare adapter, so it has no Cloudflare context")</ID>
+    <ID>BinaryExpressionWrapping:Contracts.kt:entry[0].toString() to if (js("Array.isArray(values)") as Boolean) (values as Array&lt;dynamic&gt;).map { it.toString() } else listOf(values.toString())</ID>
+    <ID>BinaryExpressionWrapping:D1ObjectDatabase.kt:D1ObjectDatabase$d1.rawFirstOrNull(SqlStatement(schema.getConfiguration, emptyArray()))?.requireString("prefix") == prefix</ID>
+    <ID>BinaryExpressionWrapping:D1ObjectDatabase.kt:D1ObjectDatabase$expected == null</ID>
+    <ID>BinaryExpressionWrapping:D1ObjectDatabase.kt:D1ObjectDatabase$mutation("INSERT OR IGNORE INTO $table(store_name,key,value,created_at,updated_at) VALUES(?,?,?,?,?)", storeName, key, encoded, timestamp, timestamp) &gt; 0</ID>
+    <ID>BinaryExpressionWrapping:D1ObjectDatabase.kt:D1ObjectDatabase$mutation("UPDATE $table SET value=?,updated_at=? WHERE store_name=? AND key=? AND value=?", encoded, timestamp, storeName, key, codec.serialize(serializer, expected)) &gt; 0</ID>
+    <ID>BinaryExpressionWrapping:D1ObjectDatabase.kt:D1ObjectDatabase$throughSequence + 1</ID>
+    <ID>BinaryExpressionWrapping:D1WorkStoreTest.kt:D1WorkStoreTest$"upload" to StepRecord(StepState.Running, attempt = 1, fence = 1, leaseOwner = "owner$i", checkpoint = "chunk:83")</ID>
+    <ID>BinaryExpressionWrapping:DurableObjects.kt:CloudflareWorkerRequest$getOrPut(name) { mutableListOf() } += value</ID>
+    <ID>BinaryExpressionWrapping:DurableObjects.kt:DurableObjectStub$argument == null</ID>
+    <ID>BinaryExpressionWrapping:Http.kt:ServiceCall.SessionAttribute to session</ID>
+    <ID>BinaryExpressionWrapping:Http.kt:session == null</ID>
+    <ID>BinaryExpressionWrapping:Kv.kt:KvNamespace$bindingRead&lt;dynamic&gt;(bindingName, "get-stream") { raw.asDynamic().get(key, "stream").unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await() } ?: return null</ID>
+    <ID>BinaryExpressionWrapping:Postgres.kt:PostgresDatabase$statement.params.isNotEmpty() &amp;&amp; serializers != null</ID>
+    <ID>BinaryExpressionWrapping:Postgres.kt:describedParameterTypes.size &gt; DescribedStatementLimit</ID>
+    <ID>BinaryExpressionWrapping:Postgres.kt:params.joinToString(",", prefix = "${bindingName.orEmpty()}\n", postfix = "\n") { declaredType(it).toString() } + query</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$0x21..0x7e</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$database.rawFirstOrNull(""" SELECT c.e2ee_epoch::text AS epoch, encode(c.e2ee_group_info, 'base64') AS bytes, s.member_users::text AS member_users, s.roster::text AS roster FROM chats c LEFT JOIN security_commits s ON s.chat_id = c.id AND s.epoch = c.e2ee_epoch AND s.tenant_id = %V AND s.app_id = %V WHERE c.id = %V::uuid AND c.deleted_at IS NULL """.trimIndent(), tenantId, appId, canonicalUuidOrNull(conversationId)) ?: reject(404, "Conversation not found")</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$it.code in 0x21..0x7e</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$it.deviceId == added</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$it.deviceId in publication.added &amp;&amp; it.conversationId == publication.conversationId &amp;&amp; it.epoch == publication.epoch</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$it.deviceId in publication.added &amp;&amp; it.conversationId == publication.conversationId &amp;&amp; it.epoch == publication.epoch &amp;&amp; it.bytes.isNotEmpty()</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$it.epoch == publication.epoch</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$oldRoster.containsAll(publication.removed) &amp;&amp; (selfResync || publication.added.intersect(oldRoster).isEmpty())</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$publication.added == setOf(publication.senderDeviceId)</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$publication.commit.size.toLong() + publication.groupInfo.size + publication.welcomes.sumOf { it.bytes.size.toLong() }</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$publication.commit.size.toLong() + publication.groupInfo.size + publication.welcomes.sumOf { it.bytes.size.toLong() } &lt;= 16777216</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$publication.previousEpoch != null &amp;&amp; publication.added == setOf(publication.senderDeviceId)</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$publication.previousEpoch != null &amp;&amp; publication.added == setOf(publication.senderDeviceId) &amp;&amp; publication.removed.isEmpty() &amp;&amp; publication.welcomes.isEmpty() &amp;&amp; publication.senderDeviceId in oldRoster</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$publication.senderDeviceId in oldRoster</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$selfResync || publication.added.intersect(oldRoster).isEmpty()</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$updated == null</ID>
+    <ID>BinaryExpressionWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$value.isNotEmpty() &amp;&amp; value.length &lt;= 4096 &amp;&amp; value.all { it.code in 0x21..0x7e }</ID>
+    <ID>BinaryExpressionWrapping:PostgresWireTest.kt:FakePostgres$at += length</ID>
+    <ID>BinaryExpressionWrapping:PostgresWireTest.kt:FakePostgres$declared = List(body.readInt16BE(query + 1).unsafeCast&lt;Int&gt;()) { body.readUInt32BE(query + 3 + it * 4).unsafeCast&lt;Int&gt;() }</ID>
+    <ID>BinaryExpressionWrapping:PostgresWireTest.kt:FakePostgres$declaredType == 0</ID>
+    <ID>BinaryExpressionWrapping:PostgresWireTest.kt:FakePostgres$it * 4</ID>
+    <ID>BinaryExpressionWrapping:PostgresWireTest.kt:FakePostgres$length &lt; 0</ID>
+    <ID>BinaryExpressionWrapping:PostgresWireTest.kt:FakePostgres$query + 3 + it * 4</ID>
+    <ID>BinaryExpressionWrapping:PostgresWireTest.kt:FakePostgres$value == null</ID>
+    <ID>BinaryExpressionWrapping:PostgresWireTest.kt:PostgresWireTest$failed = runCatching { rawRows("SELECT %V AS wire_failure", value) }.isFailure</ID>
+    <ID>BinaryExpressionWrapping:Queues.kt:QueueLink$context?.raw(binding) ?: CloudflareWorkers.env[binding] ?: error("Missing Cloudflare queue binding '$binding'")</ID>
+    <ID>BinaryExpressionWrapping:RouteGateTest.kt:RouteGateTest$RouteAccess.Attribute to access</ID>
+    <ID>BinaryExpressionWrapping:RouteGateTest.kt:RouteGateTest$it.path == "/api/inside"</ID>
+    <ID>BinaryExpressionWrapping:RouteGateTest.kt:RouteGateTest$it.principal.kind == PrincipalKind.SERVICE</ID>
+    <ID>BlankLineBetweenWhenConditions:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$when (specifier) { "cloudflare:workers" -&gt; match.value "@js-joda/core" -&gt; "import $clause from './js-joda.mjs';" else -&gt; { val stub = "stub-${stubs++}.mjs" val unavailable = "{ throw new Error('$specifier is not available inside workerd'); }" val exports = when { clause.startsWith("*") -&gt; emptyList() clause.startsWith("{") -&gt; clause.trim('{', '}', ' ').split(',').map { "export function ${it.trim().substringBefore(' ')}() $unavailable" } else -&gt; listOf("export default function() $unavailable") } ProofFs.writeFileSync("$directory/$stub", exports.joinToString("\n", postfix = "\nexport {};\n")) "import $clause from './$stub';" } }</ID>
+    <ID>BlankLineBetweenWhenConditions:Mcp.kt:McpToolResult$when (this) { is Text -&gt; buildJsonObject { putJsonArray("content") { addJsonObject { put("type", "text") put("text", text) } } } is Error -&gt; buildJsonObject { putJsonArray("content") { addJsonObject { put("type", "text") put("text", text ?: message) } } put("isError", true) } }</ID>
+    <ID>BlankLineBetweenWhenConditions:PostgresWireTest.kt:FakePostgres$when (type) { 'P' -&gt; { parses += body.toString("hex").unsafeCast&lt;String&gt;() val name = body.indexOf(0).unsafeCast&lt;Int&gt;() val query = body.indexOf(0, name + 1).unsafeCast&lt;Int&gt;() declared = List(body.readInt16BE(query + 1).unsafeCast&lt;Int&gt;()) { body.readUInt32BE(query + 3 + it * 4).unsafeCast&lt;Int&gt;() } replies.add(frame('1')) } 'D' -&gt; { if (Char(body[0].unsafeCast&lt;Int&gt;()) == 'S') { val types = declared.mapIndexed { index, declaredType -&gt; int32(if (declaredType == 0) resolved.getOrElse(index) { 25 } else declaredType) } replies.add(frame('t', int16(declared.size), *types.toTypedArray())) } replies.add(frame('T', int16(1), cstring("v"), int32(0), int16(0), int32(25), int16(-1), int32(-1), int16(0))) } 'B' -&gt; { binds += body.toString("hex").unsafeCast&lt;String&gt;() var at = body.indexOf(0).unsafeCast&lt;Int&gt;() + 1 at = body.indexOf(0, at).unsafeCast&lt;Int&gt;() + 1 at += 2 + body.readInt16BE(at).unsafeCast&lt;Int&gt;() * 2 val count = body.readInt16BE(at).unsafeCast&lt;Int&gt;() at += 2 values = List(count) { val length = body.readInt32BE(at).unsafeCast&lt;Int&gt;() at += 4 if (length &lt; 0) null else body.toString("utf8", at, at + length).unsafeCast&lt;String&gt;().also { at += length } } bound.add(values) replies.add(frame('2')) } 'E' -&gt; { val value = values.firstOrNull() if (value != null &amp;&amp; value == holdOn) { held = true holding.complete(Unit) } if (value != null &amp;&amp; value == failOn) { replies.add(frame('E', text("S"), cstring("ERROR"), text("C"), cstring("22P02"), text("M"), cstring("invalid input"), WireBuffer.alloc(1))) } else { val cell = if (value == null) int32(-1) else WireBuffer.concat(arrayOf(int32(WireBuffer.byteLength(value, "utf8").unsafeCast&lt;Int&gt;()), text(value))) replies.add(frame('D', int16(1), cell)) replies.add(frame('C', cstring("SELECT 1"))) } } 'S' -&gt; { replies.add(frame('Z', text("I"))) flush() } 'H' -&gt; flush() 'C' -&gt; replies.add(frame('3')) 'Q' -&gt; { replies.add(frame('C', cstring("SELECT 0"))) replies.add(frame('Z', text("I"))) flush() } 'X' -&gt; { terminated.complete(Unit) socket.end() } }</ID>
+    <ID>BlankLineBetweenWhenConditions:Queues.kt:when (settlement) { Settlement.Ack -&gt; message.ack() is Settlement.Retry -&gt; { val options: dynamic = js("({})") options.delaySeconds = ceil(settlement.after.inWholeMilliseconds / 1000.0).toInt() message.retry(options) } }</ID>
+    <ID>BlankLineBetweenWhenConditions:RouteGate.kt:when (this) { is RouteGate.Public -&gt; null is RouteGate.Caller -&gt; try { authenticate(request, env) } catch (cancelled: CancellationException) { throw cancelled } catch (_: Throwable) { null } }</ID>
+    <ID>BlankLineBetweenWhenConditions:Sql.kt:when (val token = template[index + 1]) { '%' -&gt; query.append('%') 'I' -&gt; query.appendIdentifier(arguments.requireArgument(argumentIndex++).asSqlIdentifier()) 'V' -&gt; query.appendValue(arguments.requireArgument(argumentIndex++), params, dialect) 'L' -&gt; { val values = arguments.requireArgument(argumentIndex++).asSqlValues() require(values.isNotEmpty()) { "SQL value lists cannot be empty" } values.forEachIndexed { valueIndex, value -&gt; if (valueIndex &gt; 0) { query.append(", ") } query.appendValue(value, params, dialect) } } else -&gt; error("Unsupported SQL template token %$token") }</ID>
+    <ID>BlankLineBetweenWhenConditions:SqlRow.kt:when (value) { null -&gt; JsonNull is JsonElement -&gt; value is Map&lt;*, *&gt; -&gt; value.entries.associate { (key, nested) -&gt; key.toString() to nested }.toJsonObject() is Iterable&lt;*&gt; -&gt; JsonArray(value.map(::valueToJsonElement)) is Array&lt;*&gt; -&gt; JsonArray(value.map(::valueToJsonElement)) is Boolean -&gt; JsonPrimitive(value) is Int -&gt; JsonPrimitive(value) is Long -&gt; JsonPrimitive(value) is Float -&gt; JsonPrimitive(value) is Double -&gt; JsonPrimitive(value) is Number -&gt; JsonPrimitive(value.toDouble()) else -&gt; when { isJsDate(value) -&gt; JsonPrimitive(jsDateIsoString(value)) isJsArray(value) -&gt; dynamicArrayToJson(value) isPlainJsObject(value) -&gt; dynamicObjectToJson(value) else -&gt; JsonPrimitive(value.toString()) } }</ID>
+    <ID>BlankLineBetweenWhenConditions:SqlRow.kt:when (value) { null -&gt; null is JsonObject -&gt; value.mapValues { (_, nested) -&gt; nested } is Map&lt;*, *&gt; -&gt; value.entries.associate { (key, nested) -&gt; key.toString() to nested } else -&gt; if (isPlainJsObject(value)) { dynamicKeys(value).associateWith { key -&gt; value.asDynamic()[key] } } else { null } }</ID>
+    <ID>ComplexCondition:WorkerJwtVerifier.kt:WorkerJwtVerifier$!signatureValid &amp;&amp; !refreshed &amp;&amp; jwksJson.isNullOrBlank() &amp;&amp; nowMillis() - held.fetchedAtMillis &gt;= 60_000</ID>
+    <ID>CyclomaticComplexMethod:IdTokenVerifier.kt:IdTokenVerifier$private suspend fun keys: dynamic</ID>
+    <ID>CyclomaticComplexMethod:IdTokenVerifier.kt:IdTokenVerifier$suspend fun verify: VerifiedIdentity?</ID>
+    <ID>CyclomaticComplexMethod:PostgresWireTest.kt:FakePostgres$private fun serve</ID>
+    <ID>CyclomaticComplexMethod:SqlRow.kt:private fun valueToJsonElement: JsonElement</ID>
+    <ID>CyclomaticComplexMethod:WorkerJwtVerifier.kt:WorkerJwtVerifier$private suspend fun loadJwks: HeldJwks?</ID>
+    <ID>CyclomaticComplexMethod:WorkerJwtVerifier.kt:WorkerJwtVerifier$suspend fun verify: VerifiedToken?</ID>
+    <ID>EmptyClassBlock:Cloudflare.kt:Cloudflare${ }</ID>
+    <ID>EnterpriseNoiseName:Graph.kt:GraphGateway</ID>
+    <ID>FinalNewline:Cloudflare.kt:dev.shibasis.reaktor.cloudflare.Cloudflare.kt</ID>
+    <ID>ForbiddenCoroutineApi:Contracts.kt:GlobalScope</ID>
+    <ID>ForbiddenCoroutineApi:Http.kt:GlobalScope</ID>
+    <ID>ForbiddenCoroutineApi:JsExportSupport.kt:GlobalScope</ID>
+    <ID>ForbiddenCoroutineApi:Mcp.kt:GlobalScope</ID>
+    <ID>ForbiddenCoroutineApi:PartyServer.kt:GlobalScope</ID>
+    <ID>ForbiddenCoroutineApi:PartyServer.kt:PartyServerDelegate$GlobalScope</ID>
+    <ID>ForbiddenCoroutineApi:Queues.kt:GlobalScope</ID>
+    <ID>FunctionLiteral:BindingEngine.kt:DurableObjectEngine$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Bindings.kt:CloudflareContext$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ClickHouse.kt:ClickHouse$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ClickHouseInsertTest.kt:ClickHouseInsertTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:CloudflarePlace.kt:CloudflarePlace$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:CloudflareWorkflowsTest.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:CloudflareWorkflowsTest.kt:Proof$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Contracts.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:D1.kt:D1Database$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:D1ObjectDatabase.kt:D1ObjectDatabase$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:D1WorkStoreTest.kt:D1WorkStoreTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:DurableObjects.kt:CloudflareWorkerRequest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:DurableObjects.kt:DurableObjectStorage$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:DurableObjects.kt:DurableObjectStub$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Http.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Kv.kt:KvNamespace$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:PartyServer.kt:PartyServerConnection$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:PartyServer.kt:PartyServerRoom$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Postgres.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Postgres.kt:PostgresDatabase$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:PostgresSecureDirectory.kt:PostgresSecureDirectory$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:PostgresWireTest.kt:FakePostgres$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:PostgresWireTest.kt:PostgresWireTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:R2.kt:R2Bucket$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:RequestContextTest.kt:RequestContextTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:RouteGateTest.kt:RouteGateTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Router.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Services.kt:WorkerService$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Sockets.kt:PartySockets$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Vector.kt:VectorIndex$&lt;anonymous&gt;</ID>
+    <ID>ImportOrdering:GraphStorage.kt:import dev.shibasis.reaktor.graph.ResourceNode import dev.shibasis.reaktor.graph.resourcePorts import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.NodeKind import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.service.contract.ResourceAccess</ID>
+    <ID>ImportOrdering:WorkerJwtVerifierTest.kt:import kotlinx.coroutines.GlobalScope import kotlinx.coroutines.async import kotlinx.coroutines.awaitAll import kotlinx.coroutines.coroutineScope import kotlinx.coroutines.await import kotlinx.coroutines.promise import kotlin.js.Promise import kotlin.test.*</ID>
+    <ID>Indentation:D1ObjectDatabase.kt:D1ObjectDatabase$ </ID>
+    <ID>Indentation:PostgresSecureDirectory.kt:PostgresSecureDirectory$ </ID>
+    <ID>Indentation:R2.kt:R2Bucket$ </ID>
+    <ID>Indentation:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$ </ID>
+    <ID>LargeClass:PostgresSecureDirectory.kt:PostgresSecureDirectory : SecureDirectoryApi</ID>
+    <ID>LongMethod:D1WorkStoreTest.kt:D1WorkStoreTest$@Test fun runRecordsFenceConcurrentWritersAndSurviveHostReconstruction</ID>
+    <ID>LongMethod:Mcp.kt:@OptIn(DelicateCoroutinesApi::class) fun Hono.mcp: Hono</ID>
+    <ID>LongMethod:PostgresSecureDirectory.kt:PostgresSecureDirectory$private suspend fun DirectorySession.lookupDevices: List&lt;DirectoryDevice&gt;</ID>
+    <ID>LongMethod:PostgresWireTest.kt:FakePostgres$private fun serve</ID>
+    <ID>LongMethod:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$@Test fun isolatedPostgresExercisesClaimsOrderingOwnershipAndRollback</ID>
+    <ID>LoopWithTooManyJumpStatements:PostgresWireTest.kt:FakePostgres$while</ID>
+    <ID>LoopWithTooManyJumpStatements:WorkerJwtVerifier.kt:WorkerJwtVerifier$for</ID>
+    <ID>MatchingDeclarationName:GraphIngress.kt:DurableObjectIngress : BasicNodeShapeAttributes</ID>
+    <ID>MatchingDeclarationName:MiniflareBindings.kt:Miniflare</ID>
+    <ID>MatchingDeclarationName:Queues.kt:QueueLink : Link</ID>
+    <ID>MatchingDeclarationName:R2FileAdapter.kt:CloudflareR2FileAdapter : FileAdapter</ID>
+    <ID>MatchingDeclarationName:Services.kt:WorkerService</ID>
+    <ID>MatchingDeclarationName:Sockets.kt:PartySockets</ID>
+    <ID>MaxLineLength:BindingEngine.kt:BindingEngine$FetchRoute(CloudflareWorkers.env[binding] ?: error("Missing Cloudflare service binding '$binding'"), url.toString())</ID>
+    <ID>MaxLineLength:BindingEngine.kt:DurableObjectEngine$val rest = segments.drop(1).joinToString("/", prefix = "/") + url.encodedQuery.takeIf { it.isNotEmpty() }?.let { "?$it" }.orEmpty()</ID>
+    <ID>MaxLineLength:BindingEngine.kt:fun durableObjectUrl: String</ID>
+    <ID>MaxLineLength:Bindings.kt:CloudflareContext$(executionContextOrNull ?: error("Execution context is only available on request-bound CloudflareContext")).waitUntil(promise)</ID>
+    <ID>MaxLineLength:Bindings.kt:CloudflareContext$fun</ID>
+    <ID>MaxLineLength:Bindings.kt:CloudflareContext$fun durableObjectOrNull: DurableObjectNamespace?</ID>
+    <ID>MaxLineLength:Bindings.kt:CloudflareContext$fun requireDurableObjects: DurableObjectNamespace</ID>
+    <ID>MaxLineLength:Bindings.kt:CloudflareContext$fun serviceOrNull: WorkerService?</ID>
+    <ID>MaxLineLength:Bindings.kt:CloudflareContext$internal fun hyperdriveOrNull: HyperdriveConfig?</ID>
+    <ID>MaxLineLength:Bindings.kt:CloudflareContext$internal fun requireHyperdrive: HyperdriveConfig</ID>
+    <ID>MaxLineLength:Bindings.kt:Hono$fun fetch: dynamic</ID>
+    <ID>MaxLineLength:Bindings.kt:RawVectorizeIndex$fun query: Promise&lt;RawVectorizeMatches&gt;</ID>
+    <ID>MaxLineLength:CanonicalUuidTest.kt:CanonicalUuidTest$listOf(null, "", "garbage", id.uppercase(), "{$id}", id.replace("-", ""), " $id", "$id ", "$id\n", "${id}0", "urn:uuid:$id")</ID>
+    <ID>MaxLineLength:ClickHouse.kt:ClickHouse$if (deduplicationToken != null) append(" SETTINGS async_insert=0, insert_deduplicate=1, insert_deduplication_token='").append(deduplicationToken).append("'")</ID>
+    <ID>MaxLineLength:ClickHouse.kt:ClickHouse$require(deduplicationToken == null || deduplicationToken.matches(Regex("[A-Za-z0-9_-]{1,256}"))) { "Invalid ClickHouse insert identity" }</ID>
+    <ID>MaxLineLength:ClickHouse.kt:return if (trimmed.contains(Regex("\\bFORMAT\\s+\\w+\\s*$", RegexOption.IGNORE_CASE))) trimmed else "$trimmed FORMAT $format"</ID>
+    <ID>MaxLineLength:ClickHouseInsertTest.kt:ClickHouseInsertTest$assertFailsWith&lt;IllegalArgumentException&gt; { fixture.client.insertJsonEachRow("fixture.events", listOf("{}"), token) }</ID>
+    <ID>MaxLineLength:ClickHouseInsertTest.kt:ClickHouseInsertTest$assertTrue(fixture.bodies.first().contains("async_insert=0, insert_deduplicate=1, insert_deduplication_token='client_abc123'"))</ID>
+    <ID>MaxLineLength:CloudflareApi.kt:DurableObjectBinding$class</ID>
+    <ID>MaxLineLength:CloudflarePlace.kt:CloudflarePlace$code(request?.cf?.colo, Colo).let { colo -&gt; if (colo.isEmpty()) FleetPlace() else edge(colo, PlaceSource.Request) }</ID>
+    <ID>MaxLineLength:CloudflarePlace.kt:CloudflarePlace$fun</ID>
+    <ID>MaxLineLength:CloudflarePlace.kt:CloudflarePlace$private fun edge</ID>
+    <ID>MaxLineLength:CloudflarePlace.kt:CloudflarePlace$return</ID>
+    <ID>MaxLineLength:CloudflarePlace.kt:CloudflarePlace$val inWorkers: Boolean = js("typeof navigator !== 'undefined' &amp;&amp; navigator.userAgent === 'Cloudflare-Workers'") as Boolean</ID>
+    <ID>MaxLineLength:CloudflarePlace.kt:CloudflarePlace$val response = js("fetch('https://www.cloudflare.com/cdn-cgi/trace', { signal: AbortSignal.timeout(2000) })").unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await()</ID>
+    <ID>MaxLineLength:CloudflarePlaceTest.kt:CloudflarePlaceTest$CloudflarePlace.caller(js("({ cf: { country: 'IN', city: 'Mumbai', latitude: '19.07', longitude: '72.88' } })"))</ID>
+    <ID>MaxLineLength:CloudflarePlaceTest.kt:CloudflarePlaceTest$assertEquals</ID>
+    <ID>MaxLineLength:CloudflarePlaceTest.kt:CloudflarePlaceTest$assertEquals(FleetPlace(provider = "Cloudflare", colo = "BOM", locatedBy = listOf(PlaceSource.Request)), CloudflarePlace.serving(mumbai))</ID>
+    <ID>MaxLineLength:CloudflarePlaceTest.kt:CloudflarePlaceTest$private val mumbai: dynamic = js("({ cf: { colo: 'BOM', country: 'IN', city: 'Mumbai', latitude: '19.07', longitude: '72.88', postalCode: '400001', region: 'Maharashtra' } })")</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:"/approve" -&gt; proof.host.signal(key, proof.chores.approval, url.searchParams.get("by") as String).let { "approved" }</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$ProofFs.writeFileSync("$directory/js-joda.mjs", ProofFs.readFileSync(joda.substringBeforeLast('/') + "/js-joda.esm.js", "utf8"))</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$ProofFs.writeFileSync("$directory/quiet.mjs", "globalThis.describe = () =&gt; {}; globalThis.it = () =&gt; {}; globalThis.xdescribe = () =&gt; {}; globalThis.xit = () =&gt; {};\n")</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$ProofFs.writeFileSync("$directory/test.mjs", DynamicImport.replace(bundled) { "Promise.reject(new Error('${it.groupValues[1]} is not available inside workerd'))" })</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$clause.startsWith("{") -&gt; clause.trim('{', '}', ' ').split(',').map { "export function ${it.trim().substringBefore(' ')}() $unavailable" }</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$println("reaktor-work wake latency on workerd: ${checkNotNull(rest.endedAtMillis) - checkNotNull(rest.startedAtMillis) - 2_000} ms after the timer was due")</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$val executions = D1Database(host.getD1Database("DB").await()).rawRows("SELECT name FROM executions ORDER BY rowid").map { it.requireString("name") }</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$val response: dynamic = host.asDynamic().dispatchFetch("http://proof$path").unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await()</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$val retried = until(host, "chores-1") { it.step("fetch").state == StepState.Succeeded &amp;&amp; it.step("rest").state == StepState.Succeeded }</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:Proof$val</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:Proof$val chores = graph.Node { Chores(it) { name -&gt; database.execute("INSERT INTO executions (name) VALUES (%V)", name) } }</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:else -&gt; proof.work.run(proof.chores, key).record()?.let { json.encodeToString(RunRecord.serializer(), it) } ?: "null"</ID>
+    <ID>MaxLineLength:CloudflareWorkflowsTest.kt:private</ID>
+    <ID>MaxLineLength:Contracts.kt:entry[0].toString() to if (js("Array.isArray(values)") as Boolean) (values as Array&lt;dynamic&gt;).map { it.toString() } else listOf(values.toString())</ID>
+    <ID>MaxLineLength:Contracts.kt:fun Hono.mount: Hono</ID>
+    <ID>MaxLineLength:Contracts.kt:fun bindingLink: HttpLink</ID>
+    <ID>MaxLineLength:Contracts.kt:fun durableObjectLink: HttpLink</ID>
+    <ID>MaxLineLength:Contracts.kt:get() = cloudflareOrNull ?: error("${subject} did not arrive through a Cloudflare adapter, so it has no Cloudflare context")</ID>
+    <ID>MaxLineLength:Contracts.kt:private</ID>
+    <ID>MaxLineLength:Contracts.kt:val Exchange&lt;*, *&gt;.cloudflareOrNull: CloudflareContext? get() = attributes[CloudflareContextAttribute] as? CloudflareContext</ID>
+    <ID>MaxLineLength:Contracts.kt:val inbound = Inbound(toStringMap(context.req.param()), toListMap(context.req.queries()), toStringMap(context.req.header()), body, attributes)</ID>
+    <ID>MaxLineLength:Contracts.kt:val outbound = dispatch(method, request.path, Inbound(query = request.queries, headers = request.headers, body = request.text().ifEmpty { null }, attributes = attributes))</ID>
+    <ID>MaxLineLength:CorsTracePropagationTest.kt:CorsTracePropagationTest$assertEquals((listOf("authorization", "traceparent", "baggage") + Metadata.Sent.map(String::lowercase)).distinct(), allowed)</ID>
+    <ID>MaxLineLength:CorsTracePropagationTest.kt:CorsTracePropagationTest$val allowed = (response.headers.get("access-control-allow-headers") as String).lowercase().split(',').map(String::trim)</ID>
+    <ID>MaxLineLength:CorsTracePropagationTest.kt:CorsTracePropagationTest$val app = Hono().cors(CorsPolicy(listOf("GET", "OPTIONS"), listOf("Content-Type"), 86400, "https://bestbuds.ai"))</ID>
+    <ID>MaxLineLength:CorsTracePropagationTest.kt:CorsTracePropagationTest$val app = Hono().cors(CorsPolicy(listOf("POST", "OPTIONS"), listOf("Authorization", "TraceParent", "BAGGAGE"), 60))</ID>
+    <ID>MaxLineLength:CorsTracePropagationTest.kt:CorsTracePropagationTest$val request: dynamic = js("new Request('https://fixture.invalid/', {method:'OPTIONS', headers:{Origin:'https://bestbuds.ai', 'Access-Control-Request-Method':'GET', 'Access-Control-Request-Headers':'traceparent,baggage'}})")</ID>
+    <ID>MaxLineLength:CorsTracePropagationTest.kt:CorsTracePropagationTest$val request: dynamic = js("new Request('https://fixture.invalid/', {method:'OPTIONS', headers:{Origin:'https://bestbuds.ai', 'Access-Control-Request-Method':'POST', 'Access-Control-Request-Headers':'authorization,traceparent,baggage'}})")</ID>
+    <ID>MaxLineLength:D1.kt:D1Database$return</ID>
+    <ID>MaxLineLength:D1.kt:D1Database$val</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$check</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$class</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$else</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$mutation</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$mutation("CREATE TABLE IF NOT EXISTS $table (store_name TEXT NOT NULL, key TEXT NOT NULL, value TEXT NOT NULL, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, PRIMARY KEY(store_name,key))")</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$mutation(ObjectJournalSchema(table, journalStorePrefix).prune, storeName, throughSequence, storeName, olderThanMillis, throughSequence + 1)</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$override suspend</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$override suspend fun clearRaw</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$override suspend fun deleteRaw</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$require(journalStorePrefix != null &amp;&amp; storeName.startsWith(journalStorePrefix)) { "Store was not opted into retained changes" }</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$return</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$return StoredObject(key, value, store, row.requireString("created_at").toLong(), row.requireString("updated_at").toLong(), payload.encodeToByteArray().size.toLong())</ID>
+    <ID>MaxLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$return d1.rawFirstOrNull(SqlStatement("SELECT * FROM $table WHERE store_name=? AND key=?", arrayOf(storeName, key)))?.let { decode(it, serializer) }</ID>
+    <ID>MaxLineLength:D1SyncLog.kt:D1SyncLog$"SELECT store, key, value, hlc, device, seq FROM sync_ops WHERE account = %V AND seq &gt; %V ORDER BY seq LIMIT %V"</ID>
+    <ID>MaxLineLength:D1WorkStoreTest.kt:D1WorkStoreTest$assertTrue(runCatching { recovered.replace(current, finished) }.isFailure, "A journal failure must roll back the record update")</ID>
+    <ID>MaxLineLength:D1WorkStoreTest.kt:D1WorkStoreTest$database.execute("CREATE TRIGGER reject_journal BEFORE INSERT ON object_db_work_changes BEGIN SELECT RAISE(ABORT, 'journal unavailable'); END")</ID>
+    <ID>MaxLineLength:D1WorkStoreTest.kt:D1WorkStoreTest$store</ID>
+    <ID>MaxLineLength:D1WorkStoreTest.kt:D1WorkStoreTest$val</ID>
+    <ID>MaxLineLength:D1WorkStoreTest.kt:D1WorkStoreTest$val store = ObjectWorkStore(D1ObjectDatabase(D1Database(host.getD1Database("DB").await()), "work", ObjectWorkStore.JOURNAL_PREFIX))</ID>
+    <ID>MaxLineLength:DurableObjects.kt:CloudflareWorkerRequest$js("new URL(url)").searchParams.forEach { value: String, name: String -&gt; getOrPut(name) { mutableListOf() } += value }</ID>
+    <ID>MaxLineLength:DurableObjects.kt:CloudflareWorkerRequest$val</ID>
+    <ID>MaxLineLength:DurableObjects.kt:DurableObjectStorage$execute("put", dev.shibasis.reaktor.service.contract.Effect.ProductionReversibleWrite) { raw.put(key, value).await(); Unit }</ID>
+    <ID>MaxLineLength:DurableObjects.kt:DurableObjectStorage$fun</ID>
+    <ID>MaxLineLength:DurableObjects.kt:DurableObjectStorage$private suspend</ID>
+    <ID>MaxLineLength:DurableObjects.kt:DurableObjectStorage$suspend</ID>
+    <ID>MaxLineLength:DurableObjects.kt:DurableObjectStub$bindingWrite(bindingName, "fetch") { CloudflareResponse(raw.fetch(url, requestInit(method, body, headers)).await()) }</ID>
+    <ID>MaxLineLength:DurableObjects.kt:DurableObjectStub$val response = (if (argument == null) raw.asDynamic()[method]() else raw.asDynamic()[method](argument, maxRows)).unsafeCast&lt;Promise&lt;Any?&gt;&gt;()</ID>
+    <ID>MaxLineLength:Http.kt:CloudflareFormData$val isFile = js("typeof value === 'object' &amp;&amp; value !== null &amp;&amp; typeof value.arrayBuffer === 'function'") as Boolean</ID>
+    <ID>MaxLineLength:Http.kt:val call = trace?.let { ServiceCall(it, null, if (session == null) emptyMap() else mapOf(ServiceCall.SessionAttribute to session)) }</ID>
+    <ID>MaxLineLength:HttpRequestTextTest.kt:HttpRequestTextTest$val body = js("new ReadableStream({start(controller) { for (const chunk of chunks) controller.enqueue(new Uint8Array(chunk)); controller.close(); }})")</ID>
+    <ID>MaxLineLength:HttpRequestTextTest.kt:HttpRequestTextTest$val raw = js("new Request('https://example.invalid', {method:'POST', body:body, duplex:'half'})").unsafeCast&lt;RawWorkerRequest&gt;()</ID>
+    <ID>MaxLineLength:IdTokenVerifierTest.kt:IdTokenVerifierTest$listOf(IdentityProvider("google", setOf(issuer), "https://unused.invalid", setOf(audience), jwksJson = keys.jwks))</ID>
+    <ID>MaxLineLength:IdTokenVerifierTest.kt:IdTokenVerifierTest$val payload = """{"iss":"$iss","aud":"$aud","sub":"$sub","email":"a@example.com","iat":$now,"exp":${now + expiresIn}}"""</ID>
+    <ID>MaxLineLength:IdTokenVerifierTest.kt:js("Buffer.from(text, 'utf8').toString('base64').replace(/\\+/g,'-').replace(/\\//g,'_').replace(/=+$/,'')").unsafeCast&lt;String&gt;()</ID>
+    <ID>MaxLineLength:IdTokenVerifierTest.kt:js("crypto.subtle.generateKey({name:'RSASSA-PKCS1-v1_5',modulusLength:2048,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'},true,['sign','verify'])")</ID>
+    <ID>MaxLineLength:IdTokenVerifierTest.kt:js("crypto.subtle.sign({name:'RSASSA-PKCS1-v1_5'}, key, new TextEncoder().encode(input)).then(function(s){return Buffer.from(new Uint8Array(s)).toString('base64').replace(/\\+/g,'-').replace(/\\//g,'_').replace(/=+$/,'');})")</ID>
+    <ID>MaxLineLength:Kv.kt:KvNamespace$val stream = bindingRead&lt;dynamic&gt;(bindingName, "get-stream") { raw.asDynamic().get(key, "stream").unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await() } ?: return null</ID>
+    <ID>MaxLineLength:PartyServer.kt:PartyServerConnection$stateElementOrNull?.let { state -&gt; runCatching { json.decodeFromJsonElement(kSerializer&lt;T&gt;(), state) }.getOrNull() }</ID>
+    <ID>MaxLineLength:PartyServer.kt:PartyServerDelegate$protected open val callbackContext: kotlin.coroutines.CoroutineContext get() = kotlin.coroutines.EmptyCoroutineContext</ID>
+    <ID>MaxLineLength:PartyServer.kt:PartyServerRoom$return iterableToList(iterable).map { value -&gt; PartyServerConnection(value.unsafeCast&lt;RawPartyServerConnection&gt;()) }</ID>
+    <ID>MaxLineLength:Postgres.kt:PostgresDatabase$promise { PostgresDatabase(connection, transactional = true, bindingName = bindingName, serializers = serializers).block() }</ID>
+    <ID>MaxLineLength:Postgres.kt:PostgresDatabase$val described = signature?.let(::describedTypes)?.let { types -&gt; runCatching { statement.described(types, serializers) }.getOrNull() }</ID>
+    <ID>MaxLineLength:Postgres.kt:PostgresDatabase$val signature = if (statement.params.isNotEmpty() &amp;&amp; serializers != null) statement.signature(bindingName) else null</ID>
+    <ID>MaxLineLength:Postgres.kt:if (describedParameterTypes.size &gt; DescribedStatementLimit) describedParameterTypes.remove(describedParameterTypes.keys.first())</ID>
+    <ID>MaxLineLength:Postgres.kt:params.joinToString(",", prefix = "${bindingName.orEmpty()}\n", postfix = "\n") { declaredType(it).toString() } + query</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:DirectorySession$fun withDatabase</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$.</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$DirectoryDevice(registration.deviceId, userId, credential, registration.signatureKey, registration.cipherSuite)</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$DirectoryKeyPackage(device, row.requireString("ref"), bytes(row, "bytes"), row.requireBoolean("last_resort"))</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$bytes(existing, "bytes").contentEquals(publication.commit)</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$database.string("epoch", "SELECT e2ee_epoch::text AS epoch FROM chats WHERE id = %V::uuid", canonicalUuidOrNull(conversationId))?.toLong()</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$if (updated == null) return@transaction CommitAcceptance(false, currentEpoch(this, publication.conversationId))</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$private fun identifier</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$protected open suspend</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$publication.commit</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$publication.removed.isEmpty()</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$val</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$val oldRoster = previous?.let { json.decodeFromString&lt;Set&lt;String&gt;&gt;(it.requireString("roster")) }.orEmpty()</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$valid((publication.added - publication.senderDeviceId).all { added -&gt; publication.welcomes.any { it.deviceId == added } })</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$valid(it.deviceId in publication.added &amp;&amp; it.conversationId == publication.conversationId &amp;&amp; it.epoch == publication.epoch &amp;&amp; it.bytes.isNotEmpty())</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$valid(oldRoster.containsAll(publication.removed) &amp;&amp; (selfResync || publication.added.intersect(oldRoster).isEmpty()))</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$valid(publication.commit.size.toLong() + publication.groupInfo.size + publication.welcomes.sumOf { it.bytes.size.toLong() } &lt;= 16777216)</ID>
+    <ID>MaxLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$valid(publication.previousEpoch?.let { it &gt;= 0 &amp;&amp; publication.epoch == it + 1 } ?: (publication.epoch == 1L))</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:FakePostgres$declared = List(body.readInt16BE(query + 1).unsafeCast&lt;Int&gt;()) { body.readUInt32BE(query + 3 + it * 4).unsafeCast&lt;Int&gt;() }</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:FakePostgres$if (length &lt; 0) null else body.toString("utf8", at, at + length).unsafeCast&lt;String&gt;().also { at += length }</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:FakePostgres$replies.add(frame('E', text("S"), cstring("ERROR"), text("C"), cstring("22P02"), text("M"), cstring("invalid input"), WireBuffer.alloc(1)))</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:FakePostgres$replies.add(frame('T', int16(1), cstring("v"), int32(0), int16(0), int32(25), int16(-1), int32(-1), int16(0)))</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:FakePostgres$socket.write(WireBuffer.concat(arrayOf(frame('R', int32(0)), frame('K', int32(7), int32(11)), frame('Z', text("I")))))</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:FakePostgres$val cell = if (value == null) int32(-1) else WireBuffer.concat(arrayOf(int32(WireBuffer.byteLength(value, "utf8").unsafeCast&lt;Int&gt;()), text(value)))</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:FakePostgres$val types = declared.mapIndexed { index, declaredType -&gt; int32(if (declaredType == 0) resolved.getOrElse(index) { 25 } else declaredType) }</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:PostgresWireTest$"2026-11-25T10:00:00.123456+05:30"</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:PostgresWireTest$"SELECT %V AS at, %V AS flag, %V AS plain, %V AS absent, %V AS list, %V AS big, %V AS date, %V AS yes"</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:PostgresWireTest$assertEquals("\"{\\\"a\\\":1}\"", rawRows("SELECT %V::jsonb AS wire_json", """{"a":1}""").single().string("v"))</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:PostgresWireTest$listOf("2026-11-25T04:30:00.123Z", "f", injection, null, "a,b", "9007199254740993", "1970-01-01T00:00:00.000Z", "t")</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:PostgresWireTest$listOf&lt;Any&gt;("x", "x", true, true).map { value -&gt; server.roundTrips { rawRows("SELECT %V AS wire_declared", value) } }</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:PostgresWireTest$transaction { server.roundTrips { assertEquals(id, rawRows("SELECT %V AS wire_transaction", id).single().string("v")) } }</ID>
+    <ID>MaxLineLength:PostgresWireTest.kt:PostgresWireTest$val trips = server.roundTrips { failed = runCatching { rawRows("SELECT %V AS wire_failure", value) }.isFailure }</ID>
+    <ID>MaxLineLength:Queues.kt:QueueLink$val queue: dynamic = context?.raw(binding) ?: CloudflareWorkers.env[binding] ?: error("Missing Cloudflare queue binding '$binding'")</ID>
+    <ID>MaxLineLength:R2.kt:R2Bucket$return R2ListResult(objects, result.truncated, result.cursor, (result.asDynamic().delimitedPrefixes as? Array&lt;String&gt;)?.toList().orEmpty())</ID>
+    <ID>MaxLineLength:R2.kt:R2Bucket$return bindingRead(bindingName, "get-range") { raw.asDynamic().get(key, options).unsafeCast&lt;Promise&lt;RawR2ObjectBody?&gt;&gt;().await()?.let(::R2ObjectBody) }</ID>
+    <ID>MaxLineLength:R2.kt:R2Bucket$suspend</ID>
+    <ID>MaxLineLength:R2.kt:R2Bucket$val page = bindingRead&lt;dynamic&gt;(bindingName, "list") { raw.asDynamic().list(options).unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await() }</ID>
+    <ID>MaxLineLength:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$for (n in 1..8) assertEquals(n.toString(16).padStart(32, '0') to n.toString(16).padStart(32, '0'), seen["raw-$n"])</ID>
+    <ID>MaxLineLength:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$val request: dynamic = js("new Request('https://fixture.invalid/raw', {headers:{traceparent:'00-00000000000000000000000000000000-2222222222222222-01', baggage:'reaktor-session=private@example.invalid'}})")</ID>
+    <ID>MaxLineLength:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$val request: dynamic = js("new Request('https://fixture.invalid/raw', {headers:{traceparent:'00-11111111111111111111111111111111-2222222222222222-01', baggage:'reaktor-session=raw-session'}})")</ID>
+    <ID>MaxLineLength:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$val request: dynamic = js("new Request('https://fixture.invalid/raw', {headers:{traceparent:header, baggage:'reaktor-session='+session}})")</ID>
+    <ID>MaxLineLength:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$val response = app.fetch(request, js("({})"), js("({waitUntil:function(){}})")).unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await()</ID>
+    <ID>MaxLineLength:RouteGate.kt:allowed</ID>
+    <ID>MaxLineLength:RouteGate.kt:fun RouteGate.serves: ServedRoute</ID>
+    <ID>MaxLineLength:RouteGate.kt:val</ID>
+    <ID>MaxLineLength:RouteGateTest.kt:RouteGateTest$.</ID>
+    <ID>MaxLineLength:RouteGateTest.kt:RouteGateTest$assertEquals(ServedRoute("GET", "/_data/probe", gate = "prober only"), served.single { it.path == "/_data/probe" })</ID>
+    <ID>MaxLineLength:RouteGateTest.kt:RouteGateTest$assertEquals(ServedRoute("GET", "/api/inside", gate = "nested", public = true), served.single { it.path == "/api/inside" })</ID>
+    <ID>MaxLineLength:RouteGateTest.kt:RouteGateTest$assertEquals(listOf("GET /inspect"), served.filter { it.kind == RouteKind.Contract }.map { "${it.method} ${it.path}" })</ID>
+    <ID>MaxLineLength:RouteGateTest.kt:RouteGateTest$private</ID>
+    <ID>MaxLineLength:RouteGateTest.kt:RouteGateTest$private fun gate</ID>
+    <ID>MaxLineLength:RouteGateTest.kt:RouteGateTest$val app = Hono().get("/_reaktor/operations/:operation", gate(prober)) { seen = caller; text(requireParam("operation")) }</ID>
+    <ID>MaxLineLength:RouteGateTest.kt:RouteGateTest$val call = ServiceCall(TraceContext.root(), null, mapOf(ServiceCall.IslandAttribute to "data-probe", RouteAccess.Attribute to access))</ID>
+    <ID>MaxLineLength:Router.kt:val respond: (HonoContext) -&gt; dynamic = { failureResponse(status, status.name.lowercase().replace('_', ' ').replaceFirstChar(Char::uppercase)) }</ID>
+    <ID>MaxLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$assertTrue(runCatching { alice.publishPackages(KeyPackagePublication(a.deviceId, listOf(PublishedKeyPackage("revoked", byteArrayOf(1))))) }.isFailure)</ID>
+    <ID>MaxLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$bob.publishPackages(KeyPackagePublication(tablet.deviceId, listOf(PublishedKeyPackage("tablet-1", byteArrayOf(9), lastResort = true))))</ID>
+    <ID>MaxLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$rawRows("UPDATE chat_members SET left_at = now() WHERE chat_id = %V::uuid AND user_id = 'lock-probe'", id)</ID>
+    <ID>MaxLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$val claims = coroutineScope { listOf(async { alice.claimPackages(lookup) }, async { bob.claimPackages(lookup) }).map { it.await() } }</ID>
+    <ID>MaxLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$val raced = coroutineScope { listOf(async { alice.publishCommit(pa) }, async { bob.publishCommit(pb) }).map { it.await() } }</ID>
+    <ID>MaxLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest.&lt;no name provided&gt;$override suspend fun announce</ID>
+    <ID>MaxLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest.&lt;no name provided&gt;.&lt;no name provided&gt;$"SELECT user_id FROM chat_members WHERE chat_id::text = %V AND user_id = %V AND left_at IS NULL"</ID>
+    <ID>MaxLineLength:ServiceAuthTest.kt:ServiceAuthTest$private</ID>
+    <ID>MaxLineLength:Services.kt:WorkerService$check(jsTypeOf(target[method]) == "function") { "Missing RPC method '$method' on binding '${bindingName ?: "service"}'" }</ID>
+    <ID>MaxLineLength:Sockets.kt:PartySockets$graph.socket(sender.id, exposed, cloudflare?.let { mapOf(CloudflareContextAttribute to it) }.orEmpty()) { sender.send(it) }</ID>
+    <ID>MaxLineLength:Sockets.kt:PartySockets$suspend</ID>
+    <ID>MaxLineLength:SqlRowTest.kt:SqlRowTest$assertEquals(JsonArray(listOf(JsonPrimitive("a"), JsonPrimitive("b"))), Json.parseToJsonElement(row.jsonText("tags")!!))</ID>
+    <ID>MaxLineLength:Vector.kt:VectorIndex$bindingWrite(bindingName, "insert") { raw.insert(vectors.map(VectorRecord::toRaw).toTypedArray()).await().toModel() }</ID>
+    <ID>MaxLineLength:Vector.kt:VectorIndex$bindingWrite(bindingName, "upsert") { raw.upsert(vectors.map(VectorRecord::toRaw).toTypedArray()).await().toModel() }</ID>
+    <ID>MaxLineLength:Vector.kt:VectorIndex$suspend fun describe: JsonElement</ID>
+    <ID>MaxLineLength:WorkerJwtVerifier.kt:importOptions = js("JSON.stringify({kty:jwk.kty,alg:jwk.alg,use:jwk.use,key_ops:jwk.key_ops,ext:jwk.ext,d:jwk.d})").unsafeCast&lt;String&gt;()</ID>
+    <ID>MaxLineLength:WorkerJwtVerifier.kt:js("(function(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var b=atob(s);var n=b.length;var a=new Uint8Array(n);for(var i=0;i&lt;n;i++)a[i]=b.charCodeAt(i);return JSON.parse(new TextDecoder().decode(a));})(seg)")</ID>
+    <ID>MaxLineLength:WorkerJwtVerifier.kt:js("(function(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var b=atob(s);var n=b.length;var a=new Uint8Array(n);for(var i=0;i&lt;n;i++)a[i]=b.charCodeAt(i);return a;})(b64url)")</ID>
+    <ID>MaxLineLength:WorkerJwtVerifier.kt:js("(typeof caches==='undefined'||!caches.default)?Promise.resolve(null):caches.default.match(new Request(key))").unsafeCast&lt;Promise&lt;dynamic&gt;&gt;()</ID>
+    <ID>MaxLineLength:WorkerJwtVerifier.kt:js("(typeof caches==='undefined'||!caches.default)?Promise.resolve(null):caches.default.put(new Request(key),new Response(text,{headers:{'Content-Type':'application/json','Cache-Control':'max-age='+ttlSeconds}}))").unsafeCast&lt;Promise&lt;dynamic&gt;&gt;()</ID>
+    <ID>MaxLineLength:WorkerJwtVerifier.kt:js("crypto.subtle.importKey('jwk',jwk,{name:'ECDSA',namedCurve:'P-256'},false,['verify'])").unsafeCast&lt;Promise&lt;Any&gt;&gt;()</ID>
+    <ID>MaxLineLength:WorkerJwtVerifierTest.kt:WorkerJwtVerifierTest$WorkerJwtVerifier("https://fixture.invalid", "https://fixture.invalid/pinned", f.pinned as String)</ID>
+    <ID>MaxLineLength:WorkerJwtVerifierTest.kt:WorkerJwtVerifierTest$assertNotNull(WorkerJwtVerifier("https://fixture.invalid", "https://fixture.invalid/kv-first", kv = kv).verify(token(f, "old")))</ID>
+    <ID>MaxLineLength:WorkersAITest.kt:WorkersAITest$assertEquals("Sure, Thursday works.", recorded.ai.textGeneration("@cf/test/model", "Be brief.", "Thursday?", temperature = 0.3, maxTokens = 320))</ID>
+    <ID>MaximumLineLength:BindingEngine.kt:)</ID>
+    <ID>MaximumLineLength:BindingEngine.kt:BindingEngine$)</ID>
+    <ID>MaximumLineLength:BindingEngine.kt:DurableObjectEngine$)</ID>
+    <ID>MaximumLineLength:Bindings.kt:CloudflareContext$)</ID>
+    <ID>MaximumLineLength:Bindings.kt:CloudflareContext$}</ID>
+    <ID>MaximumLineLength:Bindings.kt:Hono$dynamic</ID>
+    <ID>MaximumLineLength:Bindings.kt:RawVectorizeIndex$&gt;</ID>
+    <ID>MaximumLineLength:CanonicalUuidTest.kt:CanonicalUuidTest$)</ID>
+    <ID>MaximumLineLength:ClickHouse.kt:"</ID>
+    <ID>MaximumLineLength:ClickHouse.kt:ClickHouse$)</ID>
+    <ID>MaximumLineLength:ClickHouse.kt:ClickHouse$}</ID>
+    <ID>MaximumLineLength:ClickHouseInsertTest.kt:ClickHouseInsertTest$)</ID>
+    <ID>MaximumLineLength:ClickHouseInsertTest.kt:ClickHouseInsertTest$}</ID>
+    <ID>MaximumLineLength:CloudflareApi.kt:DurableObjectBinding${</ID>
+    <ID>MaximumLineLength:CloudflarePlace.kt:CloudflarePlace$)</ID>
+    <ID>MaximumLineLength:CloudflarePlace.kt:CloudflarePlace$,</ID>
+    <ID>MaximumLineLength:CloudflarePlace.kt:CloudflarePlace$Boolean</ID>
+    <ID>MaximumLineLength:CloudflarePlace.kt:CloudflarePlace$}</ID>
+    <ID>MaximumLineLength:CloudflarePlaceTest.kt:CloudflarePlaceTest$)</ID>
+    <ID>MaximumLineLength:CloudflarePlaceTest.kt:CloudflarePlaceTest$,</ID>
+    <ID>MaximumLineLength:CloudflareWorkflowsTest.kt:"</ID>
+    <ID>MaximumLineLength:CloudflareWorkflowsTest.kt:,</ID>
+    <ID>MaximumLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$)</ID>
+    <ID>MaximumLineLength:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$}</ID>
+    <ID>MaximumLineLength:CloudflareWorkflowsTest.kt:Proof$,</ID>
+    <ID>MaximumLineLength:CloudflareWorkflowsTest.kt:Proof$}</ID>
+    <ID>MaximumLineLength:CloudflareWorkflowsTest.kt:}</ID>
+    <ID>MaximumLineLength:Contracts.kt:)</ID>
+    <ID>MaximumLineLength:Contracts.kt:CloudflareContext</ID>
+    <ID>MaximumLineLength:Contracts.kt:{</ID>
+    <ID>MaximumLineLength:CorsTracePropagationTest.kt:CorsTracePropagationTest$)</ID>
+    <ID>MaximumLineLength:D1.kt:D1Database$,</ID>
+    <ID>MaximumLineLength:D1.kt:D1Database${</ID>
+    <ID>MaximumLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$)</ID>
+    <ID>MaximumLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$,</ID>
+    <ID>MaximumLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$0</ID>
+    <ID>MaximumLineLength:D1ObjectDatabase.kt:D1ObjectDatabase${</ID>
+    <ID>MaximumLineLength:D1ObjectDatabase.kt:D1ObjectDatabase$}</ID>
+    <ID>MaximumLineLength:D1WorkStoreTest.kt:D1WorkStoreTest$)</ID>
+    <ID>MaximumLineLength:D1WorkStoreTest.kt:D1WorkStoreTest$,</ID>
+    <ID>MaximumLineLength:DurableObjects.kt:CloudflareWorkerRequest$}</ID>
+    <ID>MaximumLineLength:DurableObjects.kt:DurableObjectStorage$)</ID>
+    <ID>MaximumLineLength:DurableObjects.kt:DurableObjectStorage$=</ID>
+    <ID>MaximumLineLength:DurableObjects.kt:DurableObjectStorage$}</ID>
+    <ID>MaximumLineLength:DurableObjects.kt:DurableObjectStub$)</ID>
+    <ID>MaximumLineLength:DurableObjects.kt:DurableObjectStub$}</ID>
+    <ID>MaximumLineLength:Http.kt:CloudflareFormData$Boolean</ID>
+    <ID>MaximumLineLength:Http.kt:}</ID>
+    <ID>MaximumLineLength:HttpRequestTextTest.kt:HttpRequestTextTest$)</ID>
+    <ID>MaximumLineLength:IdTokenVerifierTest.kt:)</ID>
+    <ID>MaximumLineLength:IdTokenVerifierTest.kt:IdTokenVerifierTest$"""</ID>
+    <ID>MaximumLineLength:IdTokenVerifierTest.kt:IdTokenVerifierTest$,</ID>
+    <ID>MaximumLineLength:Kv.kt:KvNamespace$null</ID>
+    <ID>MaximumLineLength:PartyServer.kt:PartyServerConnection$}</ID>
+    <ID>MaximumLineLength:PartyServer.kt:PartyServerDelegate$EmptyCoroutineContext</ID>
+    <ID>MaximumLineLength:PartyServer.kt:PartyServerRoom$}</ID>
+    <ID>MaximumLineLength:Postgres.kt:)</ID>
+    <ID>MaximumLineLength:Postgres.kt:PostgresDatabase$null</ID>
+    <ID>MaximumLineLength:Postgres.kt:PostgresDatabase$}</ID>
+    <ID>MaximumLineLength:Postgres.kt:query</ID>
+    <ID>MaximumLineLength:PostgresSecureDirectory.kt:DirectorySession$)</ID>
+    <ID>MaximumLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$&amp;&amp;</ID>
+    <ID>MaximumLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$)</ID>
+    <ID>MaximumLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$,</ID>
+    <ID>MaximumLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$=</ID>
+    <ID>MaximumLineLength:PostgresSecureDirectory.kt:PostgresSecureDirectory$oldRoster</ID>
+    <ID>MaximumLineLength:PostgresWireTest.kt:FakePostgres$)</ID>
+    <ID>MaximumLineLength:PostgresWireTest.kt:FakePostgres$}</ID>
+    <ID>MaximumLineLength:PostgresWireTest.kt:PostgresWireTest$)</ID>
+    <ID>MaximumLineLength:PostgresWireTest.kt:PostgresWireTest$,</ID>
+    <ID>MaximumLineLength:PostgresWireTest.kt:PostgresWireTest$}</ID>
+    <ID>MaximumLineLength:Queues.kt:QueueLink$)</ID>
+    <ID>MaximumLineLength:R2.kt:R2Bucket$)</ID>
+    <ID>MaximumLineLength:R2.kt:R2Bucket${</ID>
+    <ID>MaximumLineLength:R2.kt:R2Bucket$}</ID>
+    <ID>MaximumLineLength:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$)</ID>
+    <ID>MaximumLineLength:RouteGate.kt:)</ID>
+    <ID>MaximumLineLength:RouteGate.kt:,</ID>
+    <ID>MaximumLineLength:RouteGateTest.kt:RouteGateTest$)</ID>
+    <ID>MaximumLineLength:RouteGateTest.kt:RouteGateTest$,</ID>
+    <ID>MaximumLineLength:RouteGateTest.kt:RouteGateTest$}</ID>
+    <ID>MaximumLineLength:Router.kt:}</ID>
+    <ID>MaximumLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$)</ID>
+    <ID>MaximumLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$}</ID>
+    <ID>MaximumLineLength:SecureDirectorySqlTest.kt:SecureDirectorySqlTest.&lt;no name provided&gt;$}</ID>
+    <ID>MaximumLineLength:ServiceAuthTest.kt:ServiceAuthTest$,</ID>
+    <ID>MaximumLineLength:Services.kt:WorkerService$}</ID>
+    <ID>MaximumLineLength:Sockets.kt:PartySockets${</ID>
+    <ID>MaximumLineLength:Sockets.kt:PartySockets$}</ID>
+    <ID>MaximumLineLength:SqlRowTest.kt:SqlRowTest$)</ID>
+    <ID>MaximumLineLength:Vector.kt:VectorIndex$}</ID>
+    <ID>MaximumLineLength:WorkerJwtVerifier.kt:)</ID>
+    <ID>MaximumLineLength:WorkerJwtVerifier.kt:,</ID>
+    <ID>MaximumLineLength:WorkerJwtVerifierTest.kt:WorkerJwtVerifierTest$)</ID>
+    <ID>MaximumLineLength:WorkersAITest.kt:WorkersAITest$)</ID>
+    <ID>MultiLineIfElse:D1ObjectDatabase.kt:D1ObjectDatabase$SqlStatement("SELECT * FROM $table WHERE store_name=?", arrayOf(storeName))</ID>
+    <ID>MultiLineIfElse:D1ObjectDatabase.kt:D1ObjectDatabase$SqlStatement("SELECT * FROM $table", emptyArray())</ID>
+    <ID>MultiLineIfElse:D1ObjectDatabase.kt:D1ObjectDatabase$mutation("INSERT OR IGNORE INTO $table(store_name,key,value,created_at,updated_at) VALUES(?,?,?,?,?)", storeName, key, encoded, timestamp, timestamp) &gt; 0</ID>
+    <ID>MultiLineIfElse:D1ObjectDatabase.kt:D1ObjectDatabase$mutation("UPDATE $table SET value=?,updated_at=? WHERE store_name=? AND key=? AND value=?", encoded, timestamp, storeName, key, codec.serialize(serializer, expected)) &gt; 0</ID>
+    <ID>MultiLineIfElse:Postgres.kt:PostgresDatabase$ending.await()</ID>
+    <ID>MultiLineIfElse:Postgres.kt:PostgresDatabase$execution.waitUntil(ending.catch { failure -&gt; console.error("Postgres close failed:", failure) })</ID>
+    <ID>MultiLineIfElse:Postgres.kt:value</ID>
+    <ID>MultiLineIfElse:PostgresSecureDirectory.kt:PostgresSecureDirectory$DirectoryWelcome( row.requireString("id"), deviceId, chatId, row.requireString("epoch").toLong(), bytes(row, "bytes"), json.decodeFromString&lt;Set&lt;String&gt;&gt;(row.requireString("member_users")), )</ID>
+    <ID>MultiLineIfElse:PostgresSecureDirectory.kt:PostgresSecureDirectory$announce(this, DirectoryCommit(publication.conversationId, publication.epoch, publication.commit, publication.senderDeviceId, publication.added, publication.removed, epochMembers, nextRoster), publication.welcomes.map { it.copy(members = epochMembers) })</ID>
+    <ID>MultiLineIfElse:PostgresSecureDirectory.kt:PostgresSecureDirectory$null</ID>
+    <ID>MultiLineIfElse:PostgresSecureDirectory.kt:PostgresSecureDirectory$reject(403, "Active device ownership required")</ID>
+    <ID>MultiLineIfElse:PostgresSecureDirectory.kt:PostgresSecureDirectory$reject(404, "Conversation not found")</ID>
+    <ID>MultiLineIfElse:PostgresSecureDirectory.kt:PostgresSecureDirectory$return@transaction CommitAcceptance(false, previous?.requireString("epoch")?.toLong())</ID>
+    <ID>MultiLineIfElse:PostgresSecureDirectory.kt:PostgresSecureDirectory$return@transaction CommitAcceptance(true, publication.epoch)</ID>
+    <ID>MultiLineIfElse:Services.kt:WorkerService$bindingRead(bindingName, "fetch") { CloudflareResponse(raw.fetch(url, requestInit(method, body, headers)).await()) }</ID>
+    <ID>MultiLineIfElse:Services.kt:WorkerService$bindingWrite(bindingName, "fetch") { CloudflareResponse(raw.fetch(url, requestInit(method, body, headers)).await()) }</ID>
+    <ID>MultiStatementLine:D1BatchTest.kt:D1BatchTest$;</ID>
+    <ID>MultiStatementLine:D1ObjectDatabase.kt:D1ObjectDatabase$;</ID>
+    <ID>MultiStatementLine:D1WorkStoreTest.kt:D1WorkStoreTest$;</ID>
+    <ID>MultiStatementLine:DurableObjectStorageTest.kt:DurableObjectStorageTest$;</ID>
+    <ID>MultiStatementLine:DurableObjects.kt:;</ID>
+    <ID>MultiStatementLine:DurableObjects.kt:DurableObjectStorage$;</ID>
+    <ID>MultiStatementLine:PostgresSecureDirectory.kt:PostgresSecureDirectory$;</ID>
+    <ID>MultiStatementLine:PostgresWireTest.kt:FakePostgres$;</ID>
+    <ID>MultiStatementLine:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$;</ID>
+    <ID>MultiStatementLine:RouteGateTest.kt:RouteGateTest$;</ID>
+    <ID>MultiStatementLine:WorkerJwtVerifier.kt:WorkerJwtVerifier$;</ID>
+    <ID>MultiStatementLine:WorkerJwtVerifierTest.kt:WorkerJwtVerifierTest$;</ID>
+    <ID>MultilineLoop:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$delay(10)</ID>
+    <ID>NestedBlockDepth:Http.kt:CloudflareHttpRequest$suspend fun text: String</ID>
+    <ID>NewLineAtEndOfFile:Cloudflare.kt:dev.shibasis.reaktor.cloudflare.Cloudflare.kt</ID>
+    <ID>NoBlankLineBeforeRbrace:WorkerJwtVerifierTest.kt:WorkerJwtVerifierTest$ </ID>
+    <ID>NoConsecutiveBlankLines:CloudflareApi.kt: </ID>
+    <ID>NoConsecutiveBlankLines:R2.kt:R2Bucket$ </ID>
+    <ID>NoEmptyClassBody:Cloudflare.kt:Cloudflare${ }</ID>
+    <ID>NoUnusedImports:Contracts.kt:dev.shibasis.reaktor.cloudflare.Contracts.kt</ID>
+    <ID>NoUnusedImports:D1WorkStoreTest.kt:dev.shibasis.reaktor.cloudflare.D1WorkStoreTest.kt</ID>
+    <ID>NoWildcardImports:CanonicalUuidTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:D1.kt:import kotlinx.serialization.json.*</ID>
+    <ID>NoWildcardImports:D1WorkStoreTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:D1WorkStoreTest.kt:import kotlinx.coroutines.*</ID>
+    <ID>NoWildcardImports:DurableObjectStorageTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:Kv.kt:import kotlinx.serialization.json.*</ID>
+    <ID>NoWildcardImports:Mcp.kt:import kotlinx.serialization.json.*</ID>
+    <ID>NoWildcardImports:PostgresTransactionTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:PostgresTransactionTest.kt:import kotlinx.coroutines.*</ID>
+    <ID>NoWildcardImports:PostgresWireTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:RequestContextTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:SecureDirectorySqlTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:WorkerJwtVerifierTest.kt:import kotlin.test.*</ID>
+    <ID>PropertyName:AI.kt:private const val DefaultAiTimeoutMillis = 20_000L</ID>
+    <ID>PropertyName:AI.kt:private const val GuardTokens = 16</ID>
+    <ID>PropertyName:CloudflareRequest.kt:const val CloudflareContextAttribute = "reaktor.cloudflare.context"</ID>
+    <ID>PropertyName:GraphStorage.kt:internal const val DurableObjectStorageResource = "Durable Object storage"</ID>
+    <ID>PropertyName:PartyServer.kt:private const val SocketOpen = 1</ID>
+    <ID>PropertyName:Postgres.kt:private const val DefaultConnectTimeoutSeconds = 10</ID>
+    <ID>PropertyName:Postgres.kt:private const val DefaultStatementTimeoutMillis = 15_000</ID>
+    <ID>PropertyName:Postgres.kt:private const val DescribedStatementLimit = 1024</ID>
+    <ID>PropertyName:R2.kt:private const val R2MaxDeleteBatch = 1000</ID>
+    <ID>PropertyName:RouteGate.kt:RouteAccess.Companion$const val Attribute = "reaktor.route_access"</ID>
+    <ID>PropertyName:RouteGate.kt:private const val ComposedHandler = "__COMPOSED_HANDLER"</ID>
+    <ID>PropertyName:RouteGate.kt:private const val GateMark = "reaktorRouteGate"</ID>
+    <ID>PropertyName:RouteGate.kt:private const val KindMark = "reaktorRouteKind"</ID>
+    <ID>PropertyName:RouteGate.kt:private const val PublicMark = "reaktorRoutePublic"</ID>
+    <ID>PropertyName:RouteGate.kt:private const val UnnamedIsland = "worker"</ID>
+    <ID>PropertyName:WorkerJwtVerifier.kt:private const val ImportedEs256KeyLimit = 64</ID>
+    <ID>PropertyName:WorkerJwtVerifier.kt:private const val PinnedJwksLimit = 16</ID>
+    <ID>PropertyWrapping:CloudflarePlaceTest.kt:CloudflarePlaceTest$private val mumbai: dynamic = js("({ cf: { colo: 'BOM', country: 'IN', city: 'Mumbai', latitude: '19.07', longitude: '72.88', postalCode: '400001', region: 'Maharashtra' } })")</ID>
+    <ID>PropertyWrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$val retried = until(host, "chores-1") { it.step("fetch").state == StepState.Succeeded &amp;&amp; it.step("rest").state == StepState.Succeeded }</ID>
+    <ID>PropertyWrapping:CloudflareWorkflowsTest.kt:private val ProofAuthority = AuthContext(principal = PrincipalRef("workflows-proof", PrincipalKind.SERVICE), appId = "proof", audience = "proof", method = AuthMethod.SERVICE_CREDENTIAL)</ID>
+    <ID>PropertyWrapping:Contracts.kt:val inbound = Inbound(toStringMap(context.req.param()), toListMap(context.req.queries()), toStringMap(context.req.header()), body, attributes)</ID>
+    <ID>PropertyWrapping:Contracts.kt:val outbound = dispatch(method, request.path, Inbound(query = request.queries, headers = request.headers, body = request.text().ifEmpty { null }, attributes = attributes))</ID>
+    <ID>PropertyWrapping:CorsTracePropagationTest.kt:CorsTracePropagationTest$val request: dynamic = js("new Request('https://fixture.invalid/', {method:'OPTIONS', headers:{Origin:'https://bestbuds.ai', 'Access-Control-Request-Method':'GET', 'Access-Control-Request-Headers':'traceparent,baggage'}})")</ID>
+    <ID>PropertyWrapping:CorsTracePropagationTest.kt:CorsTracePropagationTest$val request: dynamic = js("new Request('https://fixture.invalid/', {method:'OPTIONS', headers:{Origin:'https://bestbuds.ai', 'Access-Control-Request-Method':'POST', 'Access-Control-Request-Headers':'authorization,traceparent,baggage'}})")</ID>
+    <ID>PropertyWrapping:D1WorkStoreTest.kt:D1WorkStoreTest$val aged = ObjectWorkStore(D1ObjectDatabase(database, "work", ObjectWorkStore.JOURNAL_PREFIX), retention = 1.days, clock = object : Clock { override fun now() = Clock.System.now() + 2.days })</ID>
+    <ID>PropertyWrapping:D1WorkStoreTest.kt:D1WorkStoreTest$val store = ObjectWorkStore(D1ObjectDatabase(D1Database(host.getD1Database("DB").await()), "work", ObjectWorkStore.JOURNAL_PREFIX))</ID>
+    <ID>PropertyWrapping:HttpRequestTextTest.kt:HttpRequestTextTest$val body = js("new ReadableStream({start(controller) { for (const chunk of chunks) controller.enqueue(new Uint8Array(chunk)); controller.close(); }})")</ID>
+    <ID>PropertyWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$val existing = rawFirstOrNull(""" SELECT sender_device_id, encode(commit, 'base64') AS bytes FROM security_commits WHERE tenant_id = %V AND app_id = %V AND chat_id = %V AND epoch = %V """.trimIndent(), tenantId, appId, publication.conversationId, publication.epoch)</ID>
+    <ID>PropertyWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$val previous = rawFirstOrNull(""" SELECT sc.epoch::text AS epoch, sc.roster::text AS roster FROM security_commits sc WHERE sc.tenant_id = %V AND sc.app_id = %V AND sc.chat_id = %V ORDER BY sc.epoch DESC LIMIT 1 """.trimIndent(), tenantId, appId, publication.conversationId)</ID>
+    <ID>PropertyWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$val rosterDevices = rawRows(""" SELECT device_id, user_id FROM security_devices WHERE tenant_id = %V AND app_id = %V AND device_id IN (SELECT jsonb_array_elements_text(%V::text::jsonb)) """.trimIndent(), tenantId, appId, json.encodeToString(missingRoster.sorted()))</ID>
+    <ID>PropertyWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$val rows = rawRows(""" WITH requested(device_id) AS ( SELECT jsonb_array_elements_text(%V::text::jsonb) ), picked AS ( SELECT kp.ref, kp.device_id FROM requested r CROSS JOIN LATERAL ( SELECT ref, device_id FROM security_key_packages WHERE tenant_id = %V AND app_id = %V AND device_id = r.device_id AND claimed_at IS NULL AND NOT last_resort ORDER BY created_at DESC, ref DESC LIMIT 1 FOR UPDATE SKIP LOCKED ) kp ), claimed AS ( UPDATE security_key_packages kp SET claimed_at = now(), claimed_for = %V::uuid FROM picked WHERE kp.tenant_id = %V AND kp.app_id = %V AND kp.ref = picked.ref RETURNING kp.device_id, kp.ref, encode(kp.key_package, 'base64') AS bytes, kp.last_resort ), fallback AS ( SELECT kp.device_id, kp.ref, encode(kp.key_package, 'base64') AS bytes, kp.last_resort FROM requested r CROSS JOIN LATERAL ( SELECT device_id, ref, key_package, last_resort FROM security_key_packages WHERE tenant_id = %V AND app_id = %V AND device_id = r.device_id AND last_resort ORDER BY created_at DESC, ref DESC LIMIT 1 ) kp WHERE r.device_id NOT IN (SELECT device_id FROM claimed) ) SELECT device_id, ref, bytes, last_resort FROM claimed UNION ALL SELECT device_id, ref, bytes, last_resort FROM fallback """.trimIndent(), deviceIdsJson, tenantId, appId, canonicalUuidOrNull(lookup.conversationId) ?: lookup.conversationId, tenantId, appId, tenantId, appId)</ID>
+    <ID>PropertyWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$val updated = rawFirstOrNull(""" UPDATE chats SET e2ee_epoch = %V, e2ee_group_info = decode(%V, 'base64'), e2ee_since = COALESCE(e2ee_since, now()) WHERE id = %V::uuid AND deleted_at IS NULL AND e2ee_epoch IS NOT DISTINCT FROM %V::bigint RETURNING e2ee_epoch::text AS epoch """.trimIndent(), publication.epoch.toString(), Base64.encode(publication.groupInfo), canonicalUuidOrNull(publication.conversationId), publication.previousEpoch?.toString())</ID>
+    <ID>PropertyWrapping:R2.kt:R2Bucket$val page = bindingRead&lt;dynamic&gt;(bindingName, "list") { raw.asDynamic().list(options).unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await() }</ID>
+    <ID>PropertyWrapping:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$val request: dynamic = js("new Request('https://fixture.invalid/raw', {headers:{traceparent:'00-00000000000000000000000000000000-2222222222222222-01', baggage:'reaktor-session=private@example.invalid'}})")</ID>
+    <ID>PropertyWrapping:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$val request: dynamic = js("new Request('https://fixture.invalid/raw', {headers:{traceparent:'00-11111111111111111111111111111111-2222222222222222-01', baggage:'reaktor-session=raw-session'}})")</ID>
+    <ID>PropertyWrapping:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$val request: dynamic = js("new Request('https://fixture.invalid/raw', {headers:{traceparent:header, baggage:'reaktor-session='+session}})")</ID>
+    <ID>PropertyWrapping:RouteGate.kt:val decision = AccessDecision(CodeAccess.subject(caller).toString(), CodeAccess.Invoke, CodeAccess.route(island, method, template).toString(), allowed, AccessMode.Enforce, rule, tenant = caller?.tenantId, trace = call?.trace?.traceId, span = call?.trace?.spanId, atMillis = Clock.System.now().toEpochMilliseconds())</ID>
+    <ID>PropertyWrapping:RouteGateTest.kt:RouteGateTest$private val person = AuthContext(principal = PrincipalRef("ada", PrincipalKind.USER), appId = "fixture", audience = "fixture", method = AuthMethod.ACCESS_TOKEN)</ID>
+    <ID>PropertyWrapping:RouteGateTest.kt:RouteGateTest$private val prober = AuthContext(principal = PrincipalRef("prober", PrincipalKind.SERVICE), appId = "fixture", audience = "fixture", method = AuthMethod.SERVICE_CREDENTIAL)</ID>
+    <ID>PropertyWrapping:RouteGateTest.kt:RouteGateTest$val call = ServiceCall(TraceContext.root(), null, mapOf(ServiceCall.IslandAttribute to "data-probe", RouteAccess.Attribute to access))</ID>
+    <ID>PropertyWrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$val claims = coroutineScope { listOf(async { alice.claimPackages(lookup) }, async { bob.claimPackages(lookup) }).map { it.await() } }</ID>
+    <ID>PropertyWrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$val raced = coroutineScope { listOf(async { alice.publishCommit(pa) }, async { bob.publishCommit(pb) }).map { it.await() } }</ID>
+    <ID>RedundantPackagePrefix:BindingEngine.kt:CloudflareWorkers</ID>
+    <ID>RedundantPackagePrefix:Bindings.kt:CloudflareContext</ID>
+    <ID>RedundantPackagePrefix:Bindings.kt:CloudflareEnv</ID>
+    <ID>RedundantPackagePrefix:CloudflareApi.kt:CloudflareDurableObject</ID>
+    <ID>RedundantPackagePrefix:CloudflareApi.kt:CloudflareWorker</ID>
+    <ID>RedundantPackagePrefix:CloudflarePlace.kt:CloudflarePlace</ID>
+    <ID>RedundantPackagePrefix:CloudflarePlaceTest.kt:CloudflarePlaceTest</ID>
+    <ID>RedundantPackagePrefix:CloudflareRequest.kt:CloudflareAwareRequest</ID>
+    <ID>RedundantPackagePrefix:CloudflareRequest.kt:CloudflareRequest : RequestCloudflareAwareRequest</ID>
+    <ID>RedundantPackagePrefix:CloudflareSecretStore.kt:CloudflareSecretStore : SecretStoreAdapter</ID>
+    <ID>RedundantPackagePrefix:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest</ID>
+    <ID>RedundantPackagePrefix:DurableObjects.kt:CloudflareResponse</ID>
+    <ID>RedundantPackagePrefix:DurableObjects.kt:CloudflareWorkerRequest</ID>
+    <ID>RedundantPackagePrefix:Http.kt:CloudflareFile</ID>
+    <ID>RedundantPackagePrefix:Http.kt:CloudflareFormData</ID>
+    <ID>RedundantPackagePrefix:Http.kt:CloudflareHeaders</ID>
+    <ID>RedundantPackagePrefix:Http.kt:CloudflareHttpRequest</ID>
+    <ID>RedundantPackagePrefix:Http.kt:CloudflareRouteContext</ID>
+    <ID>RedundantPackagePrefix:R2FileAdapter.kt:CloudflareR2FileAdapter : FileAdapter</ID>
+    <ID>SpacingAroundKeyword:D1ObjectDatabase.kt:D1ObjectDatabase$catch</ID>
+    <ID>SpacingAroundKeyword:Postgres.kt:PostgresDatabase$catch</ID>
+    <ID>SpacingAroundParens:SecureDirectorySqlTest.kt:SecureDirectorySqlTest.&lt;no name provided&gt;.&lt;no name provided&gt;$(</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:Bindings.kt:CloudflareContext$@JsExport.Ignore fun aiOrNull: WorkersAI?</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:Bindings.kt:CloudflareContext$@JsExport.Ignore fun rateLimiterOrNull: RateLimiter?</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:Bindings.kt:CloudflareContext$@JsExport.Ignore fun requireAI: WorkersAI</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:Bindings.kt:CloudflareContext$@JsExport.Ignore fun requireVector: VectorIndex</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:Bindings.kt:CloudflareContext$@JsExport.Ignore fun vectorOrNull: VectorIndex?</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:CloudflareWorkflowsTest.kt:ProofModule</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:CloudflareWorkflowsTest.kt:ProofOs</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:CloudflareWorkflowsTest.kt:ProofProcess</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:D1WorkStoreTest.kt:WorkTestOs</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:RawRouteTraceContextTest.kt:RawTraceResponse : Response</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:RouteGateTest.kt:GateInspectResponse : Response</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:Services.kt:WorkerService$@JsExport.Ignore suspend fun fetch: CloudflareResponse</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:WorkerJwtVerifierTest.kt:WorkerJwtVerifierTest$@Test fun aKvHitKeepsItsAgeAndRandomKidsCannotRestampIt</ID>
+    <ID>StatementWrapping:BoundedStream.kt:{ reader.cancel().unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await() }</ID>
+    <ID>StatementWrapping:BoundedStream.kt:{ reader.releaseLock() }</ID>
+    <ID>StatementWrapping:CloudflareWorkflowsTest.kt:Proof$Work(it, WorkScope.from("proof", ProofAuthority), ObjectWorkStore(D1ObjectDatabase(database, "work", ObjectWorkStore.JOURNAL_PREFIX)), WorkScheduler { _, _ -&gt; }, { ProofAuthority }, "workers")</ID>
+    <ID>StatementWrapping:CloudflareWorkflowsTest.kt:ProofModule${ fun createRequire(path: String): dynamic }</ID>
+    <ID>StatementWrapping:CloudflareWorkflowsTest.kt:ProofOs${ fun tmpdir(): String }</ID>
+    <ID>StatementWrapping:CloudflareWorkflowsTest.kt:ProofProcess${ fun cwd(): String }</ID>
+    <ID>StatementWrapping:D1BatchTest.kt:D1BatchTest$;</ID>
+    <ID>StatementWrapping:D1BatchTest.kt:D1BatchTest$batches++; raw.batch(statements)</ID>
+    <ID>StatementWrapping:D1BatchTest.kt:D1BatchTest$prepares++; raw.prepare(query)</ID>
+    <ID>StatementWrapping:D1ObjectDatabase.kt:D1ObjectDatabase$;</ID>
+    <ID>StatementWrapping:D1ObjectDatabase.kt:D1ObjectDatabase$RawObject(it.requireString("key"), it.requireString("store_name"), it.requireString("value"), it.requireString("created_at").toLong(), it.requireString("updated_at").toLong())</ID>
+    <ID>StatementWrapping:D1ObjectDatabase.kt:D1ObjectDatabase${ codec.deserialize(serializer, payload) }</ID>
+    <ID>StatementWrapping:D1ObjectDatabase.kt:D1ObjectDatabase${ decode(it, serializer) }</ID>
+    <ID>StatementWrapping:D1ObjectDatabase.kt:D1ObjectDatabase${ null }</ID>
+    <ID>StatementWrapping:D1ObjectDatabase.kt:D1ObjectDatabase${ ready(); mutation("DELETE FROM $table WHERE store_name=? AND key=?", storeName, key) }</ID>
+    <ID>StatementWrapping:D1ObjectDatabase.kt:D1ObjectDatabase${ ready(); mutation("DELETE FROM $table WHERE store_name=?", storeName) }</ID>
+    <ID>StatementWrapping:D1ObjectDatabase.kt:D1ObjectDatabase${ ready(); mutation("DELETE FROM $table") }</ID>
+    <ID>StatementWrapping:D1ObjectDatabase.kt:D1ObjectDatabase${ throw UnreadableObjectException(store, key, invalid) }</ID>
+    <ID>StatementWrapping:D1WorkStoreTest.kt:D1WorkStoreTest$;</ID>
+    <ID>StatementWrapping:D1WorkStoreTest.kt:D1WorkStoreTest$Work(it, scope, store, WorkScheduler { _, _ -&gt; js("(() =&gt; { throw new Error('native wake failure'); })()") }, { auth }, "worker")</ID>
+    <ID>StatementWrapping:D1WorkStoreTest.kt:D1WorkStoreTest$async { store.replace(stored, stored.next(150) { copy(steps = mapOf("upload" to StepRecord(StepState.Running, attempt = 1, fence = 1, leaseOwner = "owner$i", checkpoint = "chunk:83"))) }) }</ID>
+    <ID>StatementWrapping:D1WorkStoreTest.kt:D1WorkStoreTest$copy(steps = mapOf("upload" to StepRecord(StepState.Running, attempt = 1, fence = 1, leaseOwner = "owner$i", checkpoint = "chunk:83")))</ID>
+    <ID>StatementWrapping:D1WorkStoreTest.kt:D1WorkStoreTest${ work.drain() }</ID>
+    <ID>StatementWrapping:D1WorkStoreTest.kt:D1WorkStoreTest.&lt;no name provided&gt;${ override fun now() = Clock.System.now() + 2.days }</ID>
+    <ID>StatementWrapping:D1WorkStoreTest.kt:WorkTestOs${ fun tmpdir(): String }</ID>
+    <ID>StatementWrapping:DurableObjectStorageTest.kt:DurableObjectStorageTest$;</ID>
+    <ID>StatementWrapping:DurableObjectStorageTest.kt:DurableObjectStorageTest$reads++; Promise.resolve(values[key])</ID>
+    <ID>StatementWrapping:DurableObjectStorageTest.kt:DurableObjectStorageTest$values.clear(); Promise.resolve(Unit)</ID>
+    <ID>StatementWrapping:DurableObjectStorageTest.kt:DurableObjectStorageTest$values[key] = value; Promise.resolve(Unit)</ID>
+    <ID>StatementWrapping:DurableObjects.kt:;</ID>
+    <ID>StatementWrapping:DurableObjects.kt:DurableObjectStorage$;</ID>
+    <ID>StatementWrapping:DurableObjects.kt:DurableObjectStorage$raw.deleteAll().await(); Unit</ID>
+    <ID>StatementWrapping:DurableObjects.kt:DurableObjectStorage$raw.put(key, value).await(); Unit</ID>
+    <ID>StatementWrapping:DurableObjects.kt:outcome.completeWith(runCatching { block() }); null</ID>
+    <ID>StatementWrapping:Postgres.kt:PostgresDatabase${ pending.await() }</ID>
+    <ID>StatementWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$;</ID>
+    <ID>StatementWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$DirectoryDevice(it.requireString("device_id"), it.requireString("user_id"), bytes(it, "credential"), bytes(it, "signature_key"), it.requireInt("capabilities"))</ID>
+    <ID>StatementWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$identifier(it.reference); valid(it.bytes.size in 1..1048576)</ID>
+    <ID>StatementWrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory${ if (!condition) reject(400, "Invalid security directory request") }</ID>
+    <ID>StatementWrapping:PostgresWireTest.kt:FakePostgres$;</ID>
+    <ID>StatementWrapping:PostgresWireTest.kt:FakePostgres$held = false; send()</ID>
+    <ID>StatementWrapping:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$;</ID>
+    <ID>StatementWrapping:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$GlobalScope.async { val trace = n.toString(16).padStart(32, '0') val header = "00-$trace-2222222222222222-01" val session = "raw-$n" val request: dynamic = js("new Request('https://fixture.invalid/raw', {headers:{traceparent:header, baggage:'reaktor-session='+session}})") app.fetch(request, js("({})"), js("({waitUntil:function(){}})")).unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await() }</ID>
+    <ID>StatementWrapping:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$observed = currentCoroutineContext()[ServiceCall]; text("ok")</ID>
+    <ID>StatementWrapping:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$served.call(RawInspect().inspect, RawTraceRequest()); text("ok")</ID>
+    <ID>StatementWrapping:RequestContext.kt:{ execute() }</ID>
+    <ID>StatementWrapping:RequestContextTest.kt:RequestContextTest$withRequestContext(first) { withContext(requestContext(first)) { assertSame(one, currentCoroutineContext()[ServiceCall]) } assertNull(requestContext(second)[ServiceCall]) }</ID>
+    <ID>StatementWrapping:RequestContextTest.kt:RequestContextTest$withRequestContext(second) { assertSame(two, requestContext(second)[ServiceCall]) assertNull(requestContext(first)[ServiceCall]) }</ID>
+    <ID>StatementWrapping:RouteGateTest.kt:RouteGateTest$;</ID>
+    <ID>StatementWrapping:RouteGateTest.kt:RouteGateTest$ran = true; text("ok")</ID>
+    <ID>StatementWrapping:RouteGateTest.kt:RouteGateTest$ran++; js("new Response('ok')")</ID>
+    <ID>StatementWrapping:RouteGateTest.kt:RouteGateTest$ran++; js("new Response('thanks')")</ID>
+    <ID>StatementWrapping:RouteGateTest.kt:RouteGateTest$seen = caller; text(requireParam("operation"))</ID>
+    <ID>StatementWrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$database { rawRows("UPDATE chat_members SET left_at = now() WHERE chat_id = %V::uuid AND user_id = 'lock-probe'", id) }</ID>
+    <ID>StatementWrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$string("count", "SELECT count(*)::text AS count FROM chat_members WHERE chat_id = %V::uuid AND left_at IS NOT NULL", id)</ID>
+    <ID>StatementWrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$string("waiting", """ SELECT EXISTS(SELECT 1 FROM pg_stat_activity WHERE query LIKE %V AND cardinality(pg_blocking_pids(pid)) &gt; 0)::text AS waiting """.trimIndent(), "%UPDATE chat_members SET left_at = now()%lock-probe%")</ID>
+    <ID>StatementWrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest${ release.complete(Unit) }</ID>
+    <ID>StatementWrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest.&lt;no name provided&gt;${ notices += commit }</ID>
+    <ID>StatementWrapping:WorkerJwtVerifier.kt:WorkerJwtVerifier$;</ID>
+    <ID>StatementWrapping:WorkerJwtVerifier.kt:WorkerJwtVerifier$runCatchingCancellable { store.putString(cacheKey, dated, cacheTtlSeconds) }; null</ID>
+    <ID>StatementWrapping:WorkerJwtVerifierTest.kt:WorkerJwtVerifierTest$;</ID>
+    <ID>StatementWrapping:WorkerJwtVerifierTest.kt:WorkerJwtVerifierTest${ f.restore() }</ID>
+    <ID>StringTemplate:Contracts.kt:${subject}</ID>
+    <ID>SuspendRunCatching:CloudflarePlace.kt:CloudflarePlace$runCatching { val response = js("fetch('https://www.cloudflare.com/cdn-cgi/trace', { signal: AbortSignal.timeout(2000) })").unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await() val text = response.text().unsafeCast&lt;Promise&lt;String&gt;&gt;().await() val colo = text.lineSequence().firstOrNull { it.startsWith("colo=") }?.substringAfter('=').orEmpty() if (colo.matches(Colo)) edge(colo, PlaceSource.Trace) else FleetPlace() }</ID>
+    <ID>SuspendRunCatching:CloudflareSecretStore.kt:CloudflareSecretStore$runCatching { val value = context.secretOrNull(ref.secretId) ?: error("Missing Cloudflare secret binding '${ref.secretId}'") SecretValue( ref = ref, value = value, versionName = ref.resourceName, ) }</ID>
+    <ID>SuspendRunCatching:Contracts.kt:runCatching { waitUntil(it.unsafeCast&lt;Promise&lt;Any?&gt;&gt;()) }</ID>
+    <ID>SuspendRunCatching:DurableObjects.kt:runCatching { block() }</ID>
+    <ID>SuspendRunCatching:Http.kt:CloudflareHttpRequest$runCatching { decoder.decode().unsafeCast&lt;String&gt;() }</ID>
+    <ID>SuspendRunCatching:Http.kt:CloudflareHttpRequest$runCatching { decoder.decode(chunk, streaming).unsafeCast&lt;String&gt;() }</ID>
+    <ID>SuspendRunCatching:IdTokenVerifier.kt:IdTokenVerifier$runCatching { decodeJwtSegment(parts[0]) }</ID>
+    <ID>SuspendRunCatching:IdTokenVerifier.kt:IdTokenVerifier$runCatching { decodeJwtSegment(parts[1]) }</ID>
+    <ID>SuspendRunCatching:IdTokenVerifier.kt:IdTokenVerifier$runCatching { parseJson(text) }</ID>
+    <ID>SuspendRunCatching:Mcp.kt:McpServer$runCatching { json.parseToJsonElement(body) }</ID>
+    <ID>SuspendRunCatching:Postgres.kt:PostgresDatabase$runCatching { pending.await() }</ID>
+    <ID>SuspendRunCatching:Postgres.kt:PostgresDatabase$runCatching { statement.described(types, serializers) }</ID>
+    <ID>SuspendRunCatching:RouteGate.kt:runCatching { AccessDecisions.record(decision) }</ID>
+    <ID>SuspendRunCatching:WorkerJwtVerifier.kt:WorkerJwtVerifier$runCatching { decodeJwtSegment(parts[0]) }</ID>
+    <ID>SuspendRunCatching:WorkerJwtVerifier.kt:WorkerJwtVerifier$runCatching { decodeJwtSegment(parts[1]) }</ID>
+    <ID>SwallowedException:D1ObjectDatabase.kt:D1ObjectDatabase$invalid: UnreadableObjectException</ID>
+    <ID>TooGenericExceptionCaught:Mcp.kt:McpServer$error: Throwable</ID>
+    <ID>TooGenericExceptionCaught:PartyServer.kt:PartyServerConnection$error: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Postgres.kt:PostgresDatabase$failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Queues.kt:QueueLink$failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Queues.kt:failure: Throwable</ID>
+    <ID>TooManyFunctions:Bindings.kt:CloudflareContext</ID>
+    <ID>TooManyFunctions:D1.kt:D1Database</ID>
+    <ID>TooManyFunctions:DurableObjects.kt:DurableObjectStorage</ID>
+    <ID>TooManyFunctions:PartyServer.kt:PartyServerDelegate</ID>
+    <ID>TooManyFunctions:Postgres.kt:PostgresDatabase</ID>
+    <ID>TooManyFunctions:R2.kt:R2Bucket</ID>
+    <ID>TooManyFunctions:SqlRow.kt:dev.shibasis.reaktor.cloudflare.SqlRow.kt</ID>
+    <ID>TooManyFunctions:WorkerJwtVerifier.kt:dev.shibasis.reaktor.cloudflare.WorkerJwtVerifier.kt</ID>
+    <ID>TopLevelPropertyNaming:AI.kt:private const val DefaultAiTimeoutMillis = 20_000L</ID>
+    <ID>TopLevelPropertyNaming:AI.kt:private const val GuardTokens = 16</ID>
+    <ID>TopLevelPropertyNaming:CloudflareRequest.kt:const val CloudflareContextAttribute = "reaktor.cloudflare.context"</ID>
+    <ID>TopLevelPropertyNaming:GraphStorage.kt:internal const val DurableObjectStorageResource = "Durable Object storage"</ID>
+    <ID>TopLevelPropertyNaming:PartyServer.kt:private const val SocketOpen = 1</ID>
+    <ID>TopLevelPropertyNaming:Postgres.kt:private const val DefaultConnectTimeoutSeconds = 10</ID>
+    <ID>TopLevelPropertyNaming:Postgres.kt:private const val DefaultStatementTimeoutMillis = 15_000</ID>
+    <ID>TopLevelPropertyNaming:Postgres.kt:private const val DescribedStatementLimit = 1024</ID>
+    <ID>TopLevelPropertyNaming:R2.kt:private const val R2MaxDeleteBatch = 1000</ID>
+    <ID>TopLevelPropertyNaming:RouteGate.kt:private const val ComposedHandler = "__COMPOSED_HANDLER"</ID>
+    <ID>TopLevelPropertyNaming:RouteGate.kt:private const val GateMark = "reaktorRouteGate"</ID>
+    <ID>TopLevelPropertyNaming:RouteGate.kt:private const val KindMark = "reaktorRouteKind"</ID>
+    <ID>TopLevelPropertyNaming:RouteGate.kt:private const val PublicMark = "reaktorRoutePublic"</ID>
+    <ID>TopLevelPropertyNaming:RouteGate.kt:private const val UnnamedIsland = "worker"</ID>
+    <ID>TopLevelPropertyNaming:WorkerJwtVerifier.kt:private const val ImportedEs256KeyLimit = 64</ID>
+    <ID>TopLevelPropertyNaming:WorkerJwtVerifier.kt:private const val PinnedJwksLimit = 16</ID>
+    <ID>UnusedParameter:BindingEngine.kt:millis: Double</ID>
+    <ID>UnusedParameter:Bindings.kt:HonoCorsModule$options: dynamic</ID>
+    <ID>UnusedParameter:Bindings.kt:ctor: dynamic</ID>
+    <ID>UnusedParameter:ClickHouseInsertTest.kt:body: String</ID>
+    <ID>UnusedParameter:ClickHouseInsertTest.kt:status: Int</ID>
+    <ID>UnusedParameter:CloudflareApi.kt:body: String</ID>
+    <ID>UnusedParameter:CloudflareWorkflowsTest.kt:ProofFs$data: String</ID>
+    <ID>UnusedParameter:CloudflareWorkflowsTest.kt:ProofFs$encoding: String</ID>
+    <ID>UnusedParameter:CloudflareWorkflowsTest.kt:ProofFs$options: dynamic</ID>
+    <ID>UnusedParameter:CloudflareWorkflowsTest.kt:ProofFs$path: String</ID>
+    <ID>UnusedParameter:CloudflareWorkflowsTest.kt:ProofFs$prefix: String</ID>
+    <ID>UnusedParameter:CloudflareWorkflowsTest.kt:ProofModule$path: String</ID>
+    <ID>UnusedParameter:CloudflareWorkflowsTest.kt:request: dynamic</ID>
+    <ID>UnusedParameter:D1.kt:value: dynamic</ID>
+    <ID>UnusedParameter:D1WorkStoreTest.kt:WorkTestFs$options: dynamic</ID>
+    <ID>UnusedParameter:D1WorkStoreTest.kt:WorkTestFs$path: String</ID>
+    <ID>UnusedParameter:D1WorkStoreTest.kt:WorkTestFs$prefix: String</ID>
+    <ID>UnusedParameter:DurableObjects.kt:name: String</ID>
+    <ID>UnusedParameter:DurableObjects.kt:url: String</ID>
+    <ID>UnusedParameter:Http.kt:CloudflareRouteContext$value: dynamic</ID>
+    <ID>UnusedParameter:Http.kt:body: dynamic</ID>
+    <ID>UnusedParameter:Http.kt:status: Int = 200</ID>
+    <ID>UnusedParameter:Http.kt:url: String</ID>
+    <ID>UnusedParameter:HttpRequestTextTest.kt:HttpRequestTextTest$vararg chunks: ByteArray</ID>
+    <ID>UnusedParameter:IdTokenVerifier.kt:data: dynamic</ID>
+    <ID>UnusedParameter:IdTokenVerifier.kt:init: dynamic</ID>
+    <ID>UnusedParameter:IdTokenVerifier.kt:jwk: dynamic</ID>
+    <ID>UnusedParameter:IdTokenVerifier.kt:key: Any</ID>
+    <ID>UnusedParameter:IdTokenVerifier.kt:signature: dynamic</ID>
+    <ID>UnusedParameter:IdTokenVerifier.kt:url: String</ID>
+    <ID>UnusedParameter:IdTokenVerifier.kt:value: dynamic</ID>
+    <ID>UnusedParameter:IdTokenVerifierTest.kt:input: String</ID>
+    <ID>UnusedParameter:IdTokenVerifierTest.kt:key: dynamic</ID>
+    <ID>UnusedParameter:IdTokenVerifierTest.kt:text: String</ID>
+    <ID>UnusedParameter:IdTokenVerifierTest.kt:value: dynamic</ID>
+    <ID>UnusedParameter:PartyServer.kt:iterable: dynamic</ID>
+    <ID>UnusedParameter:PartyServer.kt:value: dynamic</ID>
+    <ID>UnusedParameter:PostgresWireTest.kt:WireNet$listener: (dynamic) -&gt; Unit</ID>
+    <ID>UnusedParameter:RouteGateTest.kt:RouteGateTest$method: String = "GET"</ID>
+    <ID>UnusedParameter:RouteGateTest.kt:RouteGateTest$path: String</ID>
+    <ID>UnusedParameter:ServiceAuth.kt:buffer: dynamic</ID>
+    <ID>UnusedParameter:ServiceAuth.kt:init: dynamic</ID>
+    <ID>UnusedParameter:ServiceAuth.kt:url: String</ID>
+    <ID>UnusedParameter:ServiceAuth.kt:value: String</ID>
+    <ID>UnusedParameter:Services.kt:args: Array&lt;out Any?&gt;</ID>
+    <ID>UnusedParameter:Services.kt:method: String</ID>
+    <ID>UnusedParameter:Services.kt:target: dynamic</ID>
+    <ID>UnusedParameter:Services.kt:value: dynamic</ID>
+    <ID>UnusedParameter:SqlRow.kt:value: Any</ID>
+    <ID>UnusedParameter:SqlRow.kt:value: dynamic</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:WorkerJwtVerifier$url: String</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:b64url: String</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:data: dynamic</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:jwk: dynamic</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:key: Any</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:key: String</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:s: String</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:seg: String</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:signature: dynamic</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:text: String</ID>
+    <ID>UnusedParameter:WorkerJwtVerifier.kt:ttlSeconds: Int</ID>
+    <ID>WildcardImport:CanonicalUuidTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:D1.kt:import kotlinx.serialization.json.*</ID>
+    <ID>WildcardImport:D1WorkStoreTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:D1WorkStoreTest.kt:import kotlinx.coroutines.*</ID>
+    <ID>WildcardImport:DurableObjectStorageTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:Kv.kt:import kotlinx.serialization.json.*</ID>
+    <ID>WildcardImport:Mcp.kt:import kotlinx.serialization.json.*</ID>
+    <ID>WildcardImport:PostgresTransactionTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:PostgresTransactionTest.kt:import kotlinx.coroutines.*</ID>
+    <ID>WildcardImport:PostgresWireTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:RequestContextTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:SecureDirectorySqlTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:WorkerJwtVerifierTest.kt:import kotlin.test.*</ID>
+    <ID>Wrapping:BindingEngine.kt:DurableObjectEngine$"?$it"</ID>
+    <ID>Wrapping:BindingEngine.kt:DurableObjectEngine$it.isNotEmpty()</ID>
+    <ID>Wrapping:Bindings.kt:CloudflareContext$DurableObjectNamespace(it, name)</ID>
+    <ID>Wrapping:Bindings.kt:CloudflareContext$WorkerService(it, name)</ID>
+    <ID>Wrapping:ClickHouse.kt:ClickHouse$"Invalid ClickHouse insert identity"</ID>
+    <ID>Wrapping:CloudflarePlace.kt:CloudflarePlace$(</ID>
+    <ID>Wrapping:CloudflarePlace.kt:CloudflarePlace$it.isISOControl()</ID>
+    <ID>Wrapping:CloudflarePlaceTest.kt:CloudflarePlaceTest$(</ID>
+    <ID>Wrapping:CloudflareWorkflowsTest.kt:(</ID>
+    <ID>Wrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$"Promise.reject(new Error('${it.groupValues[1]} is not available inside workerd'))"</ID>
+    <ID>Wrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$"export function ${it.trim().substringBefore(' ')}() $unavailable"</ID>
+    <ID>Wrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$(</ID>
+    <ID>Wrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$("$directory/worker.mjs", """ import "./quiet.mjs"; import { WorkflowEntrypoint } from "cloudflare:workers"; import { proofRun, proofFetch } from "./test.mjs"; export class ChoresWorkflow extends WorkflowEntrypoint { run(event, step) { return proofRun(this.env, event, step); } } export default { fetch(request, env) { return proofFetch(request, env); } }; """.trimIndent())</ID>
+    <ID>Wrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$it.requireString("name")</ID>
+    <ID>Wrapping:CloudflareWorkflowsTest.kt:CloudflareWorkflowsTest$it.step("fetch").state == StepState.Succeeded &amp;&amp; it.step("rest").state == StepState.Succeeded</ID>
+    <ID>Wrapping:CloudflareWorkflowsTest.kt:Proof$(</ID>
+    <ID>Wrapping:CloudflareWorkflowsTest.kt:Proof$Work(it, WorkScope.from("proof", ProofAuthority), ObjectWorkStore(D1ObjectDatabase(database, "work", ObjectWorkStore.JOURNAL_PREFIX)), WorkScheduler { _, _ -&gt; }, { ProofAuthority }, "workers")</ID>
+    <ID>Wrapping:Contracts.kt:Mounted(served, it, island)</ID>
+    <ID>Wrapping:Contracts.kt:it.toString()</ID>
+    <ID>Wrapping:Contracts.kt:null</ID>
+    <ID>Wrapping:D1.kt:D1Database$(</ID>
+    <ID>Wrapping:D1.kt:D1Database$it.query.trimStart().takeWhile(Char::isLetter).equals("SELECT", ignoreCase = true)</ID>
+    <ID>Wrapping:D1BatchTest.kt:D1BatchTest$(</ID>
+    <ID>Wrapping:D1ObjectDatabase.kt:D1ObjectDatabase$"Store was not opted into retained changes"</ID>
+    <ID>Wrapping:D1ObjectDatabase.kt:D1ObjectDatabase$(</ID>
+    <ID>Wrapping:D1ObjectDatabase.kt:D1ObjectDatabase$RawObject(it.requireString("key"), it.requireString("store_name"), it.requireString("value"), it.requireString("created_at").toLong(), it.requireString("updated_at").toLong())</ID>
+    <ID>Wrapping:D1ObjectDatabase.kt:D1ObjectDatabase$decode(it, serializer)</ID>
+    <ID>Wrapping:D1ObjectDatabase.kt:D1ObjectDatabase${ ready(); mutation("DELETE FROM $table WHERE store_name=? AND key=?", storeName, key) }</ID>
+    <ID>Wrapping:D1ObjectDatabase.kt:D1ObjectDatabase${ ready(); mutation("DELETE FROM $table WHERE store_name=?", storeName) }</ID>
+    <ID>Wrapping:D1WorkStoreTest.kt:D1WorkStoreTest$(</ID>
+    <ID>Wrapping:D1WorkStoreTest.kt:D1WorkStoreTest$(it, scope, store, WorkScheduler { _, _ -&gt; js("(() =&gt; { throw new Error('native wake failure'); })()") }, { auth }, "worker")</ID>
+    <ID>Wrapping:D1WorkStoreTest.kt:D1WorkStoreTest$(stored, stored.next(150) { copy(steps = mapOf("upload" to StepRecord(StepState.Running, attempt = 1, fence = 1, leaseOwner = "owner$i", checkpoint = "chunk:83"))) })</ID>
+    <ID>Wrapping:D1WorkStoreTest.kt:D1WorkStoreTest$-&gt;</ID>
+    <ID>Wrapping:D1WorkStoreTest.kt:D1WorkStoreTest$Work(it, scope, store, WorkScheduler { _, _ -&gt; js("(() =&gt; { throw new Error('native wake failure'); })()") }, { auth }, "worker")</ID>
+    <ID>Wrapping:D1WorkStoreTest.kt:D1WorkStoreTest$async { store.replace(stored, stored.next(150) { copy(steps = mapOf("upload" to StepRecord(StepState.Running, attempt = 1, fence = 1, leaseOwner = "owner$i", checkpoint = "chunk:83"))) }) }</ID>
+    <ID>Wrapping:D1WorkStoreTest.kt:D1WorkStoreTest$copy(steps = mapOf("upload" to StepRecord(StepState.Running, attempt = 1, fence = 1, leaseOwner = "owner$i", checkpoint = "chunk:83")))</ID>
+    <ID>Wrapping:D1WorkStoreTest.kt:D1WorkStoreTest$recovered.replace(current, finished)</ID>
+    <ID>Wrapping:DurableObjects.kt:CloudflareWorkerRequest$raw.headers.asDynamic().forEach { value: String, name: String -&gt; put(name, value) }</ID>
+    <ID>Wrapping:DurableObjects.kt:DurableObjectStorage$raw.delete(key).await()</ID>
+    <ID>Wrapping:DurableObjects.kt:DurableObjectStorage$raw.get(key).await()?.toString()</ID>
+    <ID>Wrapping:DurableObjects.kt:DurableObjectStorage$raw.getAlarm().await()</ID>
+    <ID>Wrapping:DurableObjects.kt:DurableObjectStorage$raw.put(key, value).await(); Unit</ID>
+    <ID>Wrapping:GraphStorage.kt:(</ID>
+    <ID>Wrapping:Http.kt:ServiceCall(it, null, if (session == null) emptyMap() else mapOf(ServiceCall.SessionAttribute to session))</ID>
+    <ID>Wrapping:Kv.kt:KvNamespace$(</ID>
+    <ID>Wrapping:Kv.kt:KvNamespace$raw.asDynamic().get(key, "stream").unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await()</ID>
+    <ID>Wrapping:Postgres.kt:PostgresDatabase$PostgresDatabase(connection, transactional = true, bindingName = bindingName, serializers = serializers).block()</ID>
+    <ID>Wrapping:Postgres.kt:PostgresDatabase$statement.described(types, serializers)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" DELETE FROM security_key_packages WHERE tenant_id = %V AND app_id = %V AND device_id = %V """.trimIndent(), tenantId, appId, deviceId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" INSERT INTO security_commits (tenant_id, app_id, chat_id, epoch, commit, sender_device_id, added, removed, member_users, roster) VALUES (%V, %V, %V, %V, decode(%V, 'base64'), %V, %V::text::jsonb, %V::text::jsonb, %V::text::jsonb, %V::text::jsonb) """.trimIndent(), tenantId, appId, publication.conversationId, publication.epoch.toString(), Base64.encode(publication.commit), publication.senderDeviceId, json.encodeToString(publication.added.sorted()), json.encodeToString(publication.removed.sorted()), json.encodeToString(epochMembers.sorted()), json.encodeToString(nextRoster.sorted()))</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" INSERT INTO security_welcomes (tenant_id, app_id, id, device_id, chat_id, epoch, welcome) SELECT %V, %V, w.id, w.device_id, %V::uuid, %V::bigint, decode(w.welcome, 'base64') FROM jsonb_to_recordset(%V::text::jsonb) AS w(id text, device_id text, welcome text) """.trimIndent(), tenantId, appId, canonicalUuidOrNull(publication.conversationId) ?: publication.conversationId, publication.epoch.toString(), payload)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT c.e2ee_epoch::text AS epoch, encode(c.e2ee_group_info, 'base64') AS bytes, s.member_users::text AS member_users, s.roster::text AS roster FROM chats c LEFT JOIN security_commits s ON s.chat_id = c.id AND s.epoch = c.e2ee_epoch AND s.tenant_id = %V AND s.app_id = %V WHERE c.id = %V::uuid AND c.deleted_at IS NULL """.trimIndent(), tenantId, appId, canonicalUuidOrNull(conversationId))</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT d.device_id, d.user_id, encode(d.credential, 'base64') AS credential, encode(d.signature_key, 'base64') AS signature_key, d.capabilities FROM security_devices d WHERE d.tenant_id = %V AND d.app_id = %V AND d.revoked_at IS NULL AND d.user_id IN (SELECT jsonb_array_elements_text(%V::text::jsonb)) AND $eligibility ORDER BY d.user_id, d.device_id LIMIT 4097 """.trimIndent(), tenantId, appId, json.encodeToString(users.sorted()), chatUuid)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT d.device_id, d.user_id, encode(d.credential, 'base64') AS credential, encode(d.signature_key, 'base64') AS signature_key, d.capabilities FROM security_devices d WHERE d.tenant_id = %V AND d.app_id = %V AND d.revoked_at IS NULL AND d.user_id IN (SELECT jsonb_array_elements_text(%V::text::jsonb)) AND d.device_id IN (SELECT jsonb_array_elements_text(%V::text::jsonb)) AND $eligibility ORDER BY d.user_id, d.device_id LIMIT 4097 """.trimIndent(), tenantId, appId, json.encodeToString(users.sorted()), json.encodeToString(lookup.deviceIds.sorted()), chatUuid)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT device_id FROM security_devices WHERE tenant_id = %V AND app_id = %V AND device_id = %V AND user_id = %V AND revoked_at IS NULL $clause """.trimIndent(), tenantId, appId, deviceId, userId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT device_id, user_id FROM security_devices WHERE tenant_id = %V AND app_id = %V AND device_id IN (SELECT jsonb_array_elements_text(%V::text::jsonb)) """.trimIndent(), tenantId, appId, json.encodeToString(missingRoster.sorted()))</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT sc.epoch::text AS epoch, encode(sc.commit, 'base64') AS bytes, sc.sender_device_id, sc.added::text AS added, sc.removed::text AS removed, sc.member_users::text AS member_users, sc.roster::text AS roster FROM security_commits sc WHERE sc.tenant_id = %V AND sc.app_id = %V AND sc.chat_id = %V AND sc.epoch &gt; %V ORDER BY sc.epoch ASC LIMIT 512 """.trimIndent(), tenantId, appId, cursor.conversationId, cursor.afterEpoch.toString())</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT sc.epoch::text AS epoch, sc.roster::text AS roster FROM security_commits sc WHERE sc.tenant_id = %V AND sc.app_id = %V AND sc.chat_id = %V ORDER BY sc.epoch DESC LIMIT 1 """.trimIndent(), tenantId, appId, publication.conversationId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT sender_device_id, encode(commit, 'base64') AS bytes FROM security_commits WHERE tenant_id = %V AND app_id = %V AND chat_id = %V AND epoch = %V """.trimIndent(), tenantId, appId, publication.conversationId, publication.epoch)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT user_id, encode(signature_key, 'base64') AS signature_key, capabilities, revoked_at FROM security_devices WHERE tenant_id = %V AND app_id = %V AND device_id = %V """.trimIndent(), tenantId, appId, registration.deviceId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" SELECT w.id, w.chat_id, w.epoch::text AS epoch, encode(w.welcome, 'base64') AS bytes, s.member_users::text AS member_users FROM security_welcomes w JOIN security_commits s ON s.tenant_id = w.tenant_id AND s.app_id = w.app_id AND s.chat_id = w.chat_id AND s.epoch = w.epoch WHERE w.tenant_id = %V AND w.app_id = %V AND w.device_id = %V AND w.consumed_at IS NULL ORDER BY w.created_at, w.id LIMIT 512 """.trimIndent(), tenantId, appId, deviceId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" UPDATE chats SET e2ee_epoch = %V, e2ee_group_info = decode(%V, 'base64'), e2ee_since = COALESCE(e2ee_since, now()) WHERE id = %V::uuid AND deleted_at IS NULL AND e2ee_epoch IS NOT DISTINCT FROM %V::bigint RETURNING e2ee_epoch::text AS epoch """.trimIndent(), publication.epoch.toString(), Base64.encode(publication.groupInfo), canonicalUuidOrNull(publication.conversationId), publication.previousEpoch?.toString())</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" UPDATE security_devices SET last_seen_at = now() WHERE tenant_id = %V AND app_id = %V AND device_id = %V AND user_id = %V AND (last_seen_at IS NULL OR last_seen_at &lt; now() - interval '1 hour') """.trimIndent(), tenantId, appId, deviceId, userId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" UPDATE security_devices SET revoked_at = now(), revoke_reason = 'user' WHERE tenant_id = %V AND app_id = %V AND device_id = %V AND user_id = %V """.trimIndent(), tenantId, appId, deviceId, userId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" UPDATE security_welcomes SET consumed_at = now() WHERE tenant_id = %V AND app_id = %V AND chat_id = %V AND consumed_at IS NULL AND device_id IN (SELECT jsonb_array_elements_text(%V::text::jsonb)) """.trimIndent(), tenantId, appId, publication.conversationId, json.encodeToString(affectedDevices))</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" UPDATE security_welcomes SET consumed_at = now() WHERE tenant_id = %V AND app_id = %V AND device_id = %V AND consumed_at IS NULL """.trimIndent(), tenantId, appId, deviceId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" UPDATE security_welcomes SET consumed_at = now() WHERE tenant_id = %V AND app_id = %V AND device_id = %V AND id IN (SELECT jsonb_array_elements_text(%V::text::jsonb)) """.trimIndent(), tenantId, appId, consumption.deviceId, json.encodeToString(consumption.ids.sorted()))</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(""" WITH requested(device_id) AS ( SELECT jsonb_array_elements_text(%V::text::jsonb) ), picked AS ( SELECT kp.ref, kp.device_id FROM requested r CROSS JOIN LATERAL ( SELECT ref, device_id FROM security_key_packages WHERE tenant_id = %V AND app_id = %V AND device_id = r.device_id AND claimed_at IS NULL AND NOT last_resort ORDER BY created_at DESC, ref DESC LIMIT 1 FOR UPDATE SKIP LOCKED ) kp ), claimed AS ( UPDATE security_key_packages kp SET claimed_at = now(), claimed_for = %V::uuid FROM picked WHERE kp.tenant_id = %V AND kp.app_id = %V AND kp.ref = picked.ref RETURNING kp.device_id, kp.ref, encode(kp.key_package, 'base64') AS bytes, kp.last_resort ), fallback AS ( SELECT kp.device_id, kp.ref, encode(kp.key_package, 'base64') AS bytes, kp.last_resort FROM requested r CROSS JOIN LATERAL ( SELECT device_id, ref, key_package, last_resort FROM security_key_packages WHERE tenant_id = %V AND app_id = %V AND device_id = r.device_id AND last_resort ORDER BY created_at DESC, ref DESC LIMIT 1 ) kp WHERE r.device_id NOT IN (SELECT device_id FROM claimed) ) SELECT device_id, ref, bytes, last_resort FROM claimed UNION ALL SELECT device_id, ref, bytes, last_resort FROM fallback """.trimIndent(), deviceIdsJson, tenantId, appId, canonicalUuidOrNull(lookup.conversationId) ?: lookup.conversationId, tenantId, appId, tenantId, appId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$("count", """ SELECT count(*)::text AS count FROM security_key_packages WHERE tenant_id = %V AND app_id = %V AND device_id = %V AND claimed_at IS NULL """.trimIndent(), tenantId, appId, publication.deviceId)</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$(this, DirectoryCommit(publication.conversationId, publication.epoch, publication.commit, publication.senderDeviceId, publication.added, publication.removed, epochMembers, nextRoster), publication.welcomes.map { it.copy(members = epochMembers) })</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$DirectoryDevice(it.requireString("device_id"), it.requireString("user_id"), bytes(it, "credential"), bytes(it, "signature_key"), it.requireInt("capabilities"))</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$it.bytes.size.toLong()</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$it.code in 0x21..0x7e</ID>
+    <ID>Wrapping:PostgresSecureDirectory.kt:PostgresSecureDirectory$it.deviceId == added</ID>
+    <ID>Wrapping:PostgresWireTest.kt:FakePostgres$25</ID>
+    <ID>Wrapping:PostgresWireTest.kt:FakePostgres$body.readUInt32BE(query + 3 + it * 4).unsafeCast&lt;Int&gt;()</ID>
+    <ID>Wrapping:PostgresWireTest.kt:PostgresWireTest$assertEquals(id, rawRows("SELECT %V AS wire_transaction", id).single().string("v"))</ID>
+    <ID>Wrapping:PostgresWireTest.kt:PostgresWireTest$server.roundTrips { assertEquals(id, rawRows("SELECT %V AS wire_transaction", id).single().string("v")) }</ID>
+    <ID>Wrapping:R2.kt:R2Bucket$raw.asDynamic().get(key, options).unsafeCast&lt;Promise&lt;RawR2ObjectBody?&gt;&gt;().await()?.let(::R2ObjectBody)</ID>
+    <ID>Wrapping:R2.kt:R2Bucket$raw.asDynamic().list(options).unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await()</ID>
+    <ID>Wrapping:R2.kt:R2Bucket$raw.get(key).await()?.let(::R2ObjectBody)</ID>
+    <ID>Wrapping:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$-&gt;</ID>
+    <ID>Wrapping:RawRouteTraceContextTest.kt:RawRouteTraceContextTest$GlobalScope.async { val trace = n.toString(16).padStart(32, '0') val header = "00-$trace-2222222222222222-01" val session = "raw-$n" val request: dynamic = js("new Request('https://fixture.invalid/raw', {headers:{traceparent:header, baggage:'reaktor-session='+session}})") app.fetch(request, js("({})"), js("({waitUntil:function(){}})")).unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await() }</ID>
+    <ID>Wrapping:RequestContextTest.kt:RequestContextTest$withRequestContext(first) { withContext(requestContext(first)) { assertSame(one, currentCoroutineContext()[ServiceCall]) } assertNull(requestContext(second)[ServiceCall]) }</ID>
+    <ID>Wrapping:RequestContextTest.kt:RequestContextTest$withRequestContext(second) { assertSame(two, requestContext(second)[ServiceCall]) assertNull(requestContext(first)[ServiceCall]) }</ID>
+    <ID>Wrapping:RouteGate.kt:(</ID>
+    <ID>Wrapping:RouteGateTest.kt:RouteGateTest$(</ID>
+    <ID>Wrapping:RouteGateTest.kt:RouteGateTest$it.path == "/api/inside"</ID>
+    <ID>Wrapping:RouteGateTest.kt:RouteGateTest$it.principal.kind == PrincipalKind.SERVICE</ID>
+    <ID>Wrapping:RouteGateTest.kt:RouteGateTest$ran++; js("new Response('thanks')")</ID>
+    <ID>Wrapping:Router.kt:failureResponse(status, status.name.lowercase().replace('_', ' ').replaceFirstChar(Char::uppercase))</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$(</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$("1", database { string("count", "SELECT count(*)::text AS count FROM chat_members WHERE chat_id = %V::uuid AND left_at IS NOT NULL", id) })</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$("waiting", """ SELECT EXISTS(SELECT 1 FROM pg_stat_activity WHERE query LIKE %V AND cardinality(pg_blocking_pids(pid)) &gt; 0)::text AS waiting """.trimIndent(), "%UPDATE chat_members SET left_at = now()%lock-probe%")</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$alice.claimPackages(lookup)</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$alice.publishCommit(pa)</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$alice.publishPackages(KeyPackagePublication(a.deviceId, listOf(PublishedKeyPackage("revoked", byteArrayOf(1)))))</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$bob.claimPackages(lookup)</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$bob.publishCommit(pb)</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$database { rawRows("UPDATE chat_members SET left_at = now() WHERE chat_id = %V::uuid AND user_id = 'lock-probe'", id) }</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$it.await()</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$listOf(async { alice.claimPackages(lookup) }, async { bob.claimPackages(lookup) }).map { it.await() }</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$listOf(async { alice.publishCommit(pa) }, async { bob.publishCommit(pb) }).map { it.await() }</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$string("count", "SELECT count(*)::text AS count FROM chat_members WHERE chat_id = %V::uuid AND left_at IS NOT NULL", id)</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest$string("waiting", """ SELECT EXISTS(SELECT 1 FROM pg_stat_activity WHERE query LIKE %V AND cardinality(pg_blocking_pids(pid)) &gt; 0)::text AS waiting """.trimIndent(), "%UPDATE chat_members SET left_at = now()%lock-probe%")</ID>
+    <ID>Wrapping:SecureDirectorySqlTest.kt:SecureDirectorySqlTest.&lt;no name provided&gt;.&lt;no name provided&gt;$(</ID>
+    <ID>Wrapping:ServiceAuthTest.kt:ServiceAuthTest$(</ID>
+    <ID>Wrapping:Services.kt:WorkerService$"Missing RPC method '$method' on binding '${bindingName ?: "service"}'"</ID>
+    <ID>Wrapping:Sockets.kt:PartySockets$mapOf(CloudflareContextAttribute to it)</ID>
+    <ID>Wrapping:Sockets.kt:PartySockets$sender.send(it)</ID>
+    <ID>Wrapping:Vector.kt:VectorIndex$dynamicToJsonElement(raw.describe().await())</ID>
+  </CurrentIssues>
+</SmellBaseline>

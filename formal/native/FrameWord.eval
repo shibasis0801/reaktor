@@ -1,0 +1,2 @@
+#eval IO.println ("VECTOR " ++ toString ([0, 1, 7, 15].flatMap fun k =>
+  [0, 127, 255].map fun f => (ReaktorFfi.packWord0 1 (BitVec.ofNat 4 k) (BitVec.ofNat 8 f)).toNat))

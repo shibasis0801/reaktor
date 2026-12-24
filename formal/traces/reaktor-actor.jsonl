@@ -1,0 +1,13 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"reaktor-actor","spec":"RestartDelay","action":"Init","actor":"runtime","state":{"value":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":10}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":2,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":20}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":3,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":40}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":4,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":80}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":5,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":160}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":6,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":320}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":7,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":640}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":8,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":1280}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":9,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":2560}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":10,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":5000}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":11,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":5000}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":12,"module":"reaktor-actor","spec":"RestartDelay","action":"Restart","actor":"runtime","state":{"value":5000}}

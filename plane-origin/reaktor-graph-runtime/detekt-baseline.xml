@@ -1,0 +1,979 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>BinaryExpressionWrapping:ChannelNode.kt:name ?: property.name</ID>
+    <ID>BinaryExpressionWrapping:Condition.kt:Ended$state == StepState.Failed || state == StepState.TimedOut</ID>
+    <ID>BinaryExpressionWrapping:ContainerNode.kt:ContainerNode$graph.node(route.id) !== route</ID>
+    <ID>BinaryExpressionWrapping:ContractNode.kt:CallPort$ServiceCall.EdgeAttribute to edge</ID>
+    <ID>BinaryExpressionWrapping:ContractNode.kt:CallPort$attributes + (ServiceCall.EdgeAttribute to edge)</ID>
+    <ID>BinaryExpressionWrapping:ContractNode.kt:CallPort$consumer.impl ?: error("No ${call.id} provider is wired to ${consumer.owner}. Add graph.serve or graph.remote for ${call.service.id} and wire the graph before calling.")</ID>
+    <ID>BinaryExpressionWrapping:ContractNode.kt:ContractNode$role == ContractRole.Server</ID>
+    <ID>BinaryExpressionWrapping:ContractNode.kt:ContractNode.&lt;no name provided&gt;$graph.serviceInterceptors() + this@ContractNode.interceptors.at(0)</ID>
+    <ID>BinaryExpressionWrapping:ContractNode.kt:PortLink$ServiceCall.EdgeAttribute to edge</ID>
+    <ID>BinaryExpressionWrapping:ContractNode.kt:PortLink$attributes + (ServiceCall.EdgeAttribute to edge)</ID>
+    <ID>BinaryExpressionWrapping:ContractNode.kt:WireIdentity$it.consumer == owner.id.toString() &amp;&amp; it.consumerPort == port.key.key &amp;&amp; it.type == port.type.type</ID>
+    <ID>BinaryExpressionWrapping:ContractNode.kt:WireIdentity$it.type == port.type.type</ID>
+    <ID>BinaryExpressionWrapping:ContractNodeTest.kt:ContractNodeTest$it.name == "counter" &amp;&amp; it.node == mock.counter.id.toString()</ID>
+    <ID>BinaryExpressionWrapping:ContractNodeTest.kt:ContractNodeTest$it.node == mock.counter.id.toString()</ID>
+    <ID>BinaryExpressionWrapping:ContractNodeTest.kt:ContractNodeTest.&lt;no name provided&gt;$seen += exchange.metadata["x-caller"]</ID>
+    <ID>BinaryExpressionWrapping:DeepLinks.kt:DeepLink.Companion$this[index] == '%' &amp;&amp; index + 2 &lt;= lastIndex</ID>
+    <ID>BinaryExpressionWrapping:DeploymentCoverage.kt:DeploymentCoverage$findings.isEmpty() &amp;&amp; listOf(shape, bindings, ingress, typedClients, activities).all { it.complete }</ID>
+    <ID>BinaryExpressionWrapping:DeploymentCoverage.kt:findings += "Typed client ${client.label} has no consumer wire"</ID>
+    <ID>BinaryExpressionWrapping:DeploymentCoverage.kt:node.attributes["binding"] != null &amp;&amp; node.attributes["environments"]?.split(",")?.let { environment in it } != false</ID>
+    <ID>BinaryExpressionWrapping:DeploymentCoverage.kt:node.attributes["environments"]?.split(",")?.let { environment in it } != false</ID>
+    <ID>BinaryExpressionWrapping:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$"environments" to "prod"</ID>
+    <ID>BinaryExpressionWrapping:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$node.attributes + ("environments" to "prod")</ID>
+    <ID>BinaryExpressionWrapping:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$node.attributes["binding"] == "LEDGER"</ID>
+    <ID>BinaryExpressionWrapping:Digraph.kt:Digraph$"$a" to "$b"</ID>
+    <ID>BinaryExpressionWrapping:Digraph.kt:Digraph$a != b &amp;&amp; reached[a].meets(present[b])</ID>
+    <ID>BinaryExpressionWrapping:Digraph.kt:Digraph$arcs += "$a" to "$b"</ID>
+    <ID>BinaryExpressionWrapping:Digraph.kt:Digraph$component[at] == c &amp;&amp; cyclic[c] || reach[c].has(component[at])</ID>
+    <ID>BinaryExpressionWrapping:Digraph.kt:Digraph$component[at] == c &amp;&amp; cyclic[c] || reach[component[at]].has(c)</ID>
+    <ID>BinaryExpressionWrapping:Digraph.kt:Digraph$nodes[at] != id &amp;&amp; (component[at] == c &amp;&amp; cyclic[c] || reach[c].has(component[at]))</ID>
+    <ID>BinaryExpressionWrapping:Digraph.kt:Digraph$nodes[at] != id &amp;&amp; (component[at] == c &amp;&amp; cyclic[c] || reach[component[at]].has(c))</ID>
+    <ID>BinaryExpressionWrapping:DigraphTest.kt:DigraphTest$"c" to "d"</ID>
+    <ID>BinaryExpressionWrapping:Graph.kt:home !in tree()</ID>
+    <ID>BinaryExpressionWrapping:Graph.kt:it to graph</ID>
+    <ID>BinaryExpressionWrapping:Graph.kt:it.key == key</ID>
+    <ID>BinaryExpressionWrapping:Graph.kt:key.key.isEmpty() &amp;&amp; size == 1</ID>
+    <ID>BinaryExpressionWrapping:GraphCoverage.kt:GraphCoverage$"${route.pattern.ifEmpty { "(root)" }}: ${route.screens} screens" + if (route.reachable) "" else ", unreachable from the root"</ID>
+    <ID>BinaryExpressionWrapping:GraphCoverage.kt:nodes.filterIsInstance&lt;RouteNode&lt;*, *&gt;&gt;().filter { it != sentinel } + nodes.filterIsInstance&lt;ContainerNode&gt;().map { it.route }</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:"edge:" + digest(listOf("wire-v1", consumer, consumerPort, provider, providerPort, wire.type).joinToString("\u0000"))</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:"port:" + digest(listOf("port-v1", node.definitionId, key, port.type, port.provides.toString()).joinToString("\u0000"))</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:consumer.isEmpty() || provider.isEmpty() || consumerPort == null || providerPort == null</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:identified.scopes.all { it.definitionId.isNotEmpty() } &amp;&amp; identified.nodes.all { it.definitionId.isNotEmpty() &amp;&amp; it.ports.all { port -&gt; port.definitionId.isNotEmpty() } }</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:identified.scopes.all { it.definitionId.isNotEmpty() } &amp;&amp; identified.nodes.all { it.definitionId.isNotEmpty() &amp;&amp; it.ports.all { port -&gt; port.definitionId.isNotEmpty() } } &amp;&amp; identified.wires.all { it.definitionId.isNotEmpty() }</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:it.definitionId.isNotEmpty() &amp;&amp; it.ports.all { port -&gt; port.definitionId.isNotEmpty() }</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinition.kt:providerPort == null</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$ServiceCall.EnvironmentAttribute to "dev"</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$it.definitionId.isEmpty() &amp;&amp; it.ports.all { port -&gt; port.definitionId.isEmpty() }</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$it.id == it.definitionId &amp;&amp; it.lifecycle == null &amp;&amp; it.ports.all { port -&gt; port.wiring == PortWiring.Unused &amp;&amp; port.connections == 0 }</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$it.label to it.definitionId</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$kotlinx.serialization.json.Json.encodeToString(GraphShape.serializer(), artifact).encodeToByteArray().size &lt; 524_288</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$kotlinx.serialization.json.Json.encodeToString(GraphShape.serializer(), first).encodeToByteArray().size &gt; 600_000</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$port.connections == 0</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$port.wiring == PortWiring.Unused</ID>
+    <ID>BinaryExpressionWrapping:GraphDefinitionTest.kt:GraphDefinitionTest$port.wiring == PortWiring.Unused &amp;&amp; port.connections == 0</ID>
+    <ID>BinaryExpressionWrapping:GraphShape.kt:(node as? ContractNode&lt;*&gt;)?.interceptorShapes ?: (node as? ChannelNode&lt;*&gt;)?.interceptorShapes.orEmpty()</ID>
+    <ID>BinaryExpressionWrapping:GraphShape.kt:attached + attached.filterIsInstance&lt;ContainerNode&gt;().map { it.route }</ID>
+    <ID>BinaryExpressionWrapping:GraphShape.kt:route != null &amp;&amp; it != NodeKind.Route &amp;&amp; it != NodeKind.Container</ID>
+    <ID>BinaryExpressionWrapping:GraphShape.kt:scope.content.routes += RouteShape(node.id.toString(), target.id.toString(), exit)</ID>
+    <ID>BinaryExpressionWrapping:GraphShape.kt:shown.id == root.id</ID>
+    <ID>BinaryExpressionWrapping:GraphTraversalTest.kt:GraphTraversalTest$it.element === port</ID>
+    <ID>BinaryExpressionWrapping:GraphTraversalTest.kt:GraphTraversalTest$owned + nodes.filterIsInstance&lt;ContainerNode&gt;().flatMap { it.graphs }</ID>
+    <ID>BinaryExpressionWrapping:Inline.kt:InlineRun$failures.lastOrNull() ?: IllegalStateException("Workflow '${workflow.workflowId}' ended without '${output.name}'")</ID>
+    <ID>BinaryExpressionWrapping:Inline.kt:InlineRun$state(it) == StepState.Succeeded</ID>
+    <ID>BinaryExpressionWrapping:Inline.kt:InlineRun$values[output] as O? ?: throw failures.lastOrNull() ?: IllegalStateException("Workflow '${workflow.workflowId}' ended without '${output.name}'")</ID>
+    <ID>BinaryExpressionWrapping:Inline.kt:workflow.getProvider&lt;suspend (I) -&gt; O&gt;(Runs, type) ?: workflow.registerProvider&lt;suspend (I) -&gt; O&gt;(Runs, type) { workflow(it) }</ID>
+    <ID>BinaryExpressionWrapping:InlineTest.kt:Checkout$it == "declined"</ID>
+    <ID>BinaryExpressionWrapping:InlineTest.kt:Greeting$currentCoroutineContext()[Session]?.user ?: "nobody"</ID>
+    <ID>BinaryExpressionWrapping:InlineTest.kt:Moderation$"spam" in it</ID>
+    <ID>BinaryExpressionWrapping:IslandCatalog.kt:binding.kind == "durable_objects" &amp;&amp; binding.ownerScript == null</ID>
+    <ID>BinaryExpressionWrapping:Output.kt:Output$details + ("work" to role) + listOfNotNull(on.takeIf { it != Condition.Always }?.let { "on" to it.text })</ID>
+    <ID>BinaryExpressionWrapping:Output.kt:Output$format ?: error("'$name' in workflow '$workflowId' holds a $typeName, which cannot be stored, so the workflow can only run inline")</ID>
+    <ID>BinaryExpressionWrapping:Output.kt:Output$it.name == source</ID>
+    <ID>BinaryExpressionWrapping:Ready.kt:Ready$(element as? Output&lt;*&gt;)?.waitsOn?.asSequence() ?: emptySequence()</ID>
+    <ID>BinaryExpressionWrapping:ReaktorArchitecture.kt:byId[parent]?.label ?: parent</ID>
+    <ID>BinaryExpressionWrapping:ReaktorArchitecture.kt:generateSequence(scope) { current -&gt; current.parent?.let(byId::get) }.count() - 1</ID>
+    <ID>BinaryExpressionWrapping:ReaktorArchitecture.kt:it.evidence + evidence</ID>
+    <ID>BinaryExpressionWrapping:ReaktorArchitecture.kt:members[scope].orEmpty().size + children[scope].orEmpty().sumOf { descendants(it.id) }</ID>
+    <ID>BinaryExpressionWrapping:ReaktorArchitecture.kt:port.connections &gt; 0 || port.wiring == PortWiring.Connected || port.wiring == PortWiring.Injected</ID>
+    <ID>BinaryExpressionWrapping:ReaktorArchitecture.kt:port.wiring == PortWiring.Injected</ID>
+    <ID>BinaryExpressionWrapping:Resources.kt:Uses.&lt;no name provided&gt;$outer != null</ID>
+    <ID>BinaryExpressionWrapping:Resources.kt:Uses.&lt;no name provided&gt;$ports[binding] ?: return if (outer != null) outer.execute(binding, operation, effect, action) else action()</ID>
+    <ID>BinaryExpressionWrapping:RouteExitTest.kt:RouteExitTest$it.consumer == inboxRoute.id.toString() &amp;&amp; it.consumerPort == "profile" &amp;&amp; it.provider == profileRoute.id.toString()</ID>
+    <ID>BinaryExpressionWrapping:RouteExitTest.kt:RouteExitTest$it.provider == profileRoute.id.toString()</ID>
+    <ID>BinaryExpressionWrapping:RouteNode.kt:RouteExit$port?.edge as? NavigationEdge&lt;Payload&gt; ?: error("No ${destination.simpleName} route is wired to $name, an exit of ${thisRef::class.simpleName}")</ID>
+    <ID>BinaryExpressionWrapping:RouteNode.kt:RouteNode$exit.port = registerConsumer(NavigationKey, navigation(exit.destination)) { ExitPort(this, exit) }</ID>
+    <ID>BinaryExpressionWrapping:RunShape.kt:RunShape$it.value.state == wanted</ID>
+    <ID>BinaryExpressionWrapping:RunShape.kt:it.container == owner.id</ID>
+    <ID>BinaryExpressionWrapping:RunShape.kt:nodes.firstOrNull { it.attributes["workflow"] == workflow &amp;&amp; WorkAttribute !in it.attributes }?.let { owner -&gt; scopes.firstOrNull { it.container == owner.id }?.id } ?: scopes.singleOrNull()?.id?.takeIf { only -&gt; nodes.all { it.scope == only &amp;&amp; WorkAttribute in it.attributes } }</ID>
+    <ID>BinaryExpressionWrapping:StepChecks.kt:node.on.decide(state, verdict) == true</ID>
+    <ID>BinaryExpressionWrapping:StepChecks.kt:node.readiness(state, verdict) == true</ID>
+    <ID>BinaryExpressionWrapping:StepChecks.kt:possible(node.on.nodes.distinct(), node.on.choices, { it.endings }) { state, verdict -&gt; node.on.decide(state, verdict) == true } == false</ID>
+    <ID>BinaryExpressionWrapping:StepChecks.kt:problems += "No run of workflow '$workflowId' can reach '${node.name}', because what it waits on can never succeed"</ID>
+    <ID>BinaryExpressionWrapping:StepChecks.kt:rest /= it.size</ID>
+    <ID>BinaryExpressionWrapping:Steps.kt:format?.descriptor?.serialName ?: typeOf&lt;T&gt;().toString()</ID>
+    <ID>BinaryExpressionWrapping:WiringExplanation.kt:WiringExplainer$owner.id != node.id &amp;&amp; owner.scope in reach &amp;&amp; provided.type != port.type &amp;&amp; provided.key != port.key &amp;&amp; simple(provided.type) == simple(port.type)</ID>
+    <ID>BinaryExpressionWrapping:WiringExplanation.kt:WiringExplainer$port.wiring == PortWiring.Injected</ID>
+    <ID>BinaryExpressionWrapping:WiringExplanation.kt:WiringExplainer$simple(provided.type) == simple(port.type)</ID>
+    <ID>BinaryExpressionWrapping:WiringExplanationTest.kt:WiringExplanationTest$"Other" to NearMiss.TypeDiffers</ID>
+    <ID>BinaryExpressionWrapping:WorkflowRoutes.kt:WorkflowRoutes$"route" to route</ID>
+    <ID>BinaryExpressionWrapping:WorkflowTest.kt:WorkflowTest$it.definitionId == span.port</ID>
+    <ID>BinaryExpressionWrapping:WorkflowTest.kt:WorkflowTest$node.definitionId == span.node &amp;&amp; node.ports.any { it.definitionId == span.port }</ID>
+    <ID>BlankLineBetweenWhenConditions:Graph.kt:Graph$when (navCommand) { is Forward&lt;*, *&gt; -&gt; { val edge = navCommand.entry.edge if (edge.isCrossGraph) { handleCrossGraphForward(navCommand) } else { navigationImpl.dispatch(navCommand) } } is Back&lt;*&gt; -&gt; { val edge = backStack.top.value?.edge navigationImpl.dispatch(navCommand) if (edge?.isCrossGraph == true) restoreSourceGraph(edge.sourceGraph) } }</ID>
+    <ID>BlankLineBetweenWhenConditions:Graph.kt:Graph$when (next) { Lifecycle.Created -&gt; transitionNodes() Lifecycle.Restoring -&gt; transitionNodes() Lifecycle.Attaching -&gt; { /* hook if needed */ } Lifecycle.Saving -&gt; transitionNodes() Lifecycle.Destroying -&gt; { nodes.toList().forEach { detach(it) } } }</ID>
+    <ID>BlankLineBetweenWhenConditions:Inline.kt:InlineRun$when (node.readiness(this)) { false -&gt; states[node] = StepState.Skipped true -&gt; when (node) { is StepNode&lt;*&gt; -&gt; attempt(node) is EitherNode&lt;*&gt; -&gt; settle(node, values.getValue(node.options.first { state(it) == StepState.Succeeded })) else -&gt; Unit } null -&gt; error("'${node.name}' in workflow '${workflow.workflowId}' ran before what it waits on") }</ID>
+    <ID>BlankLineBetweenWhenConditions:StepChecks.kt:when { reached != false -&gt; Unit possible(node.on.nodes.distinct(), node.on.choices, { it.endings }) { state, verdict -&gt; node.on.decide(state, verdict) == true } == false -&gt; problems += "The condition of '${node.name}' in workflow '$workflowId' can never hold: ${node.on.text}" else -&gt; problems += "No run of workflow '$workflowId' can reach '${node.name}', because what it waits on can never succeed" }</ID>
+    <ID>CommentCrutch:KoinDependencyAdapter.kt:KoinDependencyAdapter$// -------------------- DependencyAdapter --------------------</ID>
+    <ID>CommentCrutch:KoinDependencyAdapter.kt:KoinDependencyAdapter$// -------------------- Internal Scope Wrapper --------------------</ID>
+    <ID>CommentCrutch:KoinDependencyAdapter.kt:KoinDependencyAdapter$// -------------------- ScopeBuilder Implementation --------------------</ID>
+    <ID>CommentCrutch:KoinDependencyAdapter.kt:KoinDependencyAdapter$// 1. We declare 'T' as 'Any' (which satisfies the reified constraint).</ID>
+    <ID>ComplexCondition:GraphDefinition.kt:consumer.isEmpty() || provider.isEmpty() || consumerPort == null || providerPort == null</ID>
+    <ID>CyclomaticComplexMethod:DeploymentCoverage.kt:fun DeploymentDeclaration.coverage: DeploymentCoverage</ID>
+    <ID>CyclomaticComplexMethod:Graph.kt:fun Graph.autoWire</ID>
+    <ID>CyclomaticComplexMethod:GraphDefinition.kt:fun GraphShape.withDefinitionIdentity: GraphShape</ID>
+    <ID>CyclomaticComplexMethod:GraphJson.kt:fun Graph.toJsonElement: JsonElement</ID>
+    <ID>CyclomaticComplexMethod:GraphShape.kt:fun Graph.shape: GraphShape</ID>
+    <ID>CyclomaticComplexMethod:ReaktorArchitecture.kt:fun GraphShape.architecture: ReaktorArchitectureSnapshot</ID>
+    <ID>CyclomaticComplexMethod:WiringExplanation.kt:WiringExplainer$private fun consumed: PortExplanation</ID>
+    <ID>CyclomaticComplexMethod:WiringExplanation.kt:WiringExplainer$private fun provided: PortExplanation</ID>
+    <ID>EmptyElseBlock:ContainerNode.kt:ContainerNode$if (graph.node(route.id) !== route) add(route)</ID>
+    <ID>EnterpriseNoiseName:DependencyCapability.kt:DependencyCapabilityImpl : DependencyCapability</ID>
+    <ID>EnterpriseNoiseName:KoinDependencyAdapter.kt:KoinDependencyAdapter$ScopeBuilderImpl : ScopeBuilder</ID>
+    <ID>EnterpriseNoiseName:LifecycleCapability.kt:LifecycleCapabilityImpl : LifecycleCapability</ID>
+    <ID>EnterpriseNoiseName:NavigationCapability.kt:NavigationCapabilityImpl : NavigationCapability</ID>
+    <ID>EnumWrapping:StepState.kt:StepState</ID>
+    <ID>ExplicitItLambdaMultipleParameters:StepChecks.kt:{ total, it -&gt; total * it.size }</ID>
+    <ID>ExplicitItLambdaParameter:StepChecks.kt:{ it: Output&lt;*&gt; -&gt; if (succeeds[it] == true) it.endings else setOf(StepState.Skipped) }</ID>
+    <ID>FinalNewline:DependencyCapability.kt:dev.shibasis.reaktor.graph.di.DependencyCapability.kt</ID>
+    <ID>FinalNewline:NavCommand.kt:dev.shibasis.reaktor.graph.navigation.NavCommand.kt</ID>
+    <ID>FinalNewline:NavigationCapability.kt:dev.shibasis.reaktor.graph.navigation.NavigationCapability.kt</ID>
+    <ID>FinalNewline:Payload.kt:dev.shibasis.reaktor.graph.navigation.Payload.kt</ID>
+    <ID>FinalNewline:Reaktor.kt:dev.shibasis.reaktor.graph.Reaktor.kt</ID>
+    <ID>FunctionExpressionBody:BasicNode.kt:BasicNode${ return "${super.toString()} [Basic]" }</ID>
+    <ID>FunctionExpressionBody:ContainerNode.kt:ContainerNode${ return "${super.toString()} [Container] children=${graphs.size} active=${activeGraphIndex.value}" }</ID>
+    <ID>FunctionExpressionBody:ControllerNode.kt:ControllerNode${ return "${super.toString()} [Controller]" }</ID>
+    <ID>FunctionExpressionBody:Graph.kt:Graph${ return "[Graph] label='$label' id='$id' nodes=${nodes.size} stackDepth=${backStack.entries.value.size}, sentinel=$sentinel" }</ID>
+    <ID>FunctionExpressionBody:NavigationEdge.kt:NavigationEdge${ return "[NavigationEdge] $id: ${start.pattern} -&gt; ${end.pattern}" + if (isCrossGraph) " (cross-graph)" else "" }</ID>
+    <ID>FunctionExpressionBody:Node.kt:Node${ return "[${this::class.simpleName}] label='$label' id='$id' inputs=${consumerPorts.flattenedValues().size} outputs=${providerPorts.flattenedValues().size}" }</ID>
+    <ID>FunctionExpressionBody:RouteNode.kt:RouteNode${ return "${super.toString()} [Route] pattern='$pattern'" }</ID>
+    <ID>FunctionExpressionBody:RouteNode.kt:RouteNode${ return attachedNodes().firstOrNull() }</ID>
+    <ID>FunctionLiteral:BasicNode.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ChannelNode.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ChannelNode.kt:ChannelNode$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ChannelNode.kt:Publishes$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ChannelNode.kt:Subscribes$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ChannelNodeTest.kt:ChannelNodeTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Condition.kt:AllOf$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Condition.kt:AnyOf$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContainerNode.kt:ContainerNode$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractNode.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractNode.kt:CallPort$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractNode.kt:ContractNode$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractNode.kt:PortLink$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractNode.kt:WireIdentity$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ContractNodeTest.kt:ContractNodeTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:DeploymentCoverage.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:DeploymentCoverage.kt:DeploymentCoverage$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Digraph.kt:Digraph$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Graph.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Graph.kt:Graph$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:GraphCoverage.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:GraphCoverage.kt:GraphCoverage$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:GraphDefinition.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:GraphDefinitionTest.kt:GraphDefinitionTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:GraphPorts.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:GraphShape.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:GraphTraversalTest.kt:GraphTraversalTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Inline.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Inline.kt:InlineRun$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:InlineTest.kt:Checkout$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:InlineTest.kt:Greeting$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:InlineTest.kt:Inbox$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:InlineTest.kt:Moderation$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:InlineTest.kt:Queueing$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:InlineTest.kt:Slow$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:InlineTest.kt:Strict$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:IslandCatalog.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Output.kt:EitherNode$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Output.kt:Output$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Payload.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Ready.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:ReaktorArchitecture.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Resources.kt:ResourceNode.&lt;no name provided&gt;$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Resources.kt:Uses.&lt;no name provided&gt;$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:RouteExitTest.kt:RouteExitTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:RouteNode.kt:RouteNode$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:RunShape.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:RunShape.kt:RunShape$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:StepChecks.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:StepGraphTest.kt:StepGraphTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Steps.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:WiringExplanation.kt:WiringExplainer$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:WorkflowRoutes.kt:WorkflowRoutes$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:WorkflowTest.kt:WorkflowTest$&lt;anonymous&gt;</ID>
+    <ID>FunctionNaming:ContainerNode.kt:fun&lt;CN: ContainerNode, G: Graph&gt; Graph.Container: CN</ID>
+    <ID>FunctionNaming:Graph.kt:fun&lt;G: Graph&gt; Graph.Graph: G</ID>
+    <ID>FunctionNaming:Node.kt:fun&lt;N: Node&gt; Graph.Node: N</ID>
+    <ID>FunctionNaming:RouteNode.kt:fun &lt;Binding : RouteBinding&lt;Payload&gt;&gt; Graph.Root: RouteNode&lt;Payload, Binding&gt;</ID>
+    <ID>FunctionNaming:RouteNode.kt:fun &lt;C : ContainerNode&gt; Graph.Root: C</ID>
+    <ID>FunctionNaming:RouteNode.kt:fun&lt;P: Payload, Binding: RouteBinding&lt;P&gt;&gt; Graph.Route: RouteNode&lt;P, Binding&gt;</ID>
+    <ID>FunctionNaming:WorkflowRoutes.kt:WorkflowRoutes$fun DELETE</ID>
+    <ID>FunctionNaming:WorkflowRoutes.kt:WorkflowRoutes$fun GET</ID>
+    <ID>FunctionNaming:WorkflowRoutes.kt:WorkflowRoutes$fun POST</ID>
+    <ID>FunctionStartOfBodySpacing:NavCommand.kt:Push.Companion$@JsName("construct") operator fun&lt;P: Payload, R&gt; invoke</ID>
+    <ID>FunctionStartOfBodySpacing:NavCommand.kt:Push.Companion$@JsName("construstUnit") operator fun&lt;P: Payload&gt; invoke</ID>
+    <ID>FunctionStartOfBodySpacing:NavCommand.kt:Replace.Companion$@JsName("construct") operator fun&lt;P: Payload, R&gt; invoke</ID>
+    <ID>FunctionStartOfBodySpacing:NavCommand.kt:Replace.Companion$@JsName("constructUnit") operator fun&lt;P: Payload&gt; invoke</ID>
+    <ID>ImportOrdering:ContainerNode.kt:import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.GraphShape import dev.shibasis.reaktor.graph.core.NodeKind import kotlinx.coroutines.flow.Flow import dev.shibasis.reaktor.portgraph.graph.connect import dev.shibasis.reaktor.portgraph.port.consumes import dev.shibasis.reaktor.portgraph.port.registerProvider import dev.shibasis.reaktor.graph.navigation.Payload import kotlinx.coroutines.flow.MutableStateFlow import dev.shibasis.reaktor.portgraph.traversal.Visitable import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:ContractNode.kt:import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.NodeKind import dev.shibasis.reaktor.graph.core.PortShape import dev.shibasis.reaktor.graph.core.ShapeAttributes import dev.shibasis.reaktor.graph.core.shape import dev.shibasis.reaktor.graph.core.node.BasicNode import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.portgraph.attach.AttachmentKey import dev.shibasis.reaktor.portgraph.attach.attachment import dev.shibasis.reaktor.portgraph.attach.update import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.port.Key import dev.shibasis.reaktor.portgraph.port.PortCapability import dev.shibasis.reaktor.portgraph.port.PortDelegate import dev.shibasis.reaktor.portgraph.port.ProviderPort import dev.shibasis.reaktor.portgraph.port.Type import dev.shibasis.reaktor.portgraph.port.registerConsumer import dev.shibasis.reaktor.portgraph.port.registerProvider import dev.shibasis.reaktor.service.ServiceCall import dev.shibasis.reaktor.service.ServiceExecutionPhase import dev.shibasis.reaktor.service.contract.Call import dev.shibasis.reaktor.service.contract.CallAttributes import dev.shibasis.reaktor.service.contract.DirectCallHandle import dev.shibasis.reaktor.service.contract.Exchange import dev.shibasis.reaktor.service.contract.HttpLink import dev.shibasis.reaktor.service.contract.Installed import dev.shibasis.reaktor.service.contract.Interceptor import dev.shibasis.reaktor.service.contract.InterceptorScope import dev.shibasis.reaktor.service.contract.InterceptorShape import dev.shibasis.reaktor.service.contract.InterceptorSource import dev.shibasis.reaktor.service.contract.Interceptors import dev.shibasis.reaktor.service.contract.Link import dev.shibasis.reaktor.service.contract.LocalLink import dev.shibasis.reaktor.service.contract.Served import dev.shibasis.reaktor.service.contract.Service import dev.shibasis.reaktor.service.contract.Stream import dev.shibasis.reaktor.service.contract.Unlinked import dev.shibasis.reaktor.service.contract.VersionedInterceptorSource import dev.shibasis.reaktor.service.contract.descriptors import dev.shibasis.reaktor.service.contract.over import kotlinx.atomicfu.atomic import kotlinx.coroutines.flow.Flow import kotlinx.coroutines.flow.emitAll import kotlinx.coroutines.flow.flow import kotlinx.coroutines.withContext import kotlinx.coroutines.currentCoroutineContext import kotlin.properties.PropertyDelegateProvider</ID>
+    <ID>ImportOrdering:ContractNodeTest.kt:import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.autoWire import dev.shibasis.reaktor.graph.core.provides import dev.shibasis.reaktor.graph.core.node.BasicNode import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.graph.core.shape import dev.shibasis.reaktor.portgraph.port.flattenedValues import dev.shibasis.reaktor.service.ServiceCall import dev.shibasis.reaktor.service.contract.CallAttributes import dev.shibasis.reaktor.service.ServiceExecutionPhase import dev.shibasis.reaktor.service.SpanBuffer import dev.shibasis.reaktor.service.contract.Effect import dev.shibasis.reaktor.service.contract.Exchange import dev.shibasis.reaktor.service.contract.Interceptor import dev.shibasis.reaktor.service.contract.LocalLink import dev.shibasis.reaktor.service.contract.Next import dev.shibasis.reaktor.service.contract.Position import dev.shibasis.reaktor.service.contract.Service import dev.shibasis.reaktor.service.contract.Spans import dev.shibasis.reaktor.service.contract.invoke import dev.shibasis.reaktor.service.contract.over import kotlinx.coroutines.test.runTest import kotlinx.serialization.Serializable import kotlin.test.Test import kotlin.test.assertEquals import kotlin.test.assertTrue import dev.shibasis.reaktor.service.contract.CallMetadata import dev.shibasis.reaktor.service.contract.Side import kotlinx.coroutines.withContext</ID>
+    <ID>ImportOrdering:ControllerNode.kt:import dev.shibasis.reaktor.graph.navigation.Payload import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.portgraph.port.ConsumerPort import kotlinx.coroutines.flow.MutableStateFlow import kotlin.js.JsExport import dev.shibasis.reaktor.graph.core.NodeKind</ID>
+    <ID>ImportOrdering:DeploymentTopology.kt:import dev.shibasis.reaktor.graph.core.node.BasicNode import dev.shibasis.reaktor.graph.core.node.Node import kotlinx.serialization.Serializable import dev.shibasis.reaktor.graph.NodeIdentity import dev.shibasis.reaktor.graph.serviceInterceptors import dev.shibasis.reaktor.portgraph.port.* import dev.shibasis.reaktor.service.contract.*</ID>
+    <ID>ImportOrdering:Graph.kt:import dev.shibasis.reaktor.graph.core.node.currentRoute import co.touchlab.kermit.Logger import dev.shibasis.reaktor.core.capabilities.ConcurrencyCapability import dev.shibasis.reaktor.core.capabilities.ConcurrencyCapabilityImpl import dev.shibasis.reaktor.core.framework.Feature import dev.shibasis.reaktor.core.memory.MemoryPressure import dev.shibasis.reaktor.core.memory.MemoryPressureBus import dev.shibasis.reaktor.core.memory.MemoryPressureLevel import dev.shibasis.reaktor.graph.di.DependencyCapability import dev.shibasis.reaktor.graph.di.DependencyCapabilityImpl import dev.shibasis.reaktor.graph.capabilities.Lifecycle import dev.shibasis.reaktor.graph.capabilities.LifecycleCapability import dev.shibasis.reaktor.graph.capabilities.LifecycleCapabilityImpl import dev.shibasis.reaktor.graph.navigation.Forward import dev.shibasis.reaktor.graph.navigation.NavigationCapability import dev.shibasis.reaktor.graph.navigation.NavigationCapabilityImpl import dev.shibasis.reaktor.graph.navigation.NavigationActivation import dev.shibasis.reaktor.graph.navigation.ScreenPresentation import kotlinx.coroutines.flow.MutableStateFlow import kotlinx.coroutines.flow.StateFlow import kotlinx.coroutines.flow.asStateFlow import kotlinx.coroutines.flow.first import kotlinx.coroutines.flow.update import kotlin.coroutines.CoroutineContext import kotlin.coroutines.EmptyCoroutineContext import dev.shibasis.reaktor.graph.navigation.Payload import dev.shibasis.reaktor.graph.navigation.BackStackEntry import dev.shibasis.reaktor.graph.navigation.Push import dev.shibasis.reaktor.graph.navigation.Replace import dev.shibasis.reaktor.graph.navigation.Back import dev.shibasis.reaktor.graph.navigation.Pop import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.graph.core.node.RouteNode import dev.shibasis.reaktor.portgraph.port.Key import dev.shibasis.reaktor.portgraph.port.Type import dev.shibasis.reaktor.portgraph.port.Type.Companion.Type import dev.shibasis.reaktor.portgraph.port.ProviderPort import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.port.KeyType import dev.shibasis.reaktor.portgraph.port.PortCapability import dev.shibasis.reaktor.portgraph.port.PortCapabilityImpl import dev.shibasis.reaktor.portgraph.port.registerConsumer import dev.shibasis.reaktor.portgraph.port.registerProvider import dev.shibasis.reaktor.portgraph.port.flattenedValues import dev.shibasis.reaktor.portgraph.graph.connect import dev.shibasis.reaktor.graph.di.DependencyAdapter import dev.shibasis.reaktor.graph.di.DependencyException import dev.shibasis.reaktor.graph.di.Dependency import dev.shibasis.reaktor.graph.navigation.NavCommand import dev.shibasis.reaktor.portgraph.graph.PortGraph import dev.shibasis.reaktor.portgraph.traversal.Relation import dev.shibasis.reaktor.portgraph.traversal.Step import dev.shibasis.reaktor.portgraph.traversal.Visitable import dev.shibasis.reaktor.portgraph.traversal.depthFirst import dev.shibasis.reaktor.core.framework.reaktorDefaultDispatcher import kotlinx.coroutines.CoroutineDispatcher import kotlinx.atomicfu.atomic import kotlin.js.JsExport import kotlin.uuid.Uuid</ID>
+    <ID>ImportOrdering:GraphCoverage.kt:import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.graph.core.node.RouteNode import dev.shibasis.reaktor.portgraph.Unique import dev.shibasis.reaktor.graph.core.node.Exits import dev.shibasis.reaktor.portgraph.traversal.breadthFirst</ID>
+    <ID>ImportOrdering:GraphDefinitionTest.kt:import dev.shibasis.reaktor.graph.core.* import dev.shibasis.reaktor.service.* import dev.shibasis.reaktor.service.contract.Metadata import dev.shibasis.reaktor.service.contract.Spans import kotlinx.coroutines.test.runTest import kotlinx.serialization.Serializable import kotlin.test.* import dev.shibasis.reaktor.service.contract.Service</ID>
+    <ID>ImportOrdering:GraphShape.kt:import dev.shibasis.reaktor.graph.ChannelNode import dev.shibasis.reaktor.graph.ContractNode import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.graph.core.node.RouteNode import dev.shibasis.reaktor.graph.core.node.ExitPort import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.port.Key import dev.shibasis.reaktor.portgraph.port.PortCapability import dev.shibasis.reaktor.portgraph.port.PortEventListener import dev.shibasis.reaktor.portgraph.port.flattenedValues import dev.shibasis.reaktor.portgraph.traversal.Members import dev.shibasis.reaktor.portgraph.traversal.Relation import dev.shibasis.reaktor.portgraph.traversal.Step import dev.shibasis.reaktor.portgraph.traversal.Visitable import dev.shibasis.reaktor.portgraph.traversal.depthFirst import dev.shibasis.reaktor.service.OperationDescriptor import dev.shibasis.reaktor.service.ServiceAccess import dev.shibasis.reaktor.service.contract.ChannelShape import dev.shibasis.reaktor.service.contract.ContractShape import dev.shibasis.reaktor.service.contract.InterceptorShape import kotlinx.coroutines.channels.awaitClose import kotlinx.coroutines.flow.callbackFlow import kotlinx.coroutines.flow.Flow import kotlinx.coroutines.flow.drop import kotlinx.coroutines.flow.first import kotlinx.coroutines.flow.flow import kotlinx.coroutines.flow.merge import kotlinx.serialization.Serializable import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:GraphWireTest.kt:import dev.shibasis.reaktor.graph.core.node.currentRoute import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.BasicNode import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.graph.core.node.Root import dev.shibasis.reaktor.graph.core.node.Route import dev.shibasis.reaktor.graph.core.node.RouteBinding import dev.shibasis.reaktor.graph.core.node.exit import dev.shibasis.reaktor.graph.core.node.provide import dev.shibasis.reaktor.graph.core.provides import dev.shibasis.reaktor.graph.core.wire import dev.shibasis.reaktor.graph.navigation.Payload import dev.shibasis.reaktor.portgraph.port.consumes import dev.shibasis.reaktor.portgraph.port.provides import kotlin.test.*</ID>
+    <ID>ImportOrdering:InlineTest.kt:import dev.shibasis.reaktor.graph.Reaktor import dev.shibasis.reaktor.graph.Workflow import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.BasicNode import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.graph.core.shape import dev.shibasis.reaktor.graph.intercept import dev.shibasis.reaktor.service.contract.Effect import dev.shibasis.reaktor.service.contract.Exchange import dev.shibasis.reaktor.service.contract.Interceptor import dev.shibasis.reaktor.service.contract.Next import kotlin.coroutines.AbstractCoroutineContextElement import kotlin.coroutines.CoroutineContext import kotlin.test.Test import kotlin.test.assertEquals import kotlin.test.assertFailsWith import kotlin.test.assertTrue import kotlin.time.Duration.Companion.milliseconds import kotlin.time.Duration.Companion.seconds import kotlinx.coroutines.currentCoroutineContext import kotlinx.coroutines.delay import kotlinx.coroutines.test.runTest import kotlinx.coroutines.withContext</ID>
+    <ID>ImportOrdering:KoinDependencyAdapter.kt:import dev.shibasis.reaktor.core.framework.Feature import org.koin.core.KoinApplication import org.koin.core.annotation.KoinInternalApi import org.koin.core.context.startKoin import org.koin.dsl.KoinAppDeclaration import org.koin.core.definition.BeanDefinition import org.koin.core.definition.Definition import org.koin.core.definition.Kind import org.koin.core.instance.FactoryInstanceFactory import org.koin.core.instance.ScopedInstanceFactory import org.koin.core.module.Module import org.koin.core.parameter.parametersOf import org.koin.core.qualifier.Qualifier import org.koin.core.qualifier.named import org.koin.core.scope.Scope import org.koin.dsl.module import kotlin.reflect.KClass</ID>
+    <ID>ImportOrdering:NavigationEdge.kt:import dev.shibasis.reaktor.graph.navigation.Payload import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.NavBinding import dev.shibasis.reaktor.graph.core.node.RouteNode import dev.shibasis.reaktor.portgraph.edge.Edge import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.port.Key import dev.shibasis.reaktor.portgraph.port.registerConsumer import kotlin.js.JsExport import kotlin.js.JsName</ID>
+    <ID>ImportOrdering:Node.kt:import dev.shibasis.reaktor.core.capabilities.ConcurrencyCapability import dev.shibasis.reaktor.core.capabilities.ConcurrencyCapabilityImpl import dev.shibasis.reaktor.core.memory.MemoryPressure import dev.shibasis.reaktor.core.memory.MemoryPressureBus import dev.shibasis.reaktor.core.memory.MemoryPressureLevel import dev.shibasis.reaktor.graph.capabilities.Lifecycle import dev.shibasis.reaktor.graph.capabilities.LifecycleCapability import dev.shibasis.reaktor.graph.capabilities.LifecycleCapabilityImpl import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.NodeKind import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.port.PortCapability import dev.shibasis.reaktor.portgraph.port.PortCapabilityImpl import dev.shibasis.reaktor.portgraph.port.flattenedValues import dev.shibasis.reaktor.graph.navigation.Payload import dev.shibasis.reaktor.portgraph.node.PortNode import kotlinx.atomicfu.atomic import kotlinx.coroutines.CoroutineDispatcher import kotlinx.coroutines.flow.MutableStateFlow import kotlin.js.JsExport import kotlin.uuid.Uuid</ID>
+    <ID>ImportOrdering:Payload.kt:import dev.shibasis.reaktor.core.framework.compactJson import dev.shibasis.reaktor.core.framework.lenientJson import dev.shibasis.reaktor.portgraph.Unique import dev.shibasis.reaktor.portgraph.UniqueImpl import dev.shibasis.reaktor.graph.core.edge.NavigationEdge import kotlinx.coroutines.CompletableDeferred import kotlinx.serialization.DeserializationStrategy import kotlinx.serialization.Serializable import kotlinx.serialization.SerializationStrategy import kotlinx.serialization.json.JsonObject import kotlinx.serialization.json.JsonPrimitive import kotlinx.serialization.json.jsonObject import kotlinx.serialization.json.jsonPrimitive import kotlinx.serialization.serializer import kotlin.js.JsExport</ID>
+    <ID>ImportOrdering:RouteExitTest.kt:import dev.shibasis.reaktor.graph.core.node.currentRoute import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.autoWire import dev.shibasis.reaktor.graph.core.definitionArtifact import dev.shibasis.reaktor.graph.core.node.ContainerNode import dev.shibasis.reaktor.graph.core.node.Route import dev.shibasis.reaktor.graph.core.node.RouteBinding import dev.shibasis.reaktor.graph.core.node.exit import dev.shibasis.reaktor.graph.core.requireFullyWired import dev.shibasis.reaktor.graph.core.shape import dev.shibasis.reaktor.graph.navigation.Payload import kotlin.test.*</ID>
+    <ID>ImportOrdering:RouteNode.kt:import dev.shibasis.reaktor.graph.navigation.Payload import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.edge.NavigationEdge import dev.shibasis.reaktor.portgraph.edge.Edge import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.port.Key import dev.shibasis.reaktor.portgraph.port.KeyType import dev.shibasis.reaktor.portgraph.port.ProviderPort import dev.shibasis.reaktor.portgraph.port.Type.Companion.Type import dev.shibasis.reaktor.portgraph.port.flattenedValues import dev.shibasis.reaktor.portgraph.port.registerConsumer import dev.shibasis.reaktor.portgraph.port.registerProvider import dev.shibasis.reaktor.graph.navigation.NavCommand import dev.shibasis.reaktor.graph.navigation.Pop import dev.shibasis.reaktor.graph.navigation.Push import dev.shibasis.reaktor.graph.navigation.Replace import dev.shibasis.reaktor.graph.navigation.Return import dev.shibasis.reaktor.graph.navigation.payloadOf import dev.shibasis.reaktor.graph.navigation.toRoute import dev.shibasis.reaktor.io.network.RoutePattern import kotlinx.coroutines.flow.MutableStateFlow import kotlinx.coroutines.flow.update import kotlin.js.JsExport import kotlin.js.JsName import kotlin.properties.PropertyDelegateProvider import kotlin.properties.ReadOnlyProperty import kotlin.reflect.KClass import kotlin.reflect.KProperty import dev.shibasis.reaktor.graph.core.NodeKind import dev.shibasis.reaktor.portgraph.traversal.Relation import dev.shibasis.reaktor.portgraph.traversal.Visitable</ID>
+    <ID>ImportOrdering:StateInteractor.kt:import dev.shibasis.reaktor.graph.core.Graph import kotlinx.coroutines.flow.MutableStateFlow import kotlinx.coroutines.flow.StateFlow import kotlinx.coroutines.flow.asStateFlow import kotlinx.coroutines.flow.update import dev.shibasis.reaktor.graph.core.NodeKind</ID>
+    <ID>ImportOrdering:Steps.kt:import dev.shibasis.reaktor.graph.Workflow import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.service.contract.Effect import kotlinx.serialization.KSerializer import kotlinx.serialization.SerializationException import kotlinx.serialization.serializer import kotlin.properties.PropertyDelegateProvider import kotlin.properties.ReadOnlyProperty import kotlin.time.Duration import kotlin.time.Duration.Companion.minutes import kotlin.reflect.typeOf</ID>
+    <ID>ImportOrdering:Workflow.kt:import dev.shibasis.reaktor.graph.core.Graph import dev.shibasis.reaktor.graph.core.Graph as childGraph import dev.shibasis.reaktor.portgraph.traversal.Visitable import dev.shibasis.reaktor.graph.core.NodeKind import dev.shibasis.reaktor.graph.core.ShapeAttributes import dev.shibasis.reaktor.graph.core.node.BasicNode import dev.shibasis.reaktor.graph.core.node.Node import dev.shibasis.reaktor.portgraph.graph.connect import dev.shibasis.reaktor.portgraph.port.ConsumerPort import dev.shibasis.reaktor.portgraph.port.ProviderPort import dev.shibasis.reaktor.portgraph.port.Key import dev.shibasis.reaktor.portgraph.port.Type import dev.shibasis.reaktor.portgraph.port.registerConsumer import dev.shibasis.reaktor.portgraph.port.registerProvider import dev.shibasis.reaktor.service.ServiceCall import dev.shibasis.reaktor.service.contract.CallAttributes import dev.shibasis.reaktor.service.contract.Effect import dev.shibasis.reaktor.service.contract.activity import kotlinx.coroutines.currentCoroutineContext import kotlinx.coroutines.withContext</ID>
+    <ID>ImportOrdering:WorkflowClients.kt:import dev.shibasis.reaktor.portgraph.port.PortCapability import dev.shibasis.reaktor.portgraph.port.Key import dev.shibasis.reaktor.portgraph.port.registerConsumer import dev.shibasis.reaktor.service.contract.Service import dev.shibasis.reaktor.service.contract.over</ID>
+    <ID>Indentation:Graph.kt: </ID>
+    <ID>Indentation:GraphDefinition.kt: </ID>
+    <ID>Indentation:NavCommand.kt:Push.Companion$ </ID>
+    <ID>Indentation:NavCommand.kt:Replace.Companion$ </ID>
+    <ID>Indentation:RouteNode.kt:RouteNode$ </ID>
+    <ID>Indentation:WiringExplanation.kt:WiringExplainer$ </ID>
+    <ID>LongMethod:GraphJson.kt:fun Graph.toJsonElement: JsonElement</ID>
+    <ID>LongMethod:ReaktorArchitecture.kt:fun GraphShape.architecture: ReaktorArchitectureSnapshot</ID>
+    <ID>LongMethod:WiringExplanation.kt:WiringExplainer$private fun consumed: PortExplanation</ID>
+    <ID>LoopWithTooManyJumpStatements:Graph.kt:Graph$while</ID>
+    <ID>LoopWithTooManyJumpStatements:Node.kt:Node$while</ID>
+    <ID>MatchingDeclarationName:GraphPorts.kt:GraphOutput</ID>
+    <ID>MaxLineLength:BasicNode.kt:Node { graph -&gt; object : BasicNode(graph) { override val label = T::class.simpleName.orEmpty() } }.registerProvider(key, value)</ID>
+    <ID>MaxLineLength:CallAttributesTest.kt:CallAttributesTest$val attributes = mapOf("principal" to "ada", "authorized" to true, ServiceCall.EdgeAttribute to "outer-edge")</ID>
+    <ID>MaxLineLength:CallAttributesTest.kt:CallAttributesTest$val caller = mapOf("principal" to "ada", "authorized" to true, ServiceCall.EdgeAttribute to "outer-edge")</ID>
+    <ID>MaxLineLength:ChannelNode.kt:ChannelNode$broker.active.collectLatest { active -&gt; if (active) feed.feed(channel).collect { broker.accept(it.message, it.metadata) } }</ID>
+    <ID>MaxLineLength:ChannelNode.kt:ChannelNode$val deadLetters: ConsumerPort&lt;Publisher&lt;M&gt;&gt;? = channel.deadLetter?.let { registerConsumer&lt;Publisher&lt;M&gt;&gt;(Key(""), publishType(it)) }</ID>
+    <ID>MaxLineLength:ChannelNode.kt:Publishes$checkNotNull(port.impl) { "No $channel is wired to ${port.owner}. Add graph.channel(${channel.id}) and wire the graph before publishing." }</ID>
+    <ID>MaxLineLength:ChannelNode.kt:Publishes$else</ID>
+    <ID>MaxLineLength:ChannelNode.kt:Subscribes$is PortEvent.Connected -&gt; port.impl?.subscribe(name, concurrency, handler)?.let { subscription.getAndSet(it)?.cancel() }</ID>
+    <ID>MaxLineLength:ChannelNode.kt:fun</ID>
+    <ID>MaxLineLength:ChannelNode.kt:return SocketSession(name, served(), channels().filter { it.channel.id in allowed }.map { it.broker }, coroutineScope, attributes, send)</ID>
+    <ID>MaxLineLength:ChannelNode.kt:val subscribes = Subscribes(node.registerConsumer&lt;Broker&lt;M&gt;&gt;(Key(""), subscribeType(channel)), channel, name ?: property.name, concurrency, handler)</ID>
+    <ID>MaxLineLength:ChannelNodeTest.kt:ChannelNodeTest$assertEquals(node.ports.single { it.provides &amp;&amp; it.type == "subscribe:test.pings" }.definitionId, delivered.port)</ID>
+    <ID>MaxLineLength:ChannelNodeTest.kt:ChannelNodeTest$val join = graph.join(North, South, Both, 10.seconds, stamp, stamp, lateness = 120.seconds) { north, south -&gt; Confirmed(north.bird, north.second, south.second) }</ID>
+    <ID>MaxLineLength:Condition.kt:AllOf$override fun about</ID>
+    <ID>MaxLineLength:Condition.kt:AnyOf$override fun about</ID>
+    <ID>MaxLineLength:Condition.kt:Ended$internal</ID>
+    <ID>MaxLineLength:Condition.kt:Ended$override val handles get() = if (state == StepState.Failed || state == StepState.TimedOut) listOf(node) else emptyList()</ID>
+    <ID>MaxLineLength:Condition.kt:Matches$internal</ID>
+    <ID>MaxLineLength:ContainerNode.kt:ContainerNode$override</ID>
+    <ID>MaxLineLength:ContractNode.kt:CallPort$if (edge.isEmpty()) operation(request) else withContext(CallAttributes(attributes + (ServiceCall.EdgeAttribute to edge))) { operation(request) }</ID>
+    <ID>MaxLineLength:ContractNode.kt:CallPort$val operation = consumer.impl ?: error("No ${call.id} provider is wired to ${consumer.owner}. Add graph.serve or graph.remote for ${call.service.id} and wire the graph before calling.")</ID>
+    <ID>MaxLineLength:ContractNode.kt:ContractNode$override fun toString: String</ID>
+    <ID>MaxLineLength:ContractNode.kt:ContractNode$registerProvider&lt;suspend (Any?) -&gt; Any?&gt;(Key(call.name), callType(call), { request -&gt; link.call(call, request) })</ID>
+    <ID>MaxLineLength:ContractNode.kt:ContractNode$val</ID>
+    <ID>MaxLineLength:ContractNode.kt:ContractNode$val operations get() = api.descriptors(if (role == ContractRole.Server) ServiceExecutionPhase.SERVER else ServiceExecutionPhase.CLIENT)</ID>
+    <ID>MaxLineLength:ContractNode.kt:ContractNode.&lt;no name provided&gt;$override fun interceptors: List&lt;Installed&gt;</ID>
+    <ID>MaxLineLength:ContractNode.kt:PortLink$"No ${port.type.contractId} provider is wired to ${port.owner}. Add graph.serve(…) or graph.remote(…) for ${port.type.contractId} and wire the graph before calling."</ID>
+    <ID>MaxLineLength:ContractNode.kt:PortLink$override fun &lt;In, Out&gt; directHandle: DirectCallHandle&lt;In, Out&gt;?</ID>
+    <ID>MaxLineLength:ContractNode.kt:PortLink$override fun &lt;In, Out&gt; stream: Flow&lt;Out&gt;</ID>
+    <ID>MaxLineLength:ContractNode.kt:PortLink$override suspend fun &lt;In, Out&gt; transmit: Out</ID>
+    <ID>MaxLineLength:ContractNode.kt:PortLink$return port.suspended { if (edge.isEmpty()) block() else withContext(CallAttributes(attributes + (ServiceCall.EdgeAttribute to edge))) { block() } }</ID>
+    <ID>MaxLineLength:ContractNode.kt:WireIdentity$val</ID>
+    <ID>MaxLineLength:ContractNode.kt:val Type.callName: String? get() = type.takeIf { it.startsWith(ContractPrefix) }?.substringAfter('/', "")?.ifEmpty { null }</ID>
+    <ID>MaxLineLength:ContractNode.kt:val Type.contractId: String? get() = type.takeIf { it.startsWith(ContractPrefix) }?.removePrefix(ContractPrefix)?.substringBefore('/')</ID>
+    <ID>MaxLineLength:ContractNodeTest.kt:ContractNodeTest$assertTrue(shape.scopes.single { it.label == "mock" }.outputs.any { it.name == "counter" &amp;&amp; it.node == mock.counter.id.toString() })</ID>
+    <ID>MaxLineLength:ContractNodeTest.kt:ContractNodeTest.&lt;no name provided&gt;$override suspend fun &lt;In, R&gt; intercept: R</ID>
+    <ID>MaxLineLength:ContractNodeTest.kt:Seen$private</ID>
+    <ID>MaxLineLength:DeepLinks.kt:DeepLink.Companion$val hex = if (this[index] == '%' &amp;&amp; index + 2 &lt;= lastIndex) substring(index + 1, index + 3).toIntOrNull(16) else null</ID>
+    <ID>MaxLineLength:DeploymentCoverage.kt:CoverageCount(activityNodes.count { it.definitionId.isNotEmpty() &amp;&amp; it.definitionId in observedNodes }, activityNodes.size)</ID>
+    <ID>MaxLineLength:DeploymentCoverage.kt:CoverageCount(connectedClients, clients.size)</ID>
+    <ID>MaxLineLength:DeploymentCoverage.kt:CoverageCount(coveredBindings, declaredBindings.size)</ID>
+    <ID>MaxLineLength:DeploymentCoverage.kt:DeploymentCoverage$val complete: Boolean get() = findings.isEmpty() &amp;&amp; listOf(shape, bindings, ingress, typedClients, activities).all { it.complete }</ID>
+    <ID>MaxLineLength:DeploymentCoverage.kt:bindings.filter { it.kind == "durable_objects" &amp;&amp; it.ownerScript == null }.map { "object:${it.target ?: it.name}" }</ID>
+    <ID>MaxLineLength:DeploymentCoverage.kt:node.attributes["binding"] != null &amp;&amp; node.attributes["environments"]?.split(",")?.let { environment in it } != false</ID>
+    <ID>MaxLineLength:DeploymentCoverage.kt:wires.any { it.provider == client.id }.also { if (!it) findings += "Typed client ${client.label} has no consumer wire" }</ID>
+    <ID>MaxLineLength:DeploymentCoverageTest.kt:DeploymentCoverageTest$private fun island</ID>
+    <ID>MaxLineLength:DeploymentCoverageTest.kt:DeploymentCoverageTest$private fun node</ID>
+    <ID>MaxLineLength:DeploymentCoverageTest.kt:DeploymentCoverageTest$val declaration = DeploymentDeclaration("campaignEngagement", "prod", listOf(BindingDeclaration("DB", "d1_databases")))</ID>
+    <ID>MaxLineLength:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$assertEquals("chat-prod", shape.graph.nodes.single { it.attributes["binding"] == "REMOTE" }.attributes["ownerScript"])</ID>
+    <ID>MaxLineLength:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$if (node.attributes["binding"] == "LEDGER") node.copy(attributes = node.attributes + ("environments" to "prod")) else node</ID>
+    <ID>MaxLineLength:DeploymentTopology.kt:BindingDeclaration$data</ID>
+    <ID>MaxLineLength:Digraph.kt:Digraph$groups.indices.forEach { a -&gt; groups.indices.forEach { b -&gt; if (a != b &amp;&amp; reached[a].meets(present[b])) arcs += "$a" to "$b" } }</ID>
+    <ID>MaxLineLength:Digraph.kt:Digraph$return nodes.indices.filter { at -&gt; nodes[at] != id &amp;&amp; (component[at] == c &amp;&amp; cyclic[c] || reach[c].has(component[at])) }.mapTo(LinkedHashSet()) { nodes[it] }</ID>
+    <ID>MaxLineLength:Digraph.kt:Digraph$return nodes.indices.filter { at -&gt; nodes[at] != id &amp;&amp; (component[at] == c &amp;&amp; cyclic[c] || reach[component[at]].has(c)) }.mapTo(LinkedHashSet()) { nodes[it] }</ID>
+    <ID>MaxLineLength:Digraph.kt:Digraph$val present = groups.map { group -&gt; LongArray(words).also { bits -&gt; group.forEach { id -&gt; index[id]?.let { bits.mark(component[it]) } } } }</ID>
+    <ID>MaxLineLength:Digraph.kt:Digraph$val reached = groups.map { group -&gt; LongArray(words).also { bits -&gt; group.forEach { id -&gt; index[id]?.let { bits.join(reach[component[it]]) } } } }</ID>
+    <ID>MaxLineLength:DigraphTest.kt:DigraphTest$private val chain = Digraph(listOf("a", "b", "c", "d", "lone"), listOf("a" to "b", "b" to "c", "a" to "c", "c" to "d"))</ID>
+    <ID>MaxLineLength:DigraphTest.kt:DigraphTest$val looped = Digraph(emptyList(), listOf("start" to "x", "x" to "y", "y" to "x", "y" to "end", "self" to "self"))</ID>
+    <ID>MaxLineLength:Graph.kt:"Graph '$label' has ambiguous dependency providers for key='${consumer.key.key}' type='${consumer.type.type}'"</ID>
+    <ID>MaxLineLength:Graph.kt:.</ID>
+    <ID>MaxLineLength:Graph.kt:Graph$Logger.w("Cross-graph navigation failed: no container found for graph '${destGraph.label}' (${destGraph.id}).")</ID>
+    <ID>MaxLineLength:Graph.kt:Graph$fun addRoot</ID>
+    <ID>MaxLineLength:Graph.kt:Graph$override</ID>
+    <ID>MaxLineLength:Graph.kt:Graph$require(matches.size &lt;= 1) { "Graph '${scope.label}' has ambiguous providers for $type / $key: ${matches.joinToString { it.owner.toString() }}" }</ID>
+    <ID>MaxLineLength:Graph.kt:Graph$return "[Graph] label='$label' id='$id' nodes=${nodes.size} stackDepth=${backStack.entries.value.size}, sentinel=$sentinel"</ID>
+    <ID>MaxLineLength:Graph.kt:if (home !in tree()) registerConsumer&lt;T&gt;(key, type).let { if (!it.isConnected()) connect(it, provider).getOrThrow() }</ID>
+    <ID>MaxLineLength:Graph.kt:if (through.isNotEmpty()) append("\n ${provider.owner} provides it inside ${through.first()}; offer it with `by provides` from ${through.joinToString(", then ")}")</ID>
+    <ID>MaxLineLength:Graph.kt:private fun Graph.childGraphs: List&lt;Graph&gt;</ID>
+    <ID>MaxLineLength:Graph.kt:private fun List&lt;ProviderPort&lt;Any&gt;&gt;.matching</ID>
+    <ID>MaxLineLength:Graph.kt:require(nearest.size &lt;= 1) { "${consumer.owner} can take ${consumer.type.type} from ${nearest.joinToString { it.owner.toString() }}" }</ID>
+    <ID>MaxLineLength:Graph.kt:val everywhere = generateSequence(this) { it.parentGraph }.last().tree().flatMap { graph -&gt; graph.providers().map { it to graph } }</ID>
+    <ID>MaxLineLength:Graph.kt:val provider = requireNotNull(findProvider(type, key)) { "Graph '$label' requires a provider for $type / ${key.key}" } as ProviderPort&lt;T&gt;</ID>
+    <ID>MaxLineLength:Graph.kt:val reach = generateSequence((port.owner as? Node)?.graph ?: this@requireFullyWired) { it.parentGraph }.toSet()</ID>
+    <ID>MaxLineLength:Graph.kt:val through = generateSequence(graph) { it.parentGraph }.takeWhile { it !in reach }.map { "'${it.label}'" }.toList()</ID>
+    <ID>MaxLineLength:GraphCoverage.kt:GraphCoverage$"${route.pattern.ifEmpty { "(root)" }}: ${route.screens} screens" + if (route.reachable) "" else ", unreachable from the root"</ID>
+    <ID>MaxLineLength:GraphCoverage.kt:fun</ID>
+    <ID>MaxLineLength:GraphCoverage.kt:unwired = unconnectedConsumers().map { port -&gt; "${(port.owner as? Unique)?.label ?: port.owner}.${port.key.key}: ${port.type.type}" }</ID>
+    <ID>MaxLineLength:GraphCoverage.kt:val routes = (nodes.filterIsInstance&lt;RouteNode&lt;*, *&gt;&gt;().filter { it != sentinel } + nodes.filterIsInstance&lt;ContainerNode&gt;().map { it.route }).distinct()</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:"edge:" + digest(listOf("wire-v1", consumer, consumerPort, provider, providerPort, wire.type).joinToString("\u0000"))</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:"port:" + digest(listOf("port-v1", node.definitionId, key, port.type, port.provides.toString()).joinToString("\u0000"))</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:attributes = it.attributes.filterKeys { key -&gt; key in setOf("contract", "version", "role", "service") }.entries.sortedBy { entry -&gt; entry.key }.associate { entry -&gt; entry.toPair() }</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:contract = it.contract?.copy(operations = emptyList(), channels = emptyList())</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:definedNodes</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:definedScopes</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:definedWires</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:definitionDigest = digest("graph-definition-v2\u0000" + Json.encodeToString(GraphShape.serializer(), canonical))</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:inputs = it.inputs.map { row -&gt; row.copy(node = nodeIds[row.node] ?: scopeIds[row.node].orEmpty()) }</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:ports = it.ports.map { port -&gt; port.copy(key = portKey(port.key, port.type).orEmpty(), wiring = PortWiring.Unused, connections = 0) }.sortedWith(compareBy({ port -&gt; port.key }, { port -&gt; port.type }, { port -&gt; port.provides }))</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:provider = nodeIds[it.provider].orEmpty()</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:require(definitionDigest.isNotEmpty() &amp;&amp; definitionDigest == identified.definitionDigest) { "Graph definition digest does not match its topology" }</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:require(identified.scopes.all { it.definitionId.isNotEmpty() } &amp;&amp; identified.nodes.all { it.definitionId.isNotEmpty() &amp;&amp; it.ports.all { port -&gt; port.definitionId.isNotEmpty() } } &amp;&amp; identified.wires.all { it.definitionId.isNotEmpty() }) { "Ambiguous graph definitions cannot be retained as exact topology" }</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:routes.map { it.copy(from = nodeIds[it.from].orEmpty(), to = nodeIds[it.to].orEmpty()) }.sortedWith(compareBy({ it.from }, { it.to }))</ID>
+    <ID>MaxLineLength:GraphDefinition.kt:wire</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertEquals(first.nodes.associate { it.label to it.definitionId }, second.nodes.associate { it.label to it.definitionId })</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertEquals(subject.ports.single { it.type == contractType(DefinitionProbe()).type }.definitionId, recorded.port)</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertNotEquals(first.definitionDigest, first.copy(wires = emptyList()).withDefinitionIdentity().definitionDigest)</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertTrue(ambiguous.nodes.filter { it.label == "messaging" }.all { it.definitionId.isEmpty() &amp;&amp; it.ports.all { port -&gt; port.definitionId.isEmpty() } })</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertTrue(artifact.nodes.all { it.id == it.definitionId &amp;&amp; it.lifecycle == null &amp;&amp; it.ports.all { port -&gt; port.wiring == PortWiring.Unused &amp;&amp; port.connections == 0 } })</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertTrue(kotlinx.serialization.json.Json.encodeToString(GraphShape.serializer(), artifact).encodeToByteArray().size &lt; 524_288)</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$assertTrue(kotlinx.serialization.json.Json.encodeToString(GraphShape.serializer(), first).encodeToByteArray().size &gt; 600_000)</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$it.copy(nodes = it.nodes.reversed(), scopes = it.scopes.map { scope -&gt; scope.copy(active = false, backStack = listOf("c2")) })</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$val ambiguous = first.copy(nodes = first.nodes + first.nodes.first().copy(id = "duplicate")).withDefinitionIdentity()</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$val ambiguous = first.copy(nodes = first.nodes + first.nodes.last().copy(id = "chat-other")).withDefinitionIdentity()</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$val ambiguous = shape.copy(nodes = shape.nodes + shape.nodes.first().copy(id = "p-other")).withDefinitionIdentity()</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$}</ID>
+    <ID>MaxLineLength:GraphDefinitionTest.kt:GraphDefinitionTest.&lt;no name provided&gt;$}</ID>
+    <ID>MaxLineLength:GraphPorts.kt:fun</ID>
+    <ID>MaxLineLength:GraphPorts.kt:private</ID>
+    <ID>MaxLineLength:GraphShape.kt:IslandShape$data</ID>
+    <ID>MaxLineLength:GraphShape.kt:NodeKind$enum</ID>
+    <ID>MaxLineLength:GraphShape.kt:if</ID>
+    <ID>MaxLineLength:GraphShape.kt:interceptors = (node as? ContractNode&lt;*&gt;)?.interceptorShapes ?: (node as? ChannelNode&lt;*&gt;)?.interceptorShapes.orEmpty()</ID>
+    <ID>MaxLineLength:GraphShape.kt:kind = node.kind.let { if (route != null &amp;&amp; it != NodeKind.Route &amp;&amp; it != NodeKind.Container) NodeKind.Screen else it }</ID>
+    <ID>MaxLineLength:GraphShape.kt:node.navigationExits().forEach { (exit, target) -&gt; scope.content.routes += RouteShape(node.id.toString(), target.id.toString(), exit) }</ID>
+    <ID>MaxLineLength:GraphShape.kt:outputs = graph.outputs.flatMap { output -&gt; output.ports.map { ScopePortShape(output.name, it.type.type, it.owner.shapeId, it.key.key) } }</ID>
+    <ID>MaxLineLength:GraphShape.kt:port.edge?.provider?.let { ScopePortShape(port.key.key.ifEmpty { port.type.type }, port.type.type, it.owner.shapeId, it.key.key) }</ID>
+    <ID>MaxLineLength:GraphShape.kt:return GraphShape(scopes, contents.flatMap { it.nodes }, contents.flatMap { it.wires }, contents.flatMap { it.routes }).withDefinitionIdentity()</ID>
+    <ID>MaxLineLength:GraphShape.kt:val</ID>
+    <ID>MaxLineLength:GraphTraversalTest.kt:GraphTraversalTest$coverage.routes.forEach { route -&gt; assertEquals(reached.any { it.pattern.original == route.pattern }, route.reachable, route.pattern) }</ID>
+    <ID>MaxLineLength:GraphTraversalTest.kt:GraphTraversalTest$offers.consumerPorts.flattenedValues().forEach { port -&gt; assertSame(offers, steps.single { it.element === port }.parent) }</ID>
+    <ID>MaxLineLength:GraphTraversalTest.kt:GraphTraversalTest$offers.providerPorts.flattenedValues().forEach { port -&gt; assertSame(offers, steps.single { it.element === port }.parent) }</ID>
+    <ID>MaxLineLength:GraphTraversalTest.kt:GraphTraversalTest$private fun Graph.oldChildren: List&lt;Graph&gt;</ID>
+    <ID>MaxLineLength:GraphTraversalTest.kt:GraphTraversalTest$val container = root.Node { object : ContainerNode(it, "/container", arrayListOf(child)) { override val dormant = saved } }</ID>
+    <ID>MaxLineLength:Inline.kt:InlineRun$"'${node.name}' in workflow '${workflow.workflowId}' is not a step its caller can run, so the workflow cannot run inline"</ID>
+    <ID>MaxLineLength:Inline.kt:InlineRun$is EitherNode&lt;*&gt; -&gt; settle(node, values.getValue(node.options.first { state(it) == StepState.Succeeded }))</ID>
+    <ID>MaxLineLength:Inline.kt:InlineRun$outcome == null -&gt; throw StepFailed("Step '${step.name}' of workflow '${workflow.workflowId}' took longer than ${step.timeout}")</ID>
+    <ID>MaxLineLength:Inline.kt:InlineRun$values[output] as O? ?: throw failures.lastOrNull() ?: IllegalStateException("Workflow '${workflow.workflowId}' ended without '${output.name}'")</ID>
+    <ID>MaxLineLength:Inline.kt:fun</ID>
+    <ID>MaxLineLength:Inline.kt:val provider = workflow.getProvider&lt;suspend (I) -&gt; O&gt;(Runs, type) ?: workflow.registerProvider&lt;suspend (I) -&gt; O&gt;(Runs, type) { workflow(it) }</ID>
+    <ID>MaxLineLength:InlineTest.kt:Checkout$private</ID>
+    <ID>MaxLineLength:InlineTest.kt:Checkout$val charge by step(input, effect = Effect.ProductionReversibleWrite) { ran += "charge"; if (it == "declined") fail("card declined") else it.length }</ID>
+    <ID>MaxLineLength:InlineTest.kt:Greeting$override val output by step(first, second, third, effect = Effect.ReadOnly) { who, word, mark -&gt; "$word, $who$mark" }</ID>
+    <ID>MaxLineLength:InlineTest.kt:Greeting$private</ID>
+    <ID>MaxLineLength:InlineTest.kt:Greeting$val first by step(input, effect = Effect.ReadOnly) { order += "first"; currentCoroutineContext()[Session]?.user ?: "nobody" }</ID>
+    <ID>MaxLineLength:InlineTest.kt:Inbox$override val output by step(input, entries, effect = Effect.ProductionReversibleWrite) { title, entry -&gt; "$title pushed with $entry" }</ID>
+    <ID>MaxLineLength:InlineTest.kt:Inbox$val lost by step(effect = Effect.ReadOnly, on = entry.failed and input.matches("is not retried") { !retried }) { "no entry" }</ID>
+    <ID>MaxLineLength:InlineTest.kt:Moderation$val fast by step(input, effect = Effect.ReadOnly, on = cached.skipped) { if ("spam" in it) "remove (fast)" else null }</ID>
+    <ID>MaxLineLength:InlineTest.kt:Queueing$val ticket by step(input, effect = Effect.ProductionReversibleWrite, attributes = mapOf("ingress" to "queue:desks")) { Ticket(it, 7) }</ID>
+    <ID>MaxLineLength:InlineTest.kt:Slow$val fallback by step(input, effect = Effect.ReadOnly, on = if (after) lookup.timedOut else lookup.skipped) { "cached $it" }</ID>
+    <ID>MaxLineLength:InlineTest.kt:Strict$private</ID>
+    <ID>MaxLineLength:InlineTest.kt:Strict$val checked by step(input, effect = Effect.ReadOnly) { if (it.isBlank()) throw Refused("a name is required") else it.trim() }</ID>
+    <ID>MaxLineLength:IslandCatalog.kt:add</ID>
+    <ID>MaxLineLength:IslandCatalog.kt:if (binding.kind == "durable_objects" &amp;&amp; binding.ownerScript == null) put("ingress", "object:${binding.target ?: binding.name}")</ID>
+    <ID>MaxLineLength:IslandCatalog.kt:queues</ID>
+    <ID>MaxLineLength:IslandCatalog.kt:return IslandShape(worker, DeclaredRuntime, GraphShape(listOf(ScopeShape(scope, worker)), nodes, emptyList(), emptyList()).withDefinitionIdentity())</ID>
+    <ID>MaxLineLength:Node.kt:Node$return "[${this::class.simpleName}] label='$label' id='$id' inputs=${consumerPorts.flattenedValues().size} outputs=${providerPorts.flattenedValues().size}"</ID>
+    <ID>MaxLineLength:Output.kt:EitherNode$require(options.size &gt;= 2 &amp;&amp; options.distinct().size == options.size) { "Either '$name' needs two or more distinct options" }</ID>
+    <ID>MaxLineLength:Output.kt:Output$get() = details + ("work" to role) + listOfNotNull(on.takeIf { it != Condition.Always }?.let { "on" to it.text })</ID>
+    <ID>MaxLineLength:Output.kt:Output$get() = format ?: error("'$name' in workflow '$workflowId' holds a $typeName, which cannot be stored, so the workflow can only run inline")</ID>
+    <ID>MaxLineLength:Output.kt:Output$port.key.takeIf { it.startsWith(ConditionPort) }?.removePrefix(ConditionPort)?.let { source -&gt; on.nodes.firstOrNull { it.name == source } }?.let(on::about)</ID>
+    <ID>MaxLineLength:Output.kt:Output$require(graph === workflow.childGraph) { "Node '$name' must live in the graph of workflow '${workflow.workflowId}'" }</ID>
+    <ID>MaxLineLength:Output.kt:Output$require(name.isNotBlank() &amp;&amp; name.none { it == '/' || it == '#' }) { "Node name '$name' may not contain '/' or '#'" }</ID>
+    <ID>MaxLineLength:Output.kt:Output$val typeName: String = checkNotNull(format) { "Node '$name' needs a type name when its values cannot be stored" }.descriptor.serialName</ID>
+    <ID>MaxLineLength:Payload.kt:Payload(HashMap(compactJson.encodeToJsonElement(serializer, route).jsonObject.mapValues { it.value.jsonPrimitive.content }))</ID>
+    <ID>MaxLineLength:Payload.kt:runCatching { lenientJson.decodeFromJsonElement(deserializer, JsonObject(routeParams.mapValues { JsonPrimitive(it.value) })) }.getOrNull()</ID>
+    <ID>MaxLineLength:Ready.kt:Ready$override fun next: Sequence&lt;Visitable&gt;</ID>
+    <ID>MaxLineLength:Ready.kt:fun Output&lt;*&gt;.readiness: Boolean?</ID>
+    <ID>MaxLineLength:ReaktorArchitecture.kt:connected = port.connections &gt; 0 || port.wiring == PortWiring.Connected || port.wiring == PortWiring.Injected</ID>
+    <ID>MaxLineLength:ReaktorArchitecture.kt:fun depth: Int</ID>
+    <ID>MaxLineLength:ReaktorArchitecture.kt:fun descendants: Int</ID>
+    <ID>MaxLineLength:ReaktorArchitecture.kt:fun evidenced</ID>
+    <ID>MaxLineLength:ReaktorArchitecture.kt:provenance</ID>
+    <ID>MaxLineLength:ReaktorArchitecture.kt:source = scopeElementId(parent)</ID>
+    <ID>MaxLineLength:Resources.kt:ResourceNode.&lt;no name provided&gt;$activity("resource:$resource", operation, Unit, effect, identity(), graph.serviceInterceptors()) { action() }</ID>
+    <ID>MaxLineLength:Resources.kt:Uses.&lt;no name provided&gt;$override suspend</ID>
+    <ID>MaxLineLength:Resources.kt:Uses.&lt;no name provided&gt;$val port = ports[binding] ?: return if (outer != null) outer.execute(binding, operation, effect, action) else action()</ID>
+    <ID>MaxLineLength:Resources.kt:Uses.&lt;no name provided&gt;$withContext(CallAttributes(attributes + (ServiceCall.EdgeAttribute to wires.getValue(binding)()))) { execute(operation, effect, action) }</ID>
+    <ID>MaxLineLength:RouteExitTest.kt:RouteExitTest$assertTrue(shape.wires.any { it.consumer == inboxRoute.id.toString() &amp;&amp; it.consumerPort == "profile" &amp;&amp; it.provider == profileRoute.id.toString() })</ID>
+    <ID>MaxLineLength:RouteNode.kt:RouteExit$class</ID>
+    <ID>MaxLineLength:RouteNode.kt:RouteExit$port?.edge as? NavigationEdge&lt;Payload&gt; ?: error("No ${destination.simpleName} route is wired to $name, an exit of ${thisRef::class.simpleName}")</ID>
+    <ID>MaxLineLength:RouteNode.kt:RouteNode$binding.exits.forEach { exit -&gt; exit.port = registerConsumer(NavigationKey, navigation(exit.destination)) { ExitPort(this, exit) } }</ID>
+    <ID>MaxLineLength:RouteNode.kt:RouteNode$val</ID>
+    <ID>MaxLineLength:RouteNode.kt:fun</ID>
+    <ID>MaxLineLength:RunShape.kt:?:</ID>
+    <ID>MaxLineLength:RunShape.kt:RunShape$val subject: String? get() = Attention.firstNotNullOfOrNull { wanted -&gt; steps.entries.firstOrNull { it.value.state == wanted }?.key }</ID>
+    <ID>MaxLineLength:RunShape.kt:RunShape.Companion$val Attention = listOf(StepState.Running, StepState.Waiting, StepState.Undoing, StepState.Failed, StepState.TimedOut)</ID>
+    <ID>MaxLineLength:RunShape.kt:val</ID>
+    <ID>MaxLineLength:Stage.kt:Stage$suspend operator fun invoke: Out</ID>
+    <ID>MaxLineLength:Stage.kt:fun</ID>
+    <ID>MaxLineLength:StepChecks.kt:else -&gt; problems += "No run of workflow '$workflowId' can reach '${node.name}', because what it waits on can never succeed"</ID>
+    <ID>MaxLineLength:StepChecks.kt:nodes.forEachIndexed { at, node -&gt; options[at].let { assigned[node] = it[(rest % it.size).toInt()]; rest /= it.size } }</ID>
+    <ID>MaxLineLength:StepChecks.kt:possible(node.on.nodes.distinct(), node.on.choices, { it.endings }) { state, verdict -&gt; node.on.decide(state, verdict) == true } == false</ID>
+    <ID>MaxLineLength:StepChecks.kt:val reached = possible(node.waitsOn, node.on.choices, endings) { state, verdict -&gt; node.readiness(state, verdict) == true }</ID>
+    <ID>MaxLineLength:StepGraphTest.kt:StepGraphTest$assertEquals(listOf(refund.order, refund.charge, refund.apology).map { it.id.toString() }.toSet(), island.steps.keys)</ID>
+    <ID>MaxLineLength:StepGraphTest.kt:StepGraphTest$assertNull(shape.wires.single { it.consumer == ids.getValue("apology") &amp;&amp; it.provider == ids.getValue("order") }.condition)</ID>
+    <ID>MaxLineLength:StepGraphTest.kt:StepGraphTest$val guard = shape.wires.single { it.consumer == ids.getValue("apology") &amp;&amp; it.provider == ids.getValue("charge") }</ID>
+    <ID>MaxLineLength:Steps.kt:declare { graph, name -&gt; StepNode(graph, this, name, format, typeName, inputs, on, effect, timeout, attributes, body, reconcile, undo) }</ID>
+    <ID>MaxLineLength:Steps.kt:inline fun &lt;reified T : Any&gt; Workflow.input: Declaration&lt;InputNode&lt;T&gt;&gt;</ID>
+    <ID>MaxLineLength:Steps.kt:internal</ID>
+    <ID>MaxLineLength:Steps.kt:storedAs&lt;R&gt;().let { format -&gt; step(emptyList(), format, nameOf&lt;R&gt;(format), effect, on, timeout, attributes, reconcile?.let { spread(it) }, undo, spread(body)) }</ID>
+    <ID>MaxLineLength:Steps.kt:storedAs&lt;R&gt;().let { format -&gt; step(listOf(a), format, nameOf&lt;R&gt;(format), effect, on, timeout, attributes, reconcile?.let { spread(it) }, undo, spread(body)) }</ID>
+    <ID>MaxLineLength:Steps.kt:storedAs&lt;R&gt;().let { format -&gt; step(listOf(a, b), format, nameOf&lt;R&gt;(format), effect, on, timeout, attributes, reconcile?.let { spread(it) }, undo, spread(body)) }</ID>
+    <ID>MaxLineLength:Steps.kt:storedAs&lt;R&gt;().let { format -&gt; step(listOf(a, b, c), format, nameOf&lt;R&gt;(format), effect, on, timeout, attributes, reconcile?.let { spread(it) }, undo, spread(body)) }</ID>
+    <ID>MaxLineLength:Steps.kt:storedAs&lt;R&gt;().let { format -&gt; step(listOf(a, b, c, d), format, nameOf&lt;R&gt;(format), effect, on, timeout, attributes, reconcile?.let { spread(it) }, undo, spread(body)) }</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:PortCandidate$data</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$"Feeds ${peers.size} ${if (peers.size == 1) "consumer" else "consumers"}: ${peers.take(3).joinToString { "${it.label}.${display(it.port)}" }}${if (peers.size &gt; 3) " and ${peers.size - 3} more" else ""}."</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$"No wire. Dependency injection holds a provider under ${quoted("Port:${port.key}:${port.type}")}, which is how this port is satisfied."</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$WiringReason.BlankKey -&gt; "Connected to $at: the key is blank, and of the ${local.size} ${simple(port.type)} providers in this graph it is the one with a blank key."</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$WiringReason.OnlyOfType -&gt; "Connected to $at: the key is blank and it is the only ${simple(port.type)} provider in this graph."</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$WiringReason.OtherGraph -&gt; "Connected to $at in ${scopeLabel(provider.scope)}, outside this graph and its parents, so an explicit connect or an imported graph made this wire."</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$WiringReason.ParentGraph -&gt; "Connected to $at in ${scopeLabel(provider.scope)}, a parent of this graph; nothing in this graph matched first."</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$else</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$if</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$if (candidates.isEmpty()) "" else " ${candidates.size} near ${if (candidates.size == 1) "miss" else "misses"} below."</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$if (waiting.isEmpty()) "Nothing consumes it." else "Nothing consumes it, yet ${waiting.size} unconnected ${if (waiting.size == 1) "port asks" else "ports ask"} for ${simple(port.type)}."</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$owner.id != node.id &amp;&amp; owner.scope in reach &amp;&amp; provided.type != port.type &amp;&amp; provided.key != port.key &amp;&amp; simple(provided.type) == simple(port.type)</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$return PortExplanation(node.id, port.key, port.type, false, if (ambiguous) WiringReason.Ambiguous else WiringReason.Unmatched, summary, candidates = candidates)</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringExplainer$val</ID>
+    <ID>MaxLineLength:WiringExplanation.kt:WiringReason$enum</ID>
+    <ID>MaxLineLength:WiringExplanationTest.kt:WiringExplanationTest$listOf</ID>
+    <ID>MaxLineLength:WiringExplanationTest.kt:WiringExplanationTest$listOf(WireShape("Chat", "clock", "Clock", "clock", "Clock"), WireShape("Feed", "logs", "Logs", "logs", "Logs"))</ID>
+    <ID>MaxLineLength:WiringExplanationTest.kt:WiringExplanationTest$listOf(WireShape("Profile", "", "Users", "users", "UserRepository"), WireShape("Settings", "users", "Users", "users", "UserRepository"))</ID>
+    <ID>MaxLineLength:WiringExplanationTest.kt:WiringExplanationTest$mapOf("Store" to NearMiss.KeyDiffers, "Legacy" to NearMiss.TypeDiffers, "Tools" to NearMiss.OutOfReach, "Other" to NearMiss.TypeDiffers)</ID>
+    <ID>MaxLineLength:WiringExplanationTest.kt:WiringExplanationTest$private</ID>
+    <ID>MaxLineLength:WiringExplanationTest.kt:WiringExplanationTest$provider("Logs", "logs", "Logs", "tools")</ID>
+    <ID>MaxLineLength:Workflow.kt:ActivityNode$identity() + (ServiceCall.ActivationAttribute to rootOf(graph).id.toString())</ID>
+    <ID>MaxLineLength:Workflow.kt:Workflow$fun</ID>
+    <ID>MaxLineLength:WorkflowRoutes.kt:WorkflowRoutes$class</ID>
+    <ID>MaxLineLength:WorkflowRoutes.kt:WorkflowRoutes$fun</ID>
+    <ID>MaxLineLength:WorkflowRoutes.kt:WorkflowRoutes$private</ID>
+    <ID>MaxLineLength:WorkflowRoutes.kt:WorkflowRoutes$val entry = workflow.activity("$method $route", effect, mapOf("ingress" to "http", "method" to method, "route" to route), execute)</ID>
+    <ID>MaxLineLength:WorkflowRoutes.kt:WorkflowRoutes$withContext(ServiceCall(trace, null, mapOf(ServiceCall.IslandAttribute to "reaktor-server"))) { entry(request) }</ID>
+    <ID>MaxLineLength:WorkflowTest.kt:WorkflowTest$assertTrue(initial.nodes.any { node -&gt; node.definitionId == span.node &amp;&amp; node.ports.any { it.definitionId == span.port } })</ID>
+    <ID>MaximumLineLength:BasicNode.kt:)</ID>
+    <ID>MaximumLineLength:CallAttributesTest.kt:CallAttributesTest$)</ID>
+    <ID>MaximumLineLength:ChannelNode.kt:)</ID>
+    <ID>MaximumLineLength:ChannelNode.kt:=</ID>
+    <ID>MaximumLineLength:ChannelNode.kt:ChannelNode$}</ID>
+    <ID>MaximumLineLength:ChannelNode.kt:Publishes$}</ID>
+    <ID>MaximumLineLength:ChannelNode.kt:Subscribes$}</ID>
+    <ID>MaximumLineLength:ChannelNodeTest.kt:ChannelNodeTest$)</ID>
+    <ID>MaximumLineLength:ChannelNodeTest.kt:ChannelNodeTest$}</ID>
+    <ID>MaximumLineLength:Condition.kt:AllOf$}</ID>
+    <ID>MaximumLineLength:Condition.kt:AnyOf$}</ID>
+    <ID>MaximumLineLength:Condition.kt:Ended$)</ID>
+    <ID>MaximumLineLength:Condition.kt:Ended${</ID>
+    <ID>MaximumLineLength:Condition.kt:Matches${</ID>
+    <ID>MaximumLineLength:ContainerNode.kt:ContainerNode$}</ID>
+    <ID>MaximumLineLength:ContractNode.kt:)</ID>
+    <ID>MaximumLineLength:ContractNode.kt:CallPort$)</ID>
+    <ID>MaximumLineLength:ContractNode.kt:CallPort$}</ID>
+    <ID>MaximumLineLength:ContractNode.kt:ContractNode$"</ID>
+    <ID>MaximumLineLength:ContractNode.kt:ContractNode$)</ID>
+    <ID>MaximumLineLength:ContractNode.kt:ContractNode$-&gt;</ID>
+    <ID>MaximumLineLength:ContractNode.kt:ContractNode.&lt;no name provided&gt;$)</ID>
+    <ID>MaximumLineLength:ContractNode.kt:PortLink$)</ID>
+    <ID>MaximumLineLength:ContractNode.kt:PortLink$}</ID>
+    <ID>MaximumLineLength:ContractNode.kt:WireIdentity$}</ID>
+    <ID>MaximumLineLength:ContractNode.kt:}</ID>
+    <ID>MaximumLineLength:ContractNodeTest.kt:ContractNodeTest$)</ID>
+    <ID>MaximumLineLength:ContractNodeTest.kt:ContractNodeTest.&lt;no name provided&gt;$}</ID>
+    <ID>MaximumLineLength:ContractNodeTest.kt:Seen${</ID>
+    <ID>MaximumLineLength:DeepLinks.kt:DeepLink.Companion$null</ID>
+    <ID>MaximumLineLength:DeploymentCoverage.kt:,</ID>
+    <ID>MaximumLineLength:DeploymentCoverage.kt:DeploymentCoverage$}</ID>
+    <ID>MaximumLineLength:DeploymentCoverage.kt:false</ID>
+    <ID>MaximumLineLength:DeploymentCoverage.kt:}</ID>
+    <ID>MaximumLineLength:DeploymentCoverageTest.kt:DeploymentCoverageTest$)</ID>
+    <ID>MaximumLineLength:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$)</ID>
+    <ID>MaximumLineLength:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$node</ID>
+    <ID>MaximumLineLength:DeploymentTopology.kt:BindingDeclaration$)</ID>
+    <ID>MaximumLineLength:Digraph.kt:Digraph$}</ID>
+    <ID>MaximumLineLength:DigraphTest.kt:DigraphTest$)</ID>
+    <ID>MaximumLineLength:Graph.kt:)</ID>
+    <ID>MaximumLineLength:Graph.kt:&gt;</ID>
+    <ID>MaximumLineLength:Graph.kt:Graph$"</ID>
+    <ID>MaximumLineLength:Graph.kt:Graph$)</ID>
+    <ID>MaximumLineLength:Graph.kt:Graph$=</ID>
+    <ID>MaximumLineLength:Graph.kt:Graph$}</ID>
+    <ID>MaximumLineLength:Graph.kt:}</ID>
+    <ID>MaximumLineLength:GraphCoverage.kt:)</ID>
+    <ID>MaximumLineLength:GraphCoverage.kt:,</ID>
+    <ID>MaximumLineLength:GraphCoverage.kt:GraphCoverage$"</ID>
+    <ID>MaximumLineLength:GraphCoverage.kt:{</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:)</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:,</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:else</ID>
+    <ID>MaximumLineLength:GraphDefinition.kt:}</ID>
+    <ID>MaximumLineLength:GraphDefinitionTest.kt:GraphDefinitionTest$)</ID>
+    <ID>MaximumLineLength:GraphPorts.kt:)</ID>
+    <ID>MaximumLineLength:GraphPorts.kt:-&gt;</ID>
+    <ID>MaximumLineLength:GraphShape.kt:)</ID>
+    <ID>MaximumLineLength:GraphShape.kt:,</ID>
+    <ID>MaximumLineLength:GraphShape.kt:IslandShape$)</ID>
+    <ID>MaximumLineLength:GraphShape.kt:NodeKind$}</ID>
+    <ID>MaximumLineLength:GraphShape.kt:}</ID>
+    <ID>MaximumLineLength:GraphTraversalTest.kt:GraphTraversalTest$)</ID>
+    <ID>MaximumLineLength:GraphTraversalTest.kt:GraphTraversalTest$}</ID>
+    <ID>MaximumLineLength:Inline.kt:&gt;</ID>
+    <ID>MaximumLineLength:Inline.kt:InlineRun$)</ID>
+    <ID>MaximumLineLength:Inline.kt:}</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Checkout${</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Checkout$}</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Greeting${</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Greeting$}</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Inbox$}</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Moderation$}</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Queueing$}</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Slow$}</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Strict${</ID>
+    <ID>MaximumLineLength:InlineTest.kt:Strict$}</ID>
+    <ID>MaximumLineLength:IslandCatalog.kt:)</ID>
+    <ID>MaximumLineLength:IslandCatalog.kt:,</ID>
+    <ID>MaximumLineLength:IslandCatalog.kt:{</ID>
+    <ID>MaximumLineLength:Node.kt:Node$"</ID>
+    <ID>MaximumLineLength:Output.kt:EitherNode$}</ID>
+    <ID>MaximumLineLength:Output.kt:Output$)</ID>
+    <ID>MaximumLineLength:Output.kt:Output$,</ID>
+    <ID>MaximumLineLength:Output.kt:Output$}</ID>
+    <ID>MaximumLineLength:Payload.kt:)</ID>
+    <ID>MaximumLineLength:Ready.kt:Ready$)</ID>
+    <ID>MaximumLineLength:Ready.kt:}</ID>
+    <ID>MaximumLineLength:ReaktorArchitecture.kt:)</ID>
+    <ID>MaximumLineLength:ReaktorArchitecture.kt:,</ID>
+    <ID>MaximumLineLength:ReaktorArchitecture.kt:1</ID>
+    <ID>MaximumLineLength:ReaktorArchitecture.kt:}</ID>
+    <ID>MaximumLineLength:Resources.kt:ResourceNode.&lt;no name provided&gt;$}</ID>
+    <ID>MaximumLineLength:Resources.kt:Uses.&lt;no name provided&gt;$)</ID>
+    <ID>MaximumLineLength:Resources.kt:Uses.&lt;no name provided&gt;${</ID>
+    <ID>MaximumLineLength:Resources.kt:Uses.&lt;no name provided&gt;$}</ID>
+    <ID>MaximumLineLength:RouteExitTest.kt:RouteExitTest$)</ID>
+    <ID>MaximumLineLength:RouteNode.kt:=</ID>
+    <ID>MaximumLineLength:RouteNode.kt:RouteExit$)</ID>
+    <ID>MaximumLineLength:RouteNode.kt:RouteExit${</ID>
+    <ID>MaximumLineLength:RouteNode.kt:RouteNode$}</ID>
+    <ID>MaximumLineLength:RouteNode.kt:RouteNode.&lt;no name provided&gt;${</ID>
+    <ID>MaximumLineLength:RouteNode.kt:{</ID>
+    <ID>MaximumLineLength:RunShape.kt:RunShape$}</ID>
+    <ID>MaximumLineLength:RunShape.kt:RunShape.Companion$)</ID>
+    <ID>MaximumLineLength:RunShape.kt:}</ID>
+    <ID>MaximumLineLength:Stage.kt:=</ID>
+    <ID>MaximumLineLength:Stage.kt:Stage$)</ID>
+    <ID>MaximumLineLength:StepChecks.kt:"</ID>
+    <ID>MaximumLineLength:StepChecks.kt:-&gt;</ID>
+    <ID>MaximumLineLength:StepChecks.kt:}</ID>
+    <ID>MaximumLineLength:StepGraphTest.kt:StepGraphTest$)</ID>
+    <ID>MaximumLineLength:StepGraphTest.kt:StepGraphTest$}</ID>
+    <ID>MaximumLineLength:Steps.kt:)</ID>
+    <ID>MaximumLineLength:Steps.kt:}</ID>
+    <ID>MaximumLineLength:WiringExplanation.kt:PortCandidate$)</ID>
+    <ID>MaximumLineLength:WiringExplanation.kt:WiringExplainer$"</ID>
+    <ID>MaximumLineLength:WiringExplanation.kt:WiringExplainer$)</ID>
+    <ID>MaximumLineLength:WiringExplanation.kt:WiringExplainer$+</ID>
+    <ID>MaximumLineLength:WiringExplanation.kt:WiringExplainer$,</ID>
+    <ID>MaximumLineLength:WiringExplanation.kt:WiringReason$}</ID>
+    <ID>MaximumLineLength:WiringExplanationTest.kt:WiringExplanationTest$,</ID>
+    <ID>MaximumLineLength:WiringExplanationTest.kt:WiringExplanationTest$=</ID>
+    <ID>MaximumLineLength:Workflow.kt:ActivityNode$)</ID>
+    <ID>MaximumLineLength:Workflow.kt:Workflow${</ID>
+    <ID>MaximumLineLength:WorkflowRoutes.kt:WorkflowRoutes$)</ID>
+    <ID>MaximumLineLength:WorkflowRoutes.kt:WorkflowRoutes${</ID>
+    <ID>MaximumLineLength:WorkflowRoutes.kt:WorkflowRoutes$}</ID>
+    <ID>MaximumLineLength:WorkflowTest.kt:WorkflowTest$)</ID>
+    <ID>MixedConditionOperators:Digraph.kt:Digraph$component[at] == c &amp;&amp; cyclic[c]</ID>
+    <ID>MultiLineIfElse:ChannelNode.kt:Publishes$this.publish(message)</ID>
+    <ID>MultiLineIfElse:ChannelNode.kt:Publishes$withContext(CallAttributes(attributes + (ServiceCall.EdgeAttribute to edge))) { this@suspended.publish(message) }</ID>
+    <ID>MultiLineIfElse:ChannelNode.kt:Subscribes$when (event) { is PortEvent.Connected -&gt; port.impl?.subscribe(name, concurrency, handler)?.let { subscription.getAndSet(it)?.cancel() } is PortEvent.Disconnected -&gt; subscription.getAndSet(null)?.cancel() is PortEvent.Created -&gt; Unit }</ID>
+    <ID>MultiLineIfElse:ChannelNodeTest.kt:ChannelNodeTest.&lt;no name provided&gt;$seen += (exchange.attributes["channel.test.caller"] as? String) to (exchange.attributes[ServiceCall.EdgeAttribute] as? String)</ID>
+    <ID>MultiLineIfElse:Digraph.kt:Digraph$low[v] = minOf(low[v], found[w])</ID>
+    <ID>MultiLineIfElse:Graph.kt:candidates</ID>
+    <ID>MultiLineIfElse:Graph.kt:candidates.filter { it.key == consumer.key }</ID>
+    <ID>MultiLineIfElse:Graph.kt:localCandidates.find { it.key.key.isEmpty() }</ID>
+    <ID>MultiLineIfElse:Graph.kt:localCandidates.first()</ID>
+    <ID>MultiLineIfElse:GraphDefinition.kt:""</ID>
+    <ID>MultiLineIfElse:GraphDefinition.kt:"edge:" + digest(listOf("wire-v1", consumer, consumerPort, provider, providerPort, wire.type).joinToString("\u0000"))</ID>
+    <ID>MultiLineIfElse:GraphDefinition.kt:"port:" + digest(listOf("port-v1", node.definitionId, key, port.type, port.provides.toString()).joinToString("\u0000"))</ID>
+    <ID>MultiLineIfElse:GraphShape.kt:Members.next(element)</ID>
+    <ID>MultiLineIfElse:GraphShape.kt:element.members().partition { it is Node }.let { (nodes, graphs) -&gt; nodes.filterIsInstance&lt;Node&gt;().sortedWith(ShapeOrder).asSequence() + graphs.asSequence() }</ID>
+    <ID>MultiLineIfElse:GraphShape.kt:shown.copy(active = false, backStack = emptyList())</ID>
+    <ID>MultiLineIfElse:GraphShape.kt:shown.copy(parent = scope, container = container.id.toString(), active = false, backStack = emptyList())</ID>
+    <ID>MultiLineIfElse:WiringExplanation.kt:WiringExplainer$"${local.size} providers of ${simple(port.type)} in this graph and none has a blank key, so a blank key cannot choose. Name one: ${local.joinToString { quoted(it.second.key) }}."</ID>
+    <ID>MultiLineIfElse:WiringExplanation.kt:WiringExplainer$"Nothing provides it. Wiring looks for $looked, then in its parent graphs, then in dependency injection under ${quoted("Port:${port.key}:${port.type}")}." + if (candidates.isEmpty()) "" else " ${candidates.size} near ${if (candidates.size == 1) "miss" else "misses"} below."</ID>
+    <ID>MultiLineIfElse:WiringExplanation.kt:WiringExplainer$"a ${simple(port.type)} provider keyed ${quoted(port.key)} in this graph"</ID>
+    <ID>MultiLineIfElse:WiringExplanation.kt:WiringExplainer$"the only ${simple(port.type)} provider in this graph, or the one with a blank key"</ID>
+    <ID>MultiLineIfElse:WiringExplanation.kt:WiringExplainer$providers.filter { (owner, provided) -&gt; owner.id != node.id &amp;&amp; owner.scope in reach &amp;&amp; provided.key == port.key &amp;&amp; provided.type != port.type }.forEach { (owner, provided) -&gt; add(candidate(owner, provided, NearMiss.TypeDiffers)) }</ID>
+    <ID>MultiLineIfElse:WiringExplanation.kt:WiringExplainer$return PortExplanation(node.id, port.key, port.type, false, WiringReason.Injected, "No wire. Dependency injection holds a provider under ${quoted("Port:${port.key}:${port.type}")}, which is how this port is satisfied.")</ID>
+    <ID>MultiLineIfElse:WiringExplanation.kt:WiringExplainer$return PortExplanation(node.id, port.key, port.type, true, WiringReason.Consumed, "Feeds ${peers.size} ${if (peers.size == 1) "consumer" else "consumers"}: ${peers.take(3).joinToString { "${it.label}.${display(it.port)}" }}${if (peers.size &gt; 3) " and ${peers.size - 3} more" else ""}.", peers)</ID>
+    <ID>MultiStatementLine:ContainerNode.kt:ContainerNode$;</ID>
+    <ID>MultiStatementLine:ContractNodeTest.kt:ContractNodeTest.&lt;no name provided&gt;$;</ID>
+    <ID>MultiStatementLine:DeepLinks.kt:DeepLink.Companion$;</ID>
+    <ID>MultiStatementLine:Digraph.kt:Digraph$;</ID>
+    <ID>MultiStatementLine:Graph.kt:Graph$;</ID>
+    <ID>MultiStatementLine:GraphShape.kt:;</ID>
+    <ID>MultiStatementLine:InlineTest.kt:Checkout$;</ID>
+    <ID>MultiStatementLine:InlineTest.kt:Greeting$;</ID>
+    <ID>MultiStatementLine:InlineTest.kt:Slow$;</ID>
+    <ID>MultiStatementLine:InlineTest.kt:Strict$;</ID>
+    <ID>MultiStatementLine:IslandCatalog.kt:;</ID>
+    <ID>MultiStatementLine:StepChecks.kt:;</ID>
+    <ID>MultiStatementLine:WiringTest.kt:WiringTest.Session$;</ID>
+    <ID>NestedBlockDepth:Digraph.kt:Digraph$private fun strong: IntArray</ID>
+    <ID>NestedBlockDepth:Graph.kt:Graph$@JsExport.Ignore fun &lt;T : AutoCloseable&gt; own: T</ID>
+    <ID>NestedBlockDepth:Graph.kt:fun Graph.wire</ID>
+    <ID>NestedBlockDepth:Inline.kt:InlineRun$suspend fun drive: InlineRun</ID>
+    <ID>NestedBlockDepth:Node.kt:Node$@JsExport.Ignore fun &lt;T : AutoCloseable&gt; own: T</ID>
+    <ID>NewLineAtEndOfFile:DependencyCapability.kt:dev.shibasis.reaktor.graph.di.DependencyCapability.kt</ID>
+    <ID>NewLineAtEndOfFile:NavCommand.kt:dev.shibasis.reaktor.graph.navigation.NavCommand.kt</ID>
+    <ID>NewLineAtEndOfFile:NavigationCapability.kt:dev.shibasis.reaktor.graph.navigation.NavigationCapability.kt</ID>
+    <ID>NewLineAtEndOfFile:Payload.kt:dev.shibasis.reaktor.graph.navigation.Payload.kt</ID>
+    <ID>NewLineAtEndOfFile:Reaktor.kt:dev.shibasis.reaktor.graph.Reaktor.kt</ID>
+    <ID>NoConsecutiveBlankLines:ContainerNode.kt: </ID>
+    <ID>NoConsecutiveBlankLines:DependencyAdapter.kt: </ID>
+    <ID>NoConsecutiveBlankLines:GraphDefinition.kt: </ID>
+    <ID>NoConsecutiveBlankLines:NavigationCapability.kt: </ID>
+    <ID>NoConsecutiveBlankLines:NavigationEdge.kt: </ID>
+    <ID>NoConsecutiveBlankLines:ObservableStack.kt: </ID>
+    <ID>NoConsecutiveBlankLines:RouteNode.kt: </ID>
+    <ID>NoConsecutiveBlankLines:RouteNode.kt:RouteNode$ </ID>
+    <ID>NoLineBreakBeforeAssignment:NavCommand.kt:Push.Companion$=</ID>
+    <ID>NoLineBreakBeforeAssignment:NavCommand.kt:Replace.Companion$=</ID>
+    <ID>NoUnusedImports:ContractNode.kt:dev.shibasis.reaktor.graph.ContractNode.kt</ID>
+    <ID>NoUnusedImports:ControllerNode.kt:dev.shibasis.reaktor.graph.core.node.ControllerNode.kt</ID>
+    <ID>NoUnusedImports:DependencyAdapter.kt:dev.shibasis.reaktor.graph.di.DependencyAdapter.kt</ID>
+    <ID>NoUnusedImports:DeploymentTopology.kt:dev.shibasis.reaktor.graph.core.DeploymentTopology.kt</ID>
+    <ID>NoUnusedImports:GraphJson.kt:dev.shibasis.reaktor.graph.core.GraphJson.kt</ID>
+    <ID>NoUnusedImports:Reaktor.kt:dev.shibasis.reaktor.graph.Reaktor.kt</ID>
+    <ID>NoWildcardImports:DeploymentCoverageTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>NoWildcardImports:DeploymentOwnershipTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>NoWildcardImports:DeploymentOwnershipTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:DeploymentTopology.kt:import dev.shibasis.reaktor.portgraph.port.*</ID>
+    <ID>NoWildcardImports:DeploymentTopology.kt:import dev.shibasis.reaktor.service.contract.*</ID>
+    <ID>NoWildcardImports:GraphDefinitionTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>NoWildcardImports:GraphDefinitionTest.kt:import dev.shibasis.reaktor.service.*</ID>
+    <ID>NoWildcardImports:GraphDefinitionTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:GraphJson.kt:import kotlinx.serialization.json.*</ID>
+    <ID>NoWildcardImports:GraphShapeObservationTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:GraphTraversalTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>NoWildcardImports:GraphTraversalTest.kt:import dev.shibasis.reaktor.graph.core.node.*</ID>
+    <ID>NoWildcardImports:GraphTraversalTest.kt:import dev.shibasis.reaktor.portgraph.traversal.*</ID>
+    <ID>NoWildcardImports:GraphTraversalTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:GraphWireTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:NavigationActivationTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:Resources.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>NoWildcardImports:Resources.kt:import dev.shibasis.reaktor.portgraph.port.*</ID>
+    <ID>NoWildcardImports:Resources.kt:import dev.shibasis.reaktor.service.contract.*</ID>
+    <ID>NoWildcardImports:RouteExitTest.kt:import kotlin.test.*</ID>
+    <ID>NoWildcardImports:WiringExplanationTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>NoWildcardImports:WiringExplanationTest.kt:import kotlin.test.*</ID>
+    <ID>PropertyName:ContractNode.kt:private const val ContractPrefix = "contract:"</ID>
+    <ID>PropertyName:DependencyAdapter.kt:var Feature.Dependency by CreateSlot&lt;DependencyAdapter&lt;*&gt;&gt;()</ID>
+    <ID>PropertyName:GraphShape.kt:const val DormantLifecycle = "Dormant"</ID>
+    <ID>PropertyName:IslandCatalog.kt:const val DeclaredRuntime = "source-declaration"</ID>
+    <ID>PropertyName:Output.kt:Output.Companion$const val ConditionPort = "on:"</ID>
+    <ID>PropertyName:RunShape.kt:private const val WorkAttribute = "work"</ID>
+    <ID>PropertyName:StepChecks.kt:private const val MaxCombinations = 1L shl 16</ID>
+    <ID>PropertyWrapping:CallAttributesTest.kt:CallAttributesTest$val attributes = mapOf("principal" to "ada", "authorized" to true, ServiceCall.EdgeAttribute to "outer-edge")</ID>
+    <ID>PropertyWrapping:CallAttributesTest.kt:CallAttributesTest$val caller = mapOf("principal" to "ada", "authorized" to true, ServiceCall.EdgeAttribute to "outer-edge")</ID>
+    <ID>PropertyWrapping:ChannelNode.kt:val subscribes = Subscribes(node.registerConsumer&lt;Broker&lt;M&gt;&gt;(Key(""), subscribeType(channel)), channel, name ?: property.name, concurrency, handler)</ID>
+    <ID>PropertyWrapping:DeploymentCoverageTest.kt:DeploymentCoverageTest$val declaration = DeploymentDeclaration("campaignEngagement", "prod", listOf(BindingDeclaration("DB", "d1_databases")))</ID>
+    <ID>PropertyWrapping:DigraphTest.kt:DigraphTest$private val chain = Digraph(listOf("a", "b", "c", "d", "lone"), listOf("a" to "b", "b" to "c", "a" to "c", "c" to "d"))</ID>
+    <ID>PropertyWrapping:DigraphTest.kt:DigraphTest$val looped = Digraph(emptyList(), listOf("start" to "x", "x" to "y", "y" to "x", "y" to "end", "self" to "self"))</ID>
+    <ID>PropertyWrapping:RouteNode.kt:RouteNode$val navBinding: ProviderPort&lt;NavBinding&lt;P&gt;&gt; = registerProvider(NavigationKey, navigation(binding::class), object: NavBinding&lt;P&gt; { override fun update(fn: (P) -&gt; P) { binding.payload.update(fn) } })</ID>
+    <ID>PropertyWrapping:RunShape.kt:RunShape.Companion$val Attention = listOf(StepState.Running, StepState.Waiting, StepState.Undoing, StepState.Failed, StepState.TimedOut)</ID>
+    <ID>PropertyWrapping:StepChecks.kt:val reached = possible(node.waitsOn, node.on.choices, endings) { state, verdict -&gt; node.readiness(state, verdict) == true }</ID>
+    <ID>PublicMutableStateFlow:ContainerNode.kt:ContainerNode$val activeGraphIndex = MutableStateFlow(0)</ID>
+    <ID>PublicMutableStateFlow:ControllerNode.kt:ControllerNode$abstract val state: MutableStateFlow&lt;State&gt;</ID>
+    <ID>PublicMutableStateFlow:Graph.kt:Graph$internal val wirings = MutableStateFlow(0)</ID>
+    <ID>PublicMutableStateFlow:LifecycleCapability.kt:LifecycleCapability$val lifecycle: MutableStateFlow&lt;Lifecycle&gt;</ID>
+    <ID>PublicMutableStateFlow:LifecycleCapability.kt:LifecycleCapabilityImpl$override val lifecycle: MutableStateFlow&lt;Lifecycle&gt; = MutableStateFlow(Lifecycle.Created)</ID>
+    <ID>PublicMutableStateFlow:Node.kt:Node.Stateful$val state: MutableStateFlow&lt;State&gt;</ID>
+    <ID>PublicMutableStateFlow:ObservableStack.kt:ObservableStack$val top = MutableStateFlow(initialTop)</ID>
+    <ID>PublicMutableStateFlow:RouteNode.kt:RouteBinding$val payload = MutableStateFlow(initial)</ID>
+    <ID>RawStringStateField:GraphShape.kt:NodeShape$val lifecycle: String? = null</ID>
+    <ID>RawStringStateField:ReaktorArchitecture.kt:ReaktorArchitectureElement$val status: String? = null</ID>
+    <ID>RawStringStateField:ReaktorArchitecture.kt:ReaktorArchitectureRelationship$val status: String? = null</ID>
+    <ID>SpacingAroundColon:BasicNode.kt:BasicNode$:</ID>
+    <ID>SpacingAroundColon:ContainerNode.kt::</ID>
+    <ID>SpacingAroundColon:ContainerNode.kt:ContainerNode$:</ID>
+    <ID>SpacingAroundColon:ControllerNode.kt:ControllerNode$:</ID>
+    <ID>SpacingAroundColon:DependencyAdapter.kt::</ID>
+    <ID>SpacingAroundColon:DependencyScopeCapability.kt:DependencyScopeCapability$:</ID>
+    <ID>SpacingAroundColon:Graph.kt::</ID>
+    <ID>SpacingAroundColon:Graph.kt:Graph$:</ID>
+    <ID>SpacingAroundColon:NavCommand.kt:Back$:</ID>
+    <ID>SpacingAroundColon:NavCommand.kt:Forward$:</ID>
+    <ID>SpacingAroundColon:NavCommand.kt:Pop$:</ID>
+    <ID>SpacingAroundColon:NavCommand.kt:Push$:</ID>
+    <ID>SpacingAroundColon:NavCommand.kt:Push.Companion$:</ID>
+    <ID>SpacingAroundColon:NavCommand.kt:Replace$:</ID>
+    <ID>SpacingAroundColon:NavCommand.kt:Replace.Companion$:</ID>
+    <ID>SpacingAroundColon:NavCommand.kt:Return$:</ID>
+    <ID>SpacingAroundColon:NavigationCapability.kt:NavigationCapability$:</ID>
+    <ID>SpacingAroundColon:NavigationCapability.kt:NavigationCapabilityImpl$:</ID>
+    <ID>SpacingAroundColon:NavigationCapability.kt:NavigationCapabilityImpl.AutoClosed$:</ID>
+    <ID>SpacingAroundColon:NavigationEdge.kt:NavigationEdge$:</ID>
+    <ID>SpacingAroundColon:Node.kt::</ID>
+    <ID>SpacingAroundColon:Node.kt:Node$:</ID>
+    <ID>SpacingAroundColon:Payload.kt:BackStackEntry$:</ID>
+    <ID>SpacingAroundColon:RouteNode.kt::</ID>
+    <ID>SpacingAroundColon:RouteNode.kt:NavBinding$:</ID>
+    <ID>SpacingAroundColon:RouteNode.kt:RouteBinding$:</ID>
+    <ID>SpacingAroundColon:RouteNode.kt:RouteNode$:</ID>
+    <ID>SpacingAroundColon:RouteNode.kt:RouteNode.&lt;no name provided&gt;$:</ID>
+    <ID>SpacingAroundCurly:Graph.kt:Graph${</ID>
+    <ID>SpacingAroundCurly:Node.kt:Node${</ID>
+    <ID>SpacingAroundParens:WiringExplanationTest.kt:WiringExplanationTest$(</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:DeepLinks.kt:@Suppress("UNCHECKED_CAST") val route = match.route as RouteNode&lt;Payload, *&gt;</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:Graph.kt:Graph$@JsExport.Ignore val navigationActivation: StateFlow&lt;NavigationActivation?&gt; = _navigationActivation.asStateFlow()</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:GraphDefinitionTest.kt:DefinitionResponse : Response</ID>
+    <ID>StatementWrapping:BasicNode.kt:&lt;no name provided&gt;${ override val label = T::class.simpleName.orEmpty() }</ID>
+    <ID>StatementWrapping:ContainerNode.kt:ContainerNode$;</ID>
+    <ID>StatementWrapping:ContainerNode.kt:ContainerNode$if (graph.node(route.id) !== route) add(route); addAll(graphs)</ID>
+    <ID>StatementWrapping:ContractNodeTest.kt:ContractNodeTest$it.consumer == screen.id.toString() &amp;&amp; it.type == "contract:test.counter" &amp;&amp; it.consumerPort == "test.counter" &amp;&amp; it.providerPort == "test.counter"</ID>
+    <ID>StatementWrapping:ContractNodeTest.kt:ContractNodeTest.&lt;no name provided&gt;$;</ID>
+    <ID>StatementWrapping:ContractNodeTest.kt:ContractNodeTest.&lt;no name provided&gt;${ seen += exchange.metadata["x-caller"]; return next(exchange) }</ID>
+    <ID>StatementWrapping:DeepLinks.kt:DeepLink.Companion$;</ID>
+    <ID>StatementWrapping:DeepLinks.kt:DeepLink.Companion${ out += ' '.code.toByte(); index++ }</ID>
+    <ID>StatementWrapping:DeepLinks.kt:DeepLink.Companion${ out += hex.toByte(); index += 3 }</ID>
+    <ID>StatementWrapping:DeepLinks.kt:DeepLink.Companion${ out += this[index].toString().encodeToByteArray().asList(); index++ }</ID>
+    <ID>StatementWrapping:Digraph.kt:Digraph$;</ID>
+    <ID>StatementWrapping:Digraph.kt:Digraph$listed += from; listed += to</ID>
+    <ID>StatementWrapping:Digraph.kt:Digraph$reach[c].mark(s); reach[c].join(reach[s])</ID>
+    <ID>StatementWrapping:Digraph.kt:Digraph${ for (i in indices) this[i] = this[i] or other[i] }</ID>
+    <ID>StatementWrapping:Digraph.kt:Digraph${ this[bit ushr 6] = this[bit ushr 6] or (1L shl (bit and 63)) }</ID>
+    <ID>StatementWrapping:FullStackGraphTest.kt:PingAppGraph${ placement = mode }</ID>
+    <ID>StatementWrapping:FullStackGraphTest.kt:PingClientGraph${ dependsOn(serviceGraph) }</ID>
+    <ID>StatementWrapping:FullStackGraphTest.kt:PingServiceGraph${ dependsOn(storeGraph) }</ID>
+    <ID>StatementWrapping:Graph.kt:Graph$;</ID>
+    <ID>StatementWrapping:Graph.kt:Graph$addAll(nodes); owned.filterTo(this) { it !in held }</ID>
+    <ID>StatementWrapping:Graph.kt:Graph${ builder() }</ID>
+    <ID>StatementWrapping:GraphDefinition.kt:it.copy(consumer = nodeIds[it.consumer].orEmpty(), consumerPort = portKey(it.consumerPort, it.type).orEmpty(), provider = nodeIds[it.provider].orEmpty(), providerPort = portKey(it.providerPort, it.type).orEmpty())</ID>
+    <ID>StatementWrapping:GraphDefinition.kt:it.copy(id = it.definitionId, parent = it.parent?.let(scopeIds::get), container = it.container?.let(nodeIds::get), active = false, backStack = emptyList(), outputs = it.outputs.map { row -&gt; row.copy(node = nodeIds[row.node] ?: scopeIds[row.node].orEmpty()) }, inputs = it.inputs.map { row -&gt; row.copy(node = nodeIds[row.node] ?: scopeIds[row.node].orEmpty()) })</ID>
+    <ID>StatementWrapping:GraphDefinition.kt:it.copy(id = it.definitionId, scope = scopeIds[it.scope].orEmpty(), attachedTo = it.attachedTo?.let(nodeIds::get), lifecycle = null, ports = it.ports.map { port -&gt; port.copy(key = portKey(port.key, port.type).orEmpty(), wiring = PortWiring.Unused, connections = 0) }.sortedWith(compareBy({ port -&gt; port.key }, { port -&gt; port.type }, { port -&gt; port.provides })), attributes = it.attributes.filterKeys { key -&gt; key in setOf("contract", "version", "role", "service") }.entries.sortedBy { entry -&gt; entry.key }.associate { entry -&gt; entry.toPair() }, operations = it.operations.sortedBy { operation -&gt; operation.operation }, contract = it.contract?.copy(operations = emptyList(), channels = emptyList()))</ID>
+    <ID>StatementWrapping:GraphDefinition.kt:node.copy(ports = node.ports.map { port -&gt; val key = portKey(port.key, port.type) port.copy(definitionId = if (node.definitionId.isEmpty() || key == null) "" else "port:" + digest(listOf("port-v1", node.definitionId, key, port.type, port.provides.toString()).joinToString("\u0000"))) })</ID>
+    <ID>StatementWrapping:GraphDefinition.kt:node.id to scopeIds[node.scope]?.takeIf(String::isNotEmpty)?.let { listOf(it, node.label, node.type, node.route.orEmpty()).joinToString("\u0000") }</ID>
+    <ID>StatementWrapping:GraphShape.kt:;</ID>
+    <ID>StatementWrapping:GraphShape.kt:stop(); members.forEach { it.removePortEventListener(ports) }</ID>
+    <ID>StatementWrapping:GraphShapeObservationTest.kt:GraphShapeObservationTest${ root.close() }</ID>
+    <ID>StatementWrapping:GraphTraversalTest.kt:GraphTraversalTest${ graph.close() }</ID>
+    <ID>StatementWrapping:GraphTraversalTest.kt:GraphTraversalTest${ root.close() }</ID>
+    <ID>StatementWrapping:GraphTraversalTest.kt:GraphTraversalTest.&lt;no name provided&gt;${ override val dormant = saved }</ID>
+    <ID>StatementWrapping:GraphTraversalTest.kt:GraphTraversalTest.&lt;no name provided&gt;${ override val label = "alpha" }</ID>
+    <ID>StatementWrapping:GraphTraversalTest.kt:GraphTraversalTest.&lt;no name provided&gt;${ override val label = "zebra" }</ID>
+    <ID>StatementWrapping:GraphTraversalTest.kt:GraphTraversalTest.Home${ val next by exit&lt;Next&gt;() }</ID>
+    <ID>StatementWrapping:InlineTest.kt:Checkout$;</ID>
+    <ID>StatementWrapping:InlineTest.kt:Checkout$ran += "apology"; "sorry about $it"</ID>
+    <ID>StatementWrapping:InlineTest.kt:Checkout$ran += "charge"; if (it == "declined") fail("card declined") else it.length</ID>
+    <ID>StatementWrapping:InlineTest.kt:Checkout$ran += "receipt"; "paid $it"</ID>
+    <ID>StatementWrapping:InlineTest.kt:Greeting$;</ID>
+    <ID>StatementWrapping:InlineTest.kt:Greeting$order += "first"; currentCoroutineContext()[Session]?.user ?: "nobody"</ID>
+    <ID>StatementWrapping:InlineTest.kt:Greeting$order += "second"; it</ID>
+    <ID>StatementWrapping:InlineTest.kt:Greeting$order += "third"; "!"</ID>
+    <ID>StatementWrapping:InlineTest.kt:InlineTest${ Reaktor.web() }</ID>
+    <ID>StatementWrapping:InlineTest.kt:Slow$;</ID>
+    <ID>StatementWrapping:InlineTest.kt:Slow$delay(1.seconds); it</ID>
+    <ID>StatementWrapping:InlineTest.kt:Strict$;</ID>
+    <ID>StatementWrapping:InlineTest.kt:Strict$written += it; it</ID>
+    <ID>StatementWrapping:IslandCatalog.kt:;</ID>
+    <ID>StatementWrapping:IslandCatalog.kt:add(NodeShape("$scope/cron/$cron", scope, cron, "DeclaredSchedule", NodeKind.Schedule, attributes = source + ("ingress" to "cron:$cron")))</ID>
+    <ID>StatementWrapping:IslandCatalog.kt:add(NodeShape("$scope/queue/$queue", scope, queue, "DeclaredQueueConsumer", NodeKind.Controller, attributes = source + ("ingress" to "queue:$queue")))</ID>
+    <ID>StatementWrapping:Output.kt:StepNode${ require(timeout.isPositive() &amp;&amp; timeout.isFinite()) { "Step '$name' needs a positive, finite timeout" } }</ID>
+    <ID>StatementWrapping:StepChecks.kt:;</ID>
+    <ID>StatementWrapping:StepChecks.kt:assigned[node] = it[(rest % it.size).toInt()]; rest /= it.size</ID>
+    <ID>StatementWrapping:Steps.kt:{ null }</ID>
+    <ID>StatementWrapping:Steps.kt:{ serializer&lt;T&gt;() }</ID>
+    <ID>StatementWrapping:WiringTest.kt:WiringTest.Session$;</ID>
+    <ID>StatementWrapping:WiringTest.kt:WiringTest.Session$users.awaitConnected(); early = runCatching { users().greeting() }</ID>
+    <ID>SwallowedException:Graph.kt:e: Exception</ID>
+    <ID>SwallowedException:Steps.kt:unsupported: SerializationException</ID>
+    <ID>SwallowedException:WiringReport.kt:error: Throwable</ID>
+    <ID>ThrowsCount:Inline.kt:InlineRun$private suspend fun attempt</ID>
+    <ID>TooGenericExceptionCaught:Graph.kt:Graph$failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Graph.kt:e: Exception</ID>
+    <ID>TooGenericExceptionCaught:Inline.kt:InlineRun$failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Node.kt:Node$failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Payload.kt:BackStackEntry$e: Throwable</ID>
+    <ID>TooGenericExceptionCaught:WiringReport.kt:error: Throwable</ID>
+    <ID>TooManyFunctions:Graph.kt:Graph : PortGraphPortCapabilityLifecycleCapabilityDependencyCapabilityConcurrencyCapabilityNavigationCapability</ID>
+    <ID>TopLevelPropertyNaming:ContractNode.kt:private const val ContractPrefix = "contract:"</ID>
+    <ID>TopLevelPropertyNaming:GraphShape.kt:const val DormantLifecycle = "Dormant"</ID>
+    <ID>TopLevelPropertyNaming:IslandCatalog.kt:const val DeclaredRuntime = "source-declaration"</ID>
+    <ID>TopLevelPropertyNaming:RunShape.kt:private const val WorkAttribute = "work"</ID>
+    <ID>TopLevelPropertyNaming:StepChecks.kt:private const val MaxCombinations = 1L shl 16</ID>
+    <ID>TypeParameterListSpacing:ContainerNode.kt:&lt;CN: ContainerNode, G: Graph&gt;</ID>
+    <ID>TypeParameterListSpacing:Graph.kt:&lt;G: Graph&gt;</ID>
+    <ID>TypeParameterListSpacing:NavCommand.kt:Push.Companion$&lt;P: Payload, R&gt;</ID>
+    <ID>TypeParameterListSpacing:NavCommand.kt:Push.Companion$&lt;P: Payload&gt;</ID>
+    <ID>TypeParameterListSpacing:NavCommand.kt:Replace.Companion$&lt;P: Payload, R&gt;</ID>
+    <ID>TypeParameterListSpacing:NavCommand.kt:Replace.Companion$&lt;P: Payload&gt;</ID>
+    <ID>TypeParameterListSpacing:Node.kt:&lt;N: Node&gt;</ID>
+    <ID>TypeParameterListSpacing:RouteNode.kt:&lt;P: Payload, Binding: RouteBinding&lt;P&gt;&gt;</ID>
+    <ID>TypeParameterListSpacing:RouteNode.kt:RouteBinding$&lt;R&gt;</ID>
+    <ID>WildcardImport:DeploymentCoverageTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>WildcardImport:DeploymentOwnershipTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>WildcardImport:DeploymentOwnershipTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:DeploymentTopology.kt:import dev.shibasis.reaktor.portgraph.port.*</ID>
+    <ID>WildcardImport:DeploymentTopology.kt:import dev.shibasis.reaktor.service.contract.*</ID>
+    <ID>WildcardImport:GraphDefinitionTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>WildcardImport:GraphDefinitionTest.kt:import dev.shibasis.reaktor.service.*</ID>
+    <ID>WildcardImport:GraphDefinitionTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:GraphJson.kt:import kotlinx.serialization.json.*</ID>
+    <ID>WildcardImport:GraphShapeObservationTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:GraphTraversalTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>WildcardImport:GraphTraversalTest.kt:import dev.shibasis.reaktor.graph.core.node.*</ID>
+    <ID>WildcardImport:GraphTraversalTest.kt:import dev.shibasis.reaktor.portgraph.traversal.*</ID>
+    <ID>WildcardImport:GraphTraversalTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:GraphWireTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:NavigationActivationTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:Resources.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>WildcardImport:Resources.kt:import dev.shibasis.reaktor.portgraph.port.*</ID>
+    <ID>WildcardImport:Resources.kt:import dev.shibasis.reaktor.service.contract.*</ID>
+    <ID>WildcardImport:RouteExitTest.kt:import kotlin.test.*</ID>
+    <ID>WildcardImport:WiringExplanationTest.kt:import dev.shibasis.reaktor.graph.core.*</ID>
+    <ID>WildcardImport:WiringExplanationTest.kt:import kotlin.test.*</ID>
+    <ID>Wrapping:ChannelNode.kt:ChannelNode$broker.accept(it.message, it.metadata)</ID>
+    <ID>Wrapping:ChannelNode.kt:ChannelNode$registerConsumer&lt;Publisher&lt;M&gt;&gt;(Key(""), publishType(it))</ID>
+    <ID>Wrapping:ChannelNode.kt:Publishes$"No $channel is wired to ${port.owner}. Add graph.channel(${channel.id}) and wire the graph before publishing."</ID>
+    <ID>Wrapping:ChannelNode.kt:it.broker</ID>
+    <ID>Wrapping:ChannelNode.kt:it.channel.id in allowed</ID>
+    <ID>Wrapping:Condition.kt:AllOf$null</ID>
+    <ID>Wrapping:Condition.kt:AnyOf$null</ID>
+    <ID>Wrapping:ContainerNode.kt:ContainerNode$if (graph.node(route.id) !== route) add(route); addAll(graphs)</ID>
+    <ID>Wrapping:ContractNode.kt:CallPort$operation(request)</ID>
+    <ID>Wrapping:ContractNode.kt:ContractNode$it as Call&lt;Any?, Any?&gt;</ID>
+    <ID>Wrapping:ContractNode.kt:PortLink$block()</ID>
+    <ID>Wrapping:ContractNode.kt:PortLink$emitAll(target.let { link -&gt; crossing { link.stream(operation, request) } })</ID>
+    <ID>Wrapping:ContractNode.kt:PortLink$if (edge.isEmpty()) block() else withContext(CallAttributes(attributes + (ServiceCall.EdgeAttribute to edge))) { block() }</ID>
+    <ID>Wrapping:ContractNode.kt:PortLink$link.stream(operation, request)</ID>
+    <ID>Wrapping:ContractNode.kt:WireIdentity$it.consumer == owner.id.toString() &amp;&amp; it.consumerPort == port.key.key &amp;&amp; it.type == port.type.type</ID>
+    <ID>Wrapping:ContractNode.kt:it.startsWith(ContractPrefix)</ID>
+    <ID>Wrapping:ContractNode.kt:null</ID>
+    <ID>Wrapping:ContractNodeTest.kt:ContractNodeTest$(</ID>
+    <ID>Wrapping:ContractNodeTest.kt:ContractNodeTest$(Counter() over LocalLink(CounterServer()), object : Interceptor { override val sides: Set&lt;Side&gt; get() = setOf(Side.Client) override suspend fun &lt;In, R&gt; intercept(exchange: Exchange&lt;In, R&gt;, next: Next&lt;In, R&gt;): R { seen += exchange.metadata["x-caller"]; return next(exchange) } })</ID>
+    <ID>Wrapping:ContractNodeTest.kt:ContractNodeTest$it.consumer == screen.id.toString() &amp;&amp; it.type == "contract:test.counter" &amp;&amp; it.consumerPort == "test.counter" &amp;&amp; it.providerPort == "test.counter"</ID>
+    <ID>Wrapping:ContractNodeTest.kt:ContractNodeTest$it.label == "mock"</ID>
+    <ID>Wrapping:ContractNodeTest.kt:ContractNodeTest$it.name == "counter" &amp;&amp; it.node == mock.counter.id.toString()</ID>
+    <ID>Wrapping:ContractNodeTest.kt:ContractNodeTest.&lt;no name provided&gt;${ seen += exchange.metadata["x-caller"]; return next(exchange) }</ID>
+    <ID>Wrapping:DeploymentCoverage.kt:(</ID>
+    <ID>Wrapping:DeploymentCoverage.kt:DeploymentCoverage$it.complete</ID>
+    <ID>Wrapping:DeploymentCoverage.kt:it.definitionId.isNotEmpty() &amp;&amp; it.definitionId in observedNodes</ID>
+    <ID>Wrapping:DeploymentCoverageTest.kt:DeploymentCoverageTest$(</ID>
+    <ID>Wrapping:DeploymentCoverageTest.kt:DeploymentCoverageTest$(island( node("http", mapOf("ingress" to "http")), node("schedule", mapOf("ingress" to "scheduled")), node("database", mapOf("binding" to "OTHER", "bindingKind" to "d1_databases")), ), emptySet())</ID>
+    <ID>Wrapping:DeploymentCoverageTest.kt:DeploymentCoverageTest$(island( node("http", mapOf("ingress" to "http")), node("tick", mapOf("ingress" to "cron:*/5 * * * *")), node("plan", mapOf("activity" to "weekly/plan")), ), setOf("weekly/plan", "weekly/commit"))</ID>
+    <ID>Wrapping:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$(</ID>
+    <ID>Wrapping:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$(shape.copy(graph = shape.graph.copy(nodes = shape.graph.nodes.filterNot { it.attributes["binding"] == "LEDGER" })), emptySet())</ID>
+    <ID>Wrapping:DeploymentOwnershipTest.kt:DeploymentOwnershipTest$(shape.copy(graph = shape.graph.copy(nodes = shape.graph.nodes.map { node -&gt; node.copy(attributes = node.attributes - "environments") })), emptySet())</ID>
+    <ID>Wrapping:DeploymentTopology.kt:BindingNode$( graph, binding.name, when (binding.kind) { "hyperdrive", "d1_databases", "kv_namespaces", "r2_buckets", "vectorize" -&gt; NodeKind.Store "durable_objects" -&gt; NodeKind.Actor else -&gt; NodeKind.External }, buildMap { put("binding", binding.name) put("bindingKind", binding.kind) if (binding.environments.isNotEmpty()) put("environments", binding.environments.sorted().joinToString(",")) put("evidence", "SourceDeclared") binding.target?.let { put("target", it) } binding.ownerScript?.let { put("ownerScript", it) } }, )</ID>
+    <ID>Wrapping:Digraph.kt:Digraph$bits.join(reach[component[it]])</ID>
+    <ID>Wrapping:Digraph.kt:Digraph$bits.mark(component[it])</ID>
+    <ID>Wrapping:Digraph.kt:Digraph$nodes[it]</ID>
+    <ID>Wrapping:Graph.kt:"${consumer.owner} can take ${consumer.type.type} from ${nearest.joinToString { it.owner.toString() }}"</ID>
+    <ID>Wrapping:Graph.kt:"Graph '$label' requires a provider for $type / ${key.key}"</ID>
+    <ID>Wrapping:Graph.kt:Graph$"Graph '${scope.label}' has ambiguous providers for $type / $key: ${matches.joinToString { it.owner.toString() }}"</ID>
+    <ID>Wrapping:Graph.kt:Graph$(</ID>
+    <ID>Wrapping:Graph.kt:it to graph</ID>
+    <ID>Wrapping:Graph.kt:it.graphs</ID>
+    <ID>Wrapping:Graph.kt:it.key == key</ID>
+    <ID>Wrapping:Graph.kt:it.parentGraph</ID>
+    <ID>Wrapping:GraphCoverage.kt:it != sentinel</ID>
+    <ID>Wrapping:GraphCoverage.kt:it.route</ID>
+    <ID>Wrapping:GraphDefinition.kt:"Ambiguous graph definitions cannot be retained as exact topology"</ID>
+    <ID>Wrapping:GraphDefinition.kt:"Graph definition digest does not match its topology"</ID>
+    <ID>Wrapping:GraphDefinition.kt:(</ID>
+    <ID>Wrapping:GraphDefinition.kt:-&gt;</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.copy(consumer = nodeIds[it.consumer].orEmpty(), consumerPort = portKey(it.consumerPort, it.type).orEmpty(), provider = nodeIds[it.provider].orEmpty(), providerPort = portKey(it.providerPort, it.type).orEmpty())</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.copy(from = nodeIds[it.from].orEmpty(), to = nodeIds[it.to].orEmpty())</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.copy(id = it.definitionId, parent = it.parent?.let(scopeIds::get), container = it.container?.let(nodeIds::get), active = false, backStack = emptyList(), outputs = it.outputs.map { row -&gt; row.copy(node = nodeIds[row.node] ?: scopeIds[row.node].orEmpty()) }, inputs = it.inputs.map { row -&gt; row.copy(node = nodeIds[row.node] ?: scopeIds[row.node].orEmpty()) })</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.copy(id = it.definitionId, scope = scopeIds[it.scope].orEmpty(), attachedTo = it.attachedTo?.let(nodeIds::get), lifecycle = null, ports = it.ports.map { port -&gt; port.copy(key = portKey(port.key, port.type).orEmpty(), wiring = PortWiring.Unused, connections = 0) }.sortedWith(compareBy({ port -&gt; port.key }, { port -&gt; port.type }, { port -&gt; port.provides })), attributes = it.attributes.filterKeys { key -&gt; key in setOf("contract", "version", "role", "service") }.entries.sortedBy { entry -&gt; entry.key }.associate { entry -&gt; entry.toPair() }, operations = it.operations.sortedBy { operation -&gt; operation.operation }, contract = it.contract?.copy(operations = emptyList(), channels = emptyList()))</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.definitionId</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.definitionId.isNotEmpty()</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.definitionId.isNotEmpty() &amp;&amp; it.ports.all { port -&gt; port.definitionId.isNotEmpty() }</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.from</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.id</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.label</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.to</ID>
+    <ID>Wrapping:GraphDefinition.kt:it.type</ID>
+    <ID>Wrapping:GraphDefinition.kt:node.copy(ports = node.ports.map { port -&gt; val key = portKey(port.key, port.type) port.copy(definitionId = if (node.definitionId.isEmpty() || key == null) "" else "port:" + digest(listOf("port-v1", node.definitionId, key, port.type, port.provides.toString()).joinToString("\u0000"))) })</ID>
+    <ID>Wrapping:GraphDefinition.kt:node.id to scopeIds[node.scope]?.takeIf(String::isNotEmpty)?.let { listOf(it, node.label, node.type, node.route.orEmpty()).joinToString("\u0000") }</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$(</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$(DefinitionProbe().ping, DefinitionRequest().apply { attributes[ServiceCall.NodeAttribute] = "caller-node" attributes[ServiceCall.GraphAttribute] = "caller-graph" }, Metadata(mapOf(TraceContext.Header to parent.traceparent, Metadata.Baggage to "reaktor-session=phone-session")))</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$(object : DefinitionProbe() { override val ping = super.ping.handle { DefinitionResponse() } }, Spans("worker", sink) { mapOf(ServiceCall.BuildAttribute to "binary", ServiceCall.EnvironmentAttribute to "dev") })</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$it.definitionId.isEmpty() &amp;&amp; it.ports.all { port -&gt; port.definitionId.isEmpty() }</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$it.id == it.definitionId &amp;&amp; it.lifecycle == null &amp;&amp; it.ports.all { port -&gt; port.wiring == PortWiring.Unused &amp;&amp; port.connections == 0 }</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$it.label == "messaging"</ID>
+    <ID>Wrapping:GraphDefinitionTest.kt:GraphDefinitionTest$it.label to it.definitionId</ID>
+    <ID>Wrapping:GraphShape.kt:ScopePortShape(output.name, it.type.type, it.owner.shapeId, it.key.key)</ID>
+    <ID>Wrapping:GraphShape.kt:ScopePortShape(port.key.key.ifEmpty { port.type.type }, port.type.type, it.owner.shapeId, it.key.key)</ID>
+    <ID>Wrapping:GraphShape.kt:it.nodes</ID>
+    <ID>Wrapping:GraphShape.kt:it.routes</ID>
+    <ID>Wrapping:GraphShape.kt:it.wires</ID>
+    <ID>Wrapping:GraphShape.kt:port.type.type</ID>
+    <ID>Wrapping:GraphTraversalTest.kt:GraphTraversalTest$it.element === port</ID>
+    <ID>Wrapping:GraphTraversalTest.kt:GraphTraversalTest$it.graphs</ID>
+    <ID>Wrapping:GraphTraversalTest.kt:GraphTraversalTest$it.pattern.original == route.pattern</ID>
+    <ID>Wrapping:GraphTraversalTest.kt:GraphTraversalTest$object : ContainerNode(it, "/container", arrayListOf(child)) { override val dormant = saved }</ID>
+    <ID>Wrapping:Inline.kt:InlineRun$(</ID>
+    <ID>Wrapping:Inline.kt:workflow(it)</ID>
+    <ID>Wrapping:InlineTest.kt:Checkout$ran += "charge"; if (it == "declined") fail("card declined") else it.length</ID>
+    <ID>Wrapping:InlineTest.kt:Greeting$order += "first"; currentCoroutineContext()[Session]?.user ?: "nobody"</ID>
+    <ID>Wrapping:InlineTest.kt:Inbox$!retried</ID>
+    <ID>Wrapping:InlineTest.kt:Inbox$"no entry"</ID>
+    <ID>Wrapping:InlineTest.kt:Queueing$Ticket(it, 7)</ID>
+    <ID>Wrapping:InlineTest.kt:Slow$"cached $it"</ID>
+    <ID>Wrapping:InlineTest.kt:Strict$if (it.isBlank()) throw Refused("a name is required") else it.trim()</ID>
+    <ID>Wrapping:IslandCatalog.kt:(</ID>
+    <ID>Wrapping:IslandCatalog.kt:("$scope/binding/${binding.name}", scope, binding.name, "DeclaredBinding", when (binding.kind) { "hyperdrive", "d1_databases", "r2_buckets", "kv_namespaces" -&gt; NodeKind.Store "durable_objects" -&gt; NodeKind.Actor else -&gt; NodeKind.External }, attributes = source + buildMap { put("binding", binding.name); put("bindingKind", binding.kind) binding.target?.let { put("target", it) } binding.ownerScript?.let { put("ownerScript", it) } if (binding.kind == "durable_objects" &amp;&amp; binding.ownerScript == null) put("ingress", "object:${binding.target ?: binding.name}") })</ID>
+    <ID>Wrapping:IslandCatalog.kt:-&gt;</ID>
+    <ID>Wrapping:IslandCatalog.kt:add(NodeShape("$scope/cron/$cron", scope, cron, "DeclaredSchedule", NodeKind.Schedule, attributes = source + ("ingress" to "cron:$cron")))</ID>
+    <ID>Wrapping:IslandCatalog.kt:add(NodeShape("$scope/queue/$queue", scope, queue, "DeclaredQueueConsumer", NodeKind.Controller, attributes = source + ("ingress" to "queue:$queue")))</ID>
+    <ID>Wrapping:Output.kt:EitherNode$"Either '$name' needs two or more distinct options"</ID>
+    <ID>Wrapping:Output.kt:Output$"Node '$name' needs a type name when its values cannot be stored"</ID>
+    <ID>Wrapping:Output.kt:Output$it.name == source</ID>
+    <ID>Wrapping:Output.kt:Output$it.startsWith(ConditionPort)</ID>
+    <ID>Wrapping:Payload.kt:JsonPrimitive(it.value)</ID>
+    <ID>Wrapping:Payload.kt:it.value.jsonPrimitive.content</ID>
+    <ID>Wrapping:Payload.kt:lenientJson.decodeFromJsonElement(deserializer, JsonObject(routeParams.mapValues { JsonPrimitive(it.value) }))</ID>
+    <ID>Wrapping:Ready.kt:(it as Matches&lt;*&gt;).holds(outcomes)</ID>
+    <ID>Wrapping:ReaktorArchitecture.kt:(</ID>
+    <ID>Wrapping:ReaktorArchitecture.kt:descendants(it.id)</ID>
+    <ID>Wrapping:ReaktorArchitecture.kt:it.copy(evidence = it.evidence + evidence)</ID>
+    <ID>Wrapping:Resources.kt:ResourceNode$(</ID>
+    <ID>Wrapping:Resources.kt:ResourceNode$(Key("access"), type, object : ResourceExecutor { override suspend fun &lt;T&gt; execute(operation: String, effect: Effect, action: suspend () -&gt; T): T = activity("resource:$resource", operation, Unit, effect, identity(), graph.serviceInterceptors()) { action() } })</ID>
+    <ID>Wrapping:Resources.kt:Uses$(</ID>
+    <ID>Wrapping:Resources.kt:Uses.&lt;no name provided&gt;$execute(operation, effect, action)</ID>
+    <ID>Wrapping:RouteExitTest.kt:RouteExitTest$it.consumer == inboxRoute.id.toString() &amp;&amp; it.consumerPort == "profile" &amp;&amp; it.provider == profileRoute.id.toString()</ID>
+    <ID>Wrapping:RouteNode.kt:RouteNode$(</ID>
+    <ID>Wrapping:RouteNode.kt:RouteNode$(NavigationKey, navigation(binding::class), object: NavBinding&lt;P&gt; { override fun update(fn: (P) -&gt; P) { binding.payload.update(fn) } })</ID>
+    <ID>Wrapping:RouteNode.kt:RouteNode$ExitPort(this, exit)</ID>
+    <ID>Wrapping:RunShape.kt:RunShape$it.value.state == wanted</ID>
+    <ID>Wrapping:RunShape.kt:it.attributes["workflow"] == workflow &amp;&amp; WorkAttribute !in it.attributes</ID>
+    <ID>Wrapping:RunShape.kt:it.container == owner.id</ID>
+    <ID>Wrapping:StepChecks.kt:it.endings</ID>
+    <ID>Wrapping:StepGraphTest.kt:StepGraphTest$it.consumer == ids.getValue("apology") &amp;&amp; it.provider == ids.getValue("order")</ID>
+    <ID>Wrapping:Steps.kt:input(it, nameOf&lt;T&gt;(it))</ID>
+    <ID>Wrapping:Steps.kt:spread(it)</ID>
+    <ID>Wrapping:Steps.kt:{ null }</ID>
+    <ID>Wrapping:Steps.kt:{ serializer&lt;T&gt;() }</ID>
+    <ID>Wrapping:WiringExplanation.kt:WiringExplainer$(</ID>
+    <ID>Wrapping:WiringExplanation.kt:WiringExplainer$(owner, consumed, when { node.scope !in reach(owner.scope) -&gt; NearMiss.OutOfReach consumed.key.isNotEmpty() &amp;&amp; consumed.key != port.key -&gt; NearMiss.KeyDiffers else -&gt; NearMiss.Skipped })</ID>
+    <ID>Wrapping:WiringExplanationTest.kt:WiringExplanationTest$(</ID>
+    <ID>Wrapping:WiringExplanationTest.kt:WiringExplanationTest$("Hub", "root", "Hub", "Hub", NodeKind.Service, ports = listOf( PortShape("in", "A", false, PortWiring.Unmatched), PortShape("out", "B", true, PortWiring.Unused)))</ID>
+    <ID>Wrapping:Workflow.kt:ActivityNode$(</ID>
+    <ID>Wrapping:Workflow.kt:Workflow$(</ID>
+    <ID>Wrapping:WorkflowTest.kt:WorkflowTest$it.definitionId == span.port</ID>
+  </CurrentIssues>
+</SmellBaseline>

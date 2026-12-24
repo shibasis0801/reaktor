@@ -1,0 +1,7 @@
+{
+  "extends": "@reaktor/dependeasy/tsconfig/browser.json",
+  "include": [
+    "../src/jsMain/typescript"
+  ],
+  "compilerOptions": {}
+}

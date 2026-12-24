@@ -1,0 +1,12 @@
+{
+  "extends": "@reaktor/dependeasy/tsconfig/base.json",
+  "compilerOptions": {
+    "target": "es2019",
+    "module": "commonjs",
+    "declaration": true,
+    "declarationMap": true,
+    "outDir": "./dist",
+    "esModuleInterop": true,
+    "composite": true
+  }
+}

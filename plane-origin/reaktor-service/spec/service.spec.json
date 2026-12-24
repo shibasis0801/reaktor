@@ -1,0 +1,80 @@
+{
+  "kernel": "service",
+  "abiVersion": 1,
+  "library": "reaktor_service",
+  "symbolPrefix": "rservice",
+  "statusCodes": {
+    "Ok": 0,
+    "InvalidArgument": 1
+  },
+  "opId": {
+    "hash": "32-bit FNV-1a: start from offsetBasis, then for every byte xor it in and multiply by prime modulo 2^32.",
+    "offsetBasis": 2166136261,
+    "prime": 16777619,
+    "text": "An operation's id is the hash of the UTF-8 bytes of service id, '@', service version, '/' and operation name. The bytes must be well-formed UTF-8 as Unicode table 3-7 defines it: no overlong forms, surrogates, code points above U+10FFFF, stray continuation bytes or truncated sequences.",
+    "strings": "A Kotlin or JavaScript string holding a lone surrogate hashes as if U+FFFD stood in its place, so every string has exactly one opId."
+  },
+  "outcomes": {
+    "Success": 0,
+    "Rejection": 1,
+    "Failure": 2,
+    "Unknown": 3
+  },
+  "classification": {
+    "success": "a status from 200 to 299",
+    "refusals": [408, 429, 501, 503],
+    "failure": "a refusal status: the call was refused for now rather than answered",
+    "rejection": "any other status from 400 to 499",
+    "unknown": "every other status"
+  },
+  "failureKinds": {
+    "Rejected": 0,
+    "Unavailable": 1,
+    "OutcomeUnknown": 2,
+    "ContractDrift": 3
+  },
+  "retry": {
+    "Unavailable": "status != 501 && (notExecuted || retriable)",
+    "OutcomeUnknown": "retriable",
+    "Rejected": "never",
+    "ContractDrift": "never",
+    "flags": "notExecuted and retriable are 0 or 1"
+  },
+  "effects": [
+    "ReadOnly",
+    "LocalEphemeral",
+    "LocalArtifactWrite",
+    "SourceWrite",
+    "DeviceWrite",
+    "LiveRead",
+    "NonProductionWrite",
+    "ProductionReversibleWrite",
+    "CredentialWrite",
+    "DataMigration",
+    "Destructive",
+    "UnknownRemoteEffect"
+  ],
+  "retriableEffects": ["ReadOnly", "LiveRead"],
+  "exposures": {
+    "Hidden": 0,
+    "Read": 1,
+    "Confirm": 2,
+    "Act": 3
+  },
+  "visibilities": {
+    "Unlisted": 0,
+    "Callable": 1,
+    "Confirmed": 2,
+    "Refused": 3
+  },
+  "mcp": {
+    "admits": {
+      "Hidden": "every effect",
+      "Read": "a retriable effect",
+      "Confirm": "every effect",
+      "Act": "every effect but those that need a person"
+    },
+    "needsAPerson": ["ProductionReversibleWrite", "CredentialWrite", "DataMigration", "Destructive", "UnknownRemoteEffect"],
+    "visibility": "Refused when the exposure does not admit the effect; otherwise Unlisted for Hidden, Confirmed for Confirm, and Callable for Read and Act."
+  }
+}

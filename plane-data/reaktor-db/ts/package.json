@@ -1,0 +1,35 @@
+{
+    "name": "reaktor-db",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.ts",
+    "scripts": {
+        "bindings": "../../../gradlew :reaktor-db:karakumBindings",
+        "compile": "../../../gradlew :reaktor-db:buildTypeScriptCompile"
+    },
+    "dependencies": {
+        "@google-cloud/pubsub": "^5.2.2",
+        "reaktor-reaktor-db": "link:../build/dependeasy/kotlin/library"
+    },
+    "devDependencies": {
+        "karakum": "1.0.0-alpha.112",
+        "typescript": "6.0.3",
+        "typescript-native": "npm:typescript@7.0.2"
+    },
+    "packageManager": "pnpm@12.10.1",
+    "exports": {
+        ".": "./index.ts",
+        "./browser": "./browser.ts"
+    },
+    "dependeasy": {
+        "generatedScripts": [
+            "bindings",
+            "compile"
+        ],
+        "generatedLinks": {
+            "dependencies": [
+                "reaktor-reaktor-db"
+            ]
+        }
+    }
+}

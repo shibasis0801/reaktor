@@ -1,0 +1,45 @@
+import org.gradle.caching.http.HttpBuildCache
+
+// Optional injected transport policy. No write authority is inferred from CI.
+settingsEvaluated { settings ->
+    def endpoint = System.getenv('REMOTE_DEV_CACHE_URL')
+    if (endpoint) {
+        def address = new URI(endpoint)
+        def host = address.host ?: ''
+        def privateHttp = address.scheme == 'http' && (
+            host == '127.0.0.1' || host == 'localhost' ||
+            host.startsWith('10.') || host.startsWith('100.') || host.startsWith('192.168.') ||
+            host ==~ /^172\.(1[6-9]|2[0-9]|3[0-1])\..*/
+        )
+        if (address.scheme != 'https' && !privateHttp) {
+            throw new GradleException("Remote build cache must use HTTPS or a private loopback/LAN/Tailscale host: $endpoint")
+        }
+        settings.buildCache {
+            if (System.getenv('REMOTE_DEV_CACHE_LOCAL') == 'false') {
+                local { enabled = false }
+            }
+            remote(HttpBuildCache) {
+                url = endpoint
+                allowInsecureProtocol = (address.scheme == 'http')
+                push = System.getenv('REMOTE_DEV_CACHE_PUSH') == 'true'
+                def user = System.getenv('REMOTE_DEV_CACHE_USER')
+                def pass = System.getenv('REMOTE_DEV_CACHE_PASSWORD')
+                if (user && pass) {
+                    credentials {
+                        username = user
+                        password = pass
+                    }
+                }
+            }
+        }
+    }
+}
+if (System.getenv('REMOTE_DEV_CACHE_SCOPE') == 'pilot') {
+    allprojects {
+        tasks.configureEach { task ->
+            outputs.doNotCacheIf('Pilot output cache admits JVM compilation and jars only') {
+                !(task.name in ['compileKotlin', 'compileKotlinJvm', 'compileJava', 'jar', 'jvmJar'])
+            }
+        }
+    }
+}

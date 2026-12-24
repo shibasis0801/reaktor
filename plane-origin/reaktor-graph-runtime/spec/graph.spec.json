@@ -1,0 +1,80 @@
+{
+  "kernel": "graph",
+  "abiVersion": 1,
+  "library": "reaktor_graph",
+  "symbolPrefix": "rgraph",
+  "statusCodes": {
+    "Ok": 0,
+    "InvalidArgument": 1,
+    "NoMemory": 2
+  },
+  "limits": {
+    "maxNodes": 1048576,
+    "maxEdges": 16777216,
+    "maxOffers": 1048576
+  },
+  "topology": {
+    "layout": {
+      "nodes": "How many members there are; member i is the i-th in declaration order.",
+      "edges": "How many provider entries the members list between them.",
+      "offsets": "nodes + 1 entries: member i consumes from providers[offsets[i]] up to, not including, providers[offsets[i + 1]].",
+      "providers": "edges member indices: each member's providers in the order its consumer ports reach them."
+    },
+    "admission": [
+      "nodes is at most maxNodes and edges at most maxEdges",
+      "offsets is never NULL, and providers is NULL only when edges is 0",
+      "offsets starts at 0, never decreases and ends at edges",
+      "every provider is a member index below nodes",
+      "a member may list one provider more than once, and may list itself"
+    ],
+    "arrays": "Each topology query reads and writes arrays of nodes entries, NULL only when nodes is 0."
+  },
+  "queries": {
+    "teardown": "Every member once, in the order to take them down: a depth-first walk from members 0, 1, 2 and so on, each member visiting its unvisited providers in listed order and finishing after them, read back from the last member to finish. A member therefore goes before every provider it consumes from unless both sit on one cycle, which the walk cuts where it first comes back into it, and members with no dependency between them come out newest first.",
+    "cycles": "For each member, 1 when it lies on a dependency cycle, else 0. A member lies on a cycle when its strongly connected component has more than one member or it lists itself as a provider.",
+    "relied": "For each member, 1 when another member that active marks 1 lists it as a provider, else 0. A member relying on itself does not count. active holds nodes entries, each 0 or 1; a member may drain only while it is not relied on."
+  },
+  "offers": {
+    "cardinalities": {
+      "One": 0,
+      "Optional": 1,
+      "Many": 2
+    },
+    "passes": {
+      "PassKeyed": 0,
+      "PassAny": 1
+    },
+    "verdicts": {
+      "Chosen": 0,
+      "Missing": 1,
+      "Empty": 2,
+      "Ambiguous": 3
+    },
+    "layout": {
+      "consumer": "cardinality, partition, unkeyed and pass, each 32 bits: the consumer's cardinality, its partition interned by the caller, 1 when its own key is empty, and the wiring pass.",
+      "offer": "scope, partition, priority, ordinal and keyed, each 32 bits: how many scopes out from the consumer's graph the provider is visible, 0 for its own; its partition interned like the consumer's; its signed priority and ordinal; and 1 when its key equals the consumer's.",
+      "outputs": "order holds count entries; chosen and verdict hold one each."
+    },
+    "admission": [
+      "consumer, chosen and verdict are never NULL; offers and order are NULL only when count is 0",
+      "count is at most maxOffers",
+      "cardinality is One, Optional or Many and pass is PassKeyed or PassAny",
+      "unkeyed and every offer's keyed are 0 or 1",
+      "offer scopes never decrease"
+    ],
+    "ranking": "Higher priority first, then lower ordinal, then lower offer index.",
+    "resolution": [
+      "An offer is admitted when its partition equals the consumer's.",
+      "Many takes every admitted offer of every scope, keys aside, in the any pass and nothing in the keyed pass.",
+      "One and Optional take the nearest scope that matches anything. In the any pass a scope matches its admitted offers. In the keyed pass it matches its keyed admitted offers, or its one admitted offer when that is the only one and the consumer's key is empty.",
+      "order receives the taken offers' indices in ranking order and chosen their count; entries of order past chosen keep their values.",
+      "The verdict is Ambiguous when One or Optional takes two or more offers and the first two have equal priority and ordinal; otherwise Chosen when it takes any; otherwise Missing for One and Empty for Optional and Many."
+    ]
+  },
+  "laws": [
+    "teardown is a permutation of the members",
+    "when cycles marks no member, every member comes before each provider it lists in teardown",
+    "draining members in teardown order, each one leaving the active set as it drains, only ever drains a relied member that cycles marks",
+    "a Chosen or Ambiguous resolution of One or Optional takes offers of exactly one scope"
+  ]
+}

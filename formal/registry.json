@@ -1,0 +1,850 @@
+{
+  "schemaVersion": "1.0.0",
+  "proofRoots": [
+    {
+      "module": "CheckFlight",
+      "plane": "plane-origin",
+      "directory": "plane-origin/reaktor-state",
+      "tier": "A",
+      "implAnchors": [
+        "src/commonMain/kotlin/dev/shibasis/reaktor/state/StateMachine.kt"
+      ],
+      "workspaceSources": {
+        "CheckFlight.kt": "sha256:6516b19dc0d4edbcbe07ff942490cafeb2b6a54d5a89badc82a9cb7e83ff70bd",
+        "FlightSettlementBondTest.kt": "sha256:41dc51ef3e962d9da28391cd841293b1c45d46633b311cdbf3f0ab4d045ed226"
+      },
+      "sharedSpecs": true,
+      "specs": ["FlightSettlement.tla", "FlightSettlement.lean"],
+      "bondStatus": "bonded",
+      "ciBudgetSeconds": 5,
+      "bondEvidence": [
+        "FlightSettlementBondTest compares observed JVM projections with TLC and Lean."
+      ],
+      "traceReplay": {
+        "FlightSettlement": {
+          "recordedImplDigest": "sha256:06c2df53f31e64ce52adea951844d4c1f392fd2cb2641a715e02d274f4f3252e",
+          "recordings": ["traces/CheckFlight.jsonl"],
+          "modelTuple": "vars",
+          "variables": ["value"],
+          "actions": {
+            "Start": [],
+            "Lapse": []
+          }
+        }
+      },
+      "goldenVectors": {
+        "FlightSettlement": {
+          "recordedImplDigest": "sha256:06c2df53f31e64ce52adea951844d4c1f392fd2cb2641a715e02d274f4f3252e",
+          "recording": "vectors/CheckFlight.json"
+        }
+      }
+    },
+    {
+      "module": "session-slot",
+      "plane": "plane-origin",
+      "directory": "plane-origin/reaktor-graph",
+      "tier": "B",
+      "specs": ["experiments/tla/SessionSlotLifecycle.tla"],
+      "ciBudgetSeconds": 5,
+      "bondStatus": "bonded",
+      "implAnchors": [
+        "src/commonMain/kotlin/dev/shibasis/reaktor/graph/ui/SessionSlot.kt",
+        "src/jvmTest/kotlin/dev/shibasis/reaktor/graph/ui/formal/SessionSlotLifecycleBondTest.kt"
+      ],
+      "bondEvidence": [
+        "SessionSlotLifecycleBondTest records the observable lifecycle projection."
+      ],
+      "traceReplay": {
+        "SessionSlotLifecycle": {
+          "recordings": ["traces/session-slot.jsonl"],
+          "modelTuple": "vars",
+          "variables": ["current"],
+          "actions": {
+            "EmitIdentity": ["id"],
+            "PublishBuild": ["b"],
+            "CloseSlot": []
+          },
+          "recordedImplDigest": "sha256:b940ff812e080b3ea296f927eb27dd3ec87582814bdaa4361f0552019d2391f6"
+        }
+      }
+    }
+  ],
+  "planes": {
+    "plane-origin": {
+      "posture": "Core substrate (Tier A hubs + Tier B compilers + Tier C thin wrappers)",
+      "modules": {
+        "reaktor-state": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "active",
+          "bondStatus": "bonded",
+          "ciBudgetSeconds": 5,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/state/StateMachine.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/state/Table.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/state/MachineCompiler.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/state/GraphProjection.kt",
+            "src/jvmTest/kotlin/dev/shibasis/reaktor/state/formal/ChoiceMaskBondTest.kt"
+          ],
+          "rationale": "Determinism, choice masks, timed exits, table round trips and TLA+ projection.",
+          "sharedSpecs": true,
+          "specs": ["ChoiceMask.tla", "ChoiceMask.lean"],
+          "bondEvidence": [
+            "ChoiceMaskBondTest compares observed JVM projections with TLC and Lean."
+          ],
+          "traceReplay": {
+            "ChoiceMask": {
+              "recordedImplDigest": "sha256:1a9e7783946d3be93ad426e36b51e5cee113a96f280f47d8e72dd63d6747ad91",
+              "recordings": ["traces/reaktor-state.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["value"],
+              "actions": {
+                "Finish": []
+              }
+            }
+          },
+          "goldenVectors": {
+            "ChoiceMask": {
+              "recordedImplDigest": "sha256:1a9e7783946d3be93ad426e36b51e5cee113a96f280f47d8e72dd63d6747ad91",
+              "recording": "vectors/reaktor-state.json"
+            }
+          }
+        },
+        "reaktor-struct": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "active",
+          "specs": ["formal/ReaktorStruct.lean", "formal/SeqlockStripe.tla"],
+          "bondStatus": "bonded",
+          "ciBudgetSeconds": 5,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/struct/wire/BlockVerifier.kt",
+            "src/commonMain/cpp/include/reaktor_struct/verify.hpp",
+            "src/commonMain/cpp/include/reaktor_struct/delta.hpp",
+            "src/commonMain/cpp/include/reaktor_struct/shared_block.hpp",
+            "src/jvmTest/kotlin/dev/shibasis/reaktor/struct/formal/SeqlockStripeBondTest.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/struct/memory/ByteBuffers.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/struct/spec/SpecGenerated.kt",
+            "src/commonMain/cpp/abi/SharedBlock.cpp",
+            "src/commonMain/cpp/include/reaktor_struct/spec.hpp",
+            "formal/stripe.cpp",
+            "spec/rev4.spec.json",
+            "spec/gen_spec.py"
+          ],
+          "rationale": "Rev 4 layout, verification, evolution, deltas and 4 KiB striped seqlocks.",
+          "bondEvidence": [
+            "SeqlockStripeBondTest compares observed JVM projections with TLC and Lean."
+          ],
+          "traceReplay": {
+            "SeqlockStripe": {
+              "recordedImplDigest": "sha256:de952ed5a8283848ab45e49a4772e78385b0a288b7a3d46cbfae6adf69c3063b",
+              "recordings": ["traces/reaktor-struct.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["wordA", "wordB"],
+              "actions": {
+                "WriterBegin": [],
+                "WriterWriteA": [],
+                "WriterWriteB": [],
+                "WriterCommit": []
+              }
+            }
+          },
+          "goldenVectors": {
+            "ReaktorStruct": {
+              "recordedImplDigest": "sha256:de952ed5a8283848ab45e49a4772e78385b0a288b7a3d46cbfae6adf69c3063b",
+              "recording": "vectors/reaktor-struct.json"
+            }
+          }
+        },
+        "reaktor-ffi": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "active",
+          "specs": [
+            "formal/ReaktorFfi.lean",
+            "formal/RffiLifecycle.tla",
+            "formal/RffiNetPipeline.tla",
+            "formal/RffiShmRing.tla"
+          ],
+          "bondStatus": "bonded",
+          "ciBudgetSeconds": 4,
+          "implAnchors": [
+            "src/commonMain/cpp/include/reaktor/ffi/RffiAbi.h",
+            "src/commonMain/cpp/rffi/RffiRegistry.cpp",
+            "src/commonMain/cpp/rffi/RffiShmRing.cpp",
+            "src/commonMain/cpp/rffi/RffiNetTransport.cpp",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/ffi/protocol/RffiProtocol.kt",
+            "src/commonMain/cpp/rffi/RffiShmRing.hpp",
+            "src/commonMain/cpp/rffi/RffiRegistry.hpp",
+            "src/commonMain/cpp/rffi/RffiNetTransport.hpp",
+            "src/commonMain/cpp/rffi/RffiStructVerify.hpp"
+          ],
+          "rationale": "Handle generations, ring publication, network credits and frame layout.",
+          "bondEvidence": [
+            "Native slot pins, tail publication, stream credit debits and packed frame words."
+          ],
+          "traceReplay": {
+            "RffiLifecycle": {
+              "recordedImplDigest": "sha256:31a2f1d5dba8e72b2915b8e705b8b9d1e8b9b969a1b8535819e50e663987e4a9",
+              "recordings": ["traces/RffiLifecycle.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["active"],
+              "actions": {
+                "TryAcquire": ["actor"],
+                "ReleaseHandler": ["actor"]
+              }
+            },
+            "RffiNetPipeline": {
+              "recordedImplDigest": "sha256:31a2f1d5dba8e72b2915b8e705b8b9d1e8b9b969a1b8535819e50e663987e4a9",
+              "recordings": ["traces/RffiNetPipeline.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["credits"],
+              "actions": {
+                "ClientSendHop": []
+              },
+              "modelOnlyProperty": "AllFlightsResolve"
+            },
+            "RffiShmRing": {
+              "recordedImplDigest": "sha256:31a2f1d5dba8e72b2915b8e705b8b9d1e8b9b969a1b8535819e50e663987e4a9",
+              "recordings": ["traces/RffiShmRing.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["tail"],
+              "actions": {
+                "ProdWritePayload": [],
+                "ProdPublishTail": [],
+                "ProdCheckDoorbell": []
+              },
+              "modelOnlyProperty": "EventuallyAllDelivered"
+            }
+          },
+          "goldenVectors": {
+            "ReaktorFfi": {
+              "recordedImplDigest": "sha256:31a2f1d5dba8e72b2915b8e705b8b9d1e8b9b969a1b8535819e50e663987e4a9",
+              "recording": "vectors/reaktor-ffi.json"
+            }
+          }
+        },
+        "reaktor-rffi": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "active",
+          "bondStatus": "bonded",
+          "optionalOnDisk": true,
+          "ciBudgetSeconds": 5,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/remote/protocol/SessionLifecycle.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/remote/protocol/RffiFrameDecoder.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/remote/delta/DeltaProgram.kt",
+            "src/jvmTest/kotlin/dev/shibasis/reaktor/remote/formal/SessionDrainBondTest.kt"
+          ],
+          "rationale": "Remote session transitions, credits, framing and delta encoding.",
+          "sharedSpecs": true,
+          "specs": ["SessionDrain.tla", "SessionDrain.lean"],
+          "bondEvidence": [
+            "SessionDrainBondTest compares observed JVM projections with TLC and Lean."
+          ],
+          "traceReplay": {
+            "SessionDrain": {
+              "recordedImplDigest": "sha256:289fe71d9dd354b9935f69baac59892666e9f6bc06c435d2b640ec9d85ecfbf2",
+              "recordings": ["traces/reaktor-rffi.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["value"],
+              "actions": {
+                "Hello": [],
+                "Receive": [],
+                "Authenticate": [],
+                "Drain": [],
+                "Close": []
+              }
+            }
+          },
+          "goldenVectors": {
+            "SessionDrain": {
+              "recordedImplDigest": "sha256:289fe71d9dd354b9935f69baac59892666e9f6bc06c435d2b640ec9d85ecfbf2",
+              "recording": "vectors/reaktor-rffi.json"
+            }
+          }
+        },
+        "reaktor-service": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 2,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/service/Operation.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/service/contract/BinaryWire.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/service/contract/Interceptor.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/service/contract/Link.kt"
+          ],
+          "rationale": "Service Effect/Outcome lattice, retry safety under OutcomeUnknown, epoch-cached interceptor ordering, and F0/F1/F2 equivalence."
+        },
+        "reaktor-graph-runtime": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "active",
+          "specs": ["formal/FiberLifecycle.tla"],
+          "bondStatus": "bonded",
+          "ciBudgetSeconds": 5,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/graph/core/Graph.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/graph/core/Digraph.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/graph/capabilities/LifecycleCapability.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/graph/composition/FiberLifecycle.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/graph/composition/FiberRuntime.kt",
+            "src/jvmTest/kotlin/dev/shibasis/reaktor/graph/composition/formal/FiberLifecycleBondTest.kt"
+          ],
+          "rationale": "Fiber activation, drain, session ownership and scope resolution.",
+          "bondEvidence": [
+            "FiberLifecycleBondTest records the observable lifecycle projection."
+          ],
+          "traceReplay": {
+            "FiberLifecycle": {
+              "recordings": ["traces/reaktor-graph-runtime.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["phase"],
+              "actions": {
+                "LBegin": ["f"],
+                "LIter": ["f"],
+                "LFinish": ["f"],
+                "ORetire": ["f"],
+                "LLeave": ["f"],
+                "LUnload": ["f"]
+              },
+              "recordedImplDigest": "sha256:decf04f38109c1f05c490995cfeae0b70b104bf0734145d2408e84e5f8fd05c2"
+            }
+          }
+        },
+        "reaktor-graph-port": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 2,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/portgraph/graph/PortGraph.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/portgraph/graph/connect.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/graph/selection/Subgraph.kt"
+          ],
+          "rationale": "Typed port compatibility, edge multiplicity, and open-graph / subgraph composition invariants."
+        },
+        "reaktor-actor": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "active",
+          "bondStatus": "bonded",
+          "ciBudgetSeconds": 5,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/actor/ActorIdentity.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/actor/ActorNode.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/actor/ActorSupervision.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/actor/PersistentActorNode.kt",
+            "src/jvmTest/kotlin/dev/shibasis/reaktor/actor/formal/RestartDelayBondTest.kt"
+          ],
+          "rationale": "Mailbox ordering, backpressure, supervision, timers and durable transitions.",
+          "sharedSpecs": true,
+          "specs": ["RestartDelay.tla", "RestartDelay.lean"],
+          "bondEvidence": [
+            "RestartDelayBondTest compares observed JVM projections with TLC and Lean."
+          ],
+          "traceReplay": {
+            "RestartDelay": {
+              "recordedImplDigest": "sha256:6082e0c5a2edd4eaaf52a8af93a63bf0145ff3d408fe6332c133fcaf574d028e",
+              "recordings": ["traces/reaktor-actor.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["value"],
+              "actions": {
+                "Restart": []
+              }
+            }
+          },
+          "goldenVectors": {
+            "RestartDelay": {
+              "recordedImplDigest": "sha256:6082e0c5a2edd4eaaf52a8af93a63bf0145ff3d408fe6332c133fcaf574d028e",
+              "recording": "vectors/reaktor-actor.json"
+            }
+          }
+        },
+        "reaktor-ksp": {
+          "tier": "B",
+          "languages": ["lean4"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 2,
+          "implAnchors": [
+            "src/main/kotlin/dev/shibasis/reaktor/ksp/struct/StructLayoutCalculator.kt",
+            "src/main/kotlin/dev/shibasis/reaktor/ksp/struct/StructWireSpec.kt"
+          ],
+          "rationale": "Pure schema-to-offset layout calculator and polyglot emitter alignment/ordering invariants."
+        },
+        "reaktor-compiler-plugin": {
+          "tier": "B",
+          "languages": ["lean4"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 2,
+          "implAnchors": [
+            "src/main/kotlin/dev/shibasis/reaktor/compiler/plugin/struct/StructJvmRecordPass.kt",
+            "src/main/kotlin/dev/shibasis/reaktor/compiler/plugin/struct/StructStr16LoweringPass.kt"
+          ],
+          "rationale": "K2 FIR/IR lowering rules: @JvmRecord immutability eligibility and Str16 constant-word lowering equivalence."
+        },
+        "reaktor-v3": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "active",
+          "bondStatus": "bonded",
+          "ciBudgetSeconds": 5,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/graph/Store.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/graph/Transaction.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/graph/Journal.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/graph/Snapshot.kt",
+            "src/jvmTest/kotlin/dev/shibasis/reaktor/work/graph/formal/CommitLeaseBondTest.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/graph/Commitments.kt"
+          ],
+          "rationale": "Admission, predicate freshness, leases and escrow, commit serialization, and journal replay.",
+          "sharedSpecs": true,
+          "specs": ["CommitLease.tla", "CommitLease.lean"],
+          "bondEvidence": [
+            "CommitLeaseBondTest compares observed JVM projections with TLC and Lean."
+          ],
+          "traceReplay": {
+            "CommitLease": {
+              "recordedImplDigest": "sha256:3bf78240af4849485123329b7be4092eb54dc4060110f456c071627da48fa001",
+              "recordings": ["traces/reaktor-v3.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["value"],
+              "actions": {
+                "Activate": [],
+                "Release": []
+              }
+            }
+          },
+          "goldenVectors": {
+            "CommitLease": {
+              "recordedImplDigest": "sha256:3bf78240af4849485123329b7be4092eb54dc4060110f456c071627da48fa001",
+              "recording": "vectors/reaktor-v3.json"
+            }
+          }
+        },
+        "reaktor-core": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Shared value helpers and platform adapter slots; covered by unit tests (TruthClass/Fact lattice lives with V3 evidence rules if formalized later)."
+        },
+        "reaktor-crypto": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Thin bindings over audited platform/native cryptographic primitives."
+        },
+        "reaktor-io": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "HTTP/WebSocket/file/image wrappers over platform and Ktor APIs."
+        },
+        "reaktor-graph": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Compose UI bridge re-exporting reaktor-graph-runtime; lifecycle specs belong in reaktor-graph-runtime/formal/."
+        }
+      }
+    },
+    "plane-work": {
+      "posture": "Tier A durable execution, work-graph admission, and operation gate hub",
+      "modules": {
+        "reaktor-work": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "active",
+          "bondStatus": "bonded",
+          "ciBudgetSeconds": 5,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/Work.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/execution/WorkScheduler.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/definition/WorkflowPlan.kt",
+            "src/jvmTest/kotlin/dev/shibasis/reaktor/work/formal/CursorExpiryBondTest.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/store/JournalConsumers.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/work/spine/WorkSpine.kt"
+          ],
+          "rationale": "Durable replay, unknown effects, reverse undo and lease fencing.",
+          "sharedSpecs": true,
+          "specs": ["CursorExpiry.tla", "CursorExpiry.lean"],
+          "bondEvidence": [
+            "CursorExpiryBondTest compares observed JVM projections with TLC and Lean."
+          ],
+          "traceReplay": {
+            "CursorExpiry": {
+              "recordedImplDigest": "sha256:cfcf194dc3c82ee22f0f4767473a48d04cb0a93d01e21861c701f7d43bdef255",
+              "recordings": ["traces/reaktor-work.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["value"],
+              "actions": {
+                "Tick": []
+              }
+            }
+          },
+          "goldenVectors": {
+            "CursorExpiry": {
+              "recordedImplDigest": "sha256:cfcf194dc3c82ee22f0f4767473a48d04cb0a93d01e21861c701f7d43bdef255",
+              "recording": "vectors/reaktor-work.json"
+            }
+          }
+        },
+        "reaktor-work-graph": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 3,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/conductor/workspace/WorkPlan.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/conductor/workspace/plan/PlanAnalysis.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/conductor/workspace/plan/PlanLease.kt"
+          ],
+          "rationale": "Workspace plan and lease rules, persistence adapter ordering, and PlanAnalysis DAG laws."
+        },
+        "reaktor-hitl": {
+          "tier": "B",
+          "languages": ["tla+"],
+          "status": "active",
+          "specs": ["formal/ChallengeLifecycle.tla"],
+          "bondStatus": "bonded",
+          "bondEvidence": ["ChallengeTraceTest emits runtime JSONL projections for check.py --replay"],
+          "ciBudgetSeconds": 5,
+          "implAnchors": [
+            "src/jvmTest/kotlin/dev/shibasis/reaktor/hitl/ChallengeTraceTest.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/hitl/model/Challenge.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/hitl/model/ChallengeSource.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/hitl/service/ChallengeAuthorization.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/hitl/service/ChallengeSettlement.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/hitl/service/Operator.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/hitl/store/ChallengeStore.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/hitl/service/ChallengeServer.kt"
+          ],
+          "traceReplay": {
+            "ChallengeLifecycle": {
+              "recordedImplDigest": "sha256:c80d94f19bd9d11a95d496e424d6314db50c15e74ad06fc0fe9d7fcfb77b4384",
+              "recordings": ["traces/binding-supersession.jsonl", "traces/independent-resolution.jsonl", "traces/timer-expiry.jsonl"],
+              "variables": ["phase", "revision", "settlements", "settledBy"],
+              "actions": {
+                "Notify": [],
+                "Claim": ["actor", "expectedRevision", "now"],
+                "Resolve": ["actor", "expectedRevision", "now"],
+                "Decline": ["actor", "expectedRevision", "now"],
+                "Cancel": ["actor", "expectedRevision", "now"],
+                "Expire": ["expectedRevision", "now"],
+                "Supersede": ["expectedRevision", "binding"]
+              }
+            }
+          },
+          "rationale": "rule:consumer workflow approvals and reviews require revision-fenced settlement, human audience authorization, terminal expiry and binding supersession."
+        },
+        "reaktor-gate": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "active",
+          "bondStatus": "bonded",
+          "ciBudgetSeconds": 5,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/tooling/EffectSafety.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/tooling/SafetyCoverage.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/tooling/mcp/door/ApprovalLifecycle.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/tooling/mcp/door/DoorApproval.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/tooling/mcp/door/OperationSeatPolicy.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/tooling/operation/Operation.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/tooling/operation/WorkerEffect.kt",
+            "src/jvmTest/kotlin/dev/shibasis/reaktor/tooling/formal/ApprovalUseBondTest.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/tooling/gate/GateSpec.kt"
+          ],
+          "rationale": "Effect safety, receipt admission and single-use operator authorization.",
+          "sharedSpecs": true,
+          "specs": ["ApprovalUse.tla", "ApprovalUse.lean"],
+          "bondEvidence": [
+            "ApprovalUseBondTest compares observed JVM projections with TLC and Lean."
+          ],
+          "traceReplay": {
+            "ApprovalUse": {
+              "recordedImplDigest": "sha256:6cb37ca9327326273ed082f535511ac60a571fd71ef2af6868eff99490230f20",
+              "recordings": ["traces/reaktor-gate.jsonl"],
+              "modelTuple": "vars",
+              "variables": ["value"],
+              "actions": {
+                "Approve": [],
+                "Use": []
+              }
+            }
+          },
+          "goldenVectors": {
+            "ApprovalUse": {
+              "recordedImplDigest": "sha256:6cb37ca9327326273ed082f535511ac60a571fd71ef2af6868eff99490230f20",
+              "recording": "vectors/reaktor-gate.json"
+            }
+          }
+        }
+      }
+    },
+    "plane-identity": {
+      "posture": "Tier A security kernels (auth-core, security) + Tier C provider/device wrappers",
+      "modules": {
+        "reaktor-auth-core": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 2,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/auth/fga/Engine.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/auth/fga/Decision.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/auth/fga/Validation.kt"
+          ],
+          "rationale": "FGA tuple evaluation soundness, cycle termination, permission monotonicity, revocation, and label/declassifier lattice."
+        },
+        "reaktor-security": {
+          "tier": "A",
+          "languages": ["tla+", "lean4"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 3,
+          "implAnchors": [
+            "src/commonMain/cpp/MlsEngine.cpp",
+            "src/commonMain/cpp/include/rsec/rsec.h",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/security/AttachmentCipher.kt"
+          ],
+          "rationale": "MLS epoch progression, welcome/commit concurrency races, durable snapshot rollback protection, and C ABI envelope bounds."
+        },
+        "reaktor-auth-contract": {
+          "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a",
+          "rationale": "Authorization wire contracts and role adapters; policy invariants belong in reaktor-auth-core."
+        },
+        "reaktor-auth": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "External OAuth/OIDC provider sign-in adapters; core authorization semantics live in reaktor-auth-core."
+        },
+        "reaktor-secrets": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Secret store provider adapters (Keychain, Keystore, env)."
+        },
+        "reaktor-unlock": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Device biometric/passcode platform wrapper."
+        }
+      }
+    },
+    "plane-data": {
+      "posture": "Tier B persistence/journal consistency in reaktor-db; Tier C provider contracts",
+      "modules": {
+        "reaktor-db": {
+          "tier": "B",
+          "languages": ["tla+", "lean4"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 2,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/db/ObjectDatabase.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/db/core/ObjectJournalSchema.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/db/core/Migrations.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/db/graph/GraphDbPolicy.kt"
+          ],
+          "rationale": "TLA+ for crash-consistent journal replay, conditional writes, and cache invalidation; narrow Lean for tenant query policy / delta merge."
+        },
+        "reaktor-databases": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Database provider interfaces and thin client contracts."
+        }
+      }
+    },
+    "plane-machines": {
+      "posture": "Tier B distributed admission protocol in reaktor-cluster; Tier C device wrappers",
+      "modules": {
+        "reaktor-cluster": {
+          "tier": "B",
+          "languages": ["tla+"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 2,
+          "implAnchors": [
+            "src/jvmMain/kotlin/dev/shibasis/reaktor/cluster/Admission.kt",
+            "src/jvmMain/kotlin/dev/shibasis/reaktor/cluster/WorktreeRegistration.kt",
+            "src/jvmMain/kotlin/dev/shibasis/reaktor/cluster/maintenance/Storage.kt"
+          ],
+          "rationale": "Build/workload admission, capacity slot leases, worktree registration locks, and host failure recovery."
+        },
+        "reaktor-devices": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Device inspection and test control wrappers over adb/simctl/browser drivers."
+        },
+        "reaktor-idb": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Process wrapper for Apple idb companion daemon."
+        }
+      }
+    },
+    "plane-build": {
+      "posture": "Tier B source-patch safety in reaktor-code; Tier C export; deprecated compiler",
+      "modules": {
+        "reaktor-code": {
+          "tier": "B",
+          "languages": ["lean4"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 2,
+          "implAnchors": [
+            "src/jvmMain/kotlin/dev/shibasis/reaktor/code/CodeWorkspace.kt",
+            "src/jvmMain/kotlin/dev/shibasis/reaktor/code/CodeSemanticIndex.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/tooling/source/SourceHandoff.kt"
+          ],
+          "rationale": "Scoped UTF-16 range splicing non-overlap, non-interference across independent declarations, and path-confinement soundness."
+        }
+      }
+    },
+    "plane-agentic": {
+      "posture": "Tier B coordination/budget FSM in reaktor-conductor only (never LLM reasoning); Tier C MCP adapter",
+      "modules": {
+        "reaktor-conductor": {
+          "tier": "B",
+          "languages": ["tla+"],
+          "status": "planned",
+          "bondStatus": "planned",
+          "ciBudgetSeconds": 2,
+          "implAnchors": [
+            "src/commonMain/kotlin/dev/shibasis/reaktor/conductor/Protocol.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/conductor/Entitlement.kt",
+            "src/commonMain/kotlin/dev/shibasis/reaktor/conductor/ProtocolCheckpoint.kt"
+          ],
+          "rationale": "Deterministic turn/checkpoint state machine, requestId idempotency, execution slot limits, and entitlement/budget enforcement (never LLM outputs)."
+        },
+        "reaktor-mcp": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "JSON-RPC/MCP transport adapter delegating gating to reaktor-gate and reaktor-conductor."
+        },
+        "reaktor-exemplar": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Living executable reference module and coding guidebook showcasing idiomatic Reaktor usage across planes."
+        }
+      }
+    },
+    "plane-cloud": {
+      "posture": "Tier C excluded — cloud/Worker adapters delegate effect & workflow safety to reaktor-gate and reaktor-work",
+      "modules": {
+        "reaktor-cloud": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Cloud provider inventory and clients; reconcile-loop invariants belong in plane-work."
+        },
+        "reaktor-cloudflare": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Cloudflare Workers JS/D1/Workflow runtime bindings."
+        }
+      }
+    },
+    "plane-observability": {
+      "posture": "Tier C excluded — telemetry, analytics, devtools, and benchmark harnesses",
+      "modules": {
+        "reaktor-analytics": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Analytics event queueing and sink adapters."
+        },
+        "reaktor-devtools": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Live inspection transport and debugging helpers."
+        },
+        "reaktor-performance": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Benchmark and budget reporting harnesses."
+        },
+        "reaktor-telemetry": {
+          "tier": "C",
+          "languages": [],
+          "status": "excluded",
+          "bondStatus": "n/a",
+          "rationale": "Tracing/crash reporting sinks and span exporters."
+        }
+      }
+    },
+    "plane-platform": {
+      "posture": "Tier C excluded — thin device/OS/browser SDK wrappers",
+      "modules": {
+        "reaktor-devtools-compose": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Compose UI bindings, screen capture, and platform semantics inspectors for reaktor-devtools." },
+        "reaktor-google": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Google API / Pub/Sub adapter." },
+        "reaktor-health": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "HealthKit / Health Connect wrapper." },
+        "reaktor-location": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Platform location and map wrapper." },
+        "reaktor-media": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Camera/gallery/file picker wrapper." },
+        "reaktor-notification": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Platform notification adapter." },
+        "reaktor-notification-fcm": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "FCM push token and message adapter." },
+        "reaktor-notification-listener": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Android NotificationListenerService adapter." },
+        "reaktor-notification-sealed": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Sealed notification preview adapter; crypto semantics live in reaktor-security." },
+        "reaktor-notification-service": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "iOS Notification Service Extension adapter." },
+        "reaktor-pdf-box": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Android PDFBox extraction adapter; no independent verification kernel." },
+        "reaktor-widget": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Native widget presentation and platform adapters; verified by UI and integration checks." },
+        "reaktor-pdf": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "PDF text extraction wrapper." },
+        "reaktor-playback": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Audio playback platform wrapper." },
+        "reaktor-sensors": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Step/sensor permission and reader wrapper." },
+        "reaktor-web": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "WebView hosting and navigation bridge." }
+      }
+    },
+    "plane-surface": {
+      "posture": "Tier C excluded — UI component contracts, tokens, and Compose rendering (use design parity & interaction tests)",
+      "modules": {
+        "reaktor-surface": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "UI component/accessibility contracts; verify with parity and interaction tests." },
+        "reaktor-surface-compose": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Compose UI bindings for Surface contracts." },
+        "reaktor-tactile": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Placeholder haptic feedback module." },
+        "reaktor-ui": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Visual kit and design tokens; verified by design-file parity checks." }
+      }
+    },
+    "plane-views": {
+      "posture": "Tier C excluded — interactive canvases, graph editors, boards, and code editors",
+      "modules": {
+        "compose-flow": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Generic Compose pan/zoom/gesture canvas." },
+        "reaktor-blueprint": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Graph layout and visual inspection editor." },
+        "reaktor-code-editor": { "tier": "C", "languages": [], "status": "excluded", "bondStatus": "n/a", "rationale": "Compose text editor UI component." }
+      }
+    }
+  }
+}

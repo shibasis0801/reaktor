@@ -1,0 +1,13 @@
+{
+  "extends": "@reaktor/dependeasy/tsconfig/base.json",
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "declaration": true,
+    "outDir": "dist"
+  },
+  "include": [
+    "index.ts"
+  ]
+}

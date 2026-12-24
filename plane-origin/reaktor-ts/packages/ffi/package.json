@@ -1,0 +1,16 @@
+{
+  "name": "@reaktor/ffi",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "browser": "./src/browser.ts",
+      "worker": "./src/browser.ts",
+      "node": "./src/node.ts",
+      "default": "./src/index.ts"
+    },
+    "./browser": "./src/browser.ts",
+    "./node": "./src/node.ts",
+    "./core": "./src/index.ts"
+  }
+}

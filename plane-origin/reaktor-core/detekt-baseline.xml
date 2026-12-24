@@ -1,0 +1,334 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>AnnotationOnSeparateLine:Activity.kt:@file:JvmName("ActivityUtils")</ID>
+    <ID>AnnotationOnSeparateLine:ConcurrentHashMap.kt:@file:OptIn(ExperimentalAtomicApi::class)</ID>
+    <ID>AnnotationOnSeparateLine:R2Bucket.kt:@file:Suppress("EXTERNAL_CLASS_CONSTRUCTOR_PROPERTY_PARAMETER")</ID>
+    <ID>BinaryExpressionWrapping:Adapter.kt:Adapter$ref.get()?.function() ?: Result.failure(NULL_CONTROLLER)</ID>
+    <ID>BinaryExpressionWrapping:DateFormats.ios.kt:DarwinDateFormats$daysFromToday * 86_400.0</ID>
+    <ID>BinaryExpressionWrapping:DateFormats.ios.kt:DarwinDateFormats$now.timeIntervalSinceReferenceDate + daysFromToday * 86_400.0</ID>
+    <ID>BinaryExpressionWrapping:TapSheet.kt:TapSheetPalette.Companion$"box-sizing:border-box;outline:none;width:calc(100% - 24px);max-width:420px;margin:0 12px 12px;" + "padding:22px 20px calc(18px + env(safe-area-inset-bottom));border-radius:22px;" + "background:$surface;color:$ink;box-shadow:0 18px 48px rgba(0,0,0,.28);"</ID>
+    <ID>BlankLineBetweenWhenConditions:ConcurrentHashMap.kt:ConcurrentHashMap$when (slot) { is Entry -&gt; { if (!bucket.compareAndSet(slot, Tomb(key, hash))) continue t.size.decrement(hash) return slot.value as V } is Tomb -&gt; return null is Frozen, is Moved -&gt; break }</ID>
+    <ID>BlankLineBetweenWhenConditions:ConcurrentHashMap.kt:ConcurrentHashMap$when (slot) { is Entry -&gt; { if (onlyIfAbsent) return slot.value as V if (!bucket.compareAndSet(slot, entry)) continue return slot.value as V } is Tomb -&gt; { if (!bucket.compareAndSet(slot, entry)) continue t.size.increment(hash) return null } is Frozen, is Moved -&gt; break }</ID>
+    <ID>BlankLineBetweenWhenConditions:ConcurrentHashMap.kt:ConcurrentHashMap$when (val slot = bucket.load()) { null -&gt; if (bucket.compareAndSet(null, REDIRECT)) return REDIRECT, is Moved -&gt; return is Tomb -&gt; if (bucket.compareAndSet(slot, Moved(slot.key, slot.hash))) return is Entry -&gt; bucket.compareAndSet(slot, Frozen(slot)) is Frozen -&gt; { transfer(next, slot.entry) bucket.compareAndSet(slot, Moved(slot.key, slot.hash)) return } }</ID>
+    <ID>BlankLineBetweenWhenConditions:DarwinPermissionAdapter.kt:&lt;no name provided&gt;$when (status) { kCLAuthorizationStatusAuthorizedAlways, kCLAuthorizationStatusAuthorizedWhenInUse -&gt; continuation.resume(PermissionResult.Granted) kCLAuthorizationStatusDenied, kCLAuthorizationStatusRestricted -&gt; continuation.resume(PermissionResult.Denied.Forever) else -&gt; {} // still waiting }</ID>
+    <ID>BlankLineBetweenWhenConditions:DarwinPermissionAdapter.kt:when (current) { kCLAuthorizationStatusAuthorizedAlways, kCLAuthorizationStatusAuthorizedWhenInUse -&gt; { continuation.resume(PermissionResult.Granted); return@suspendCancellableCoroutine } kCLAuthorizationStatusDenied, kCLAuthorizationStatusRestricted -&gt; { continuation.resume(PermissionResult.Denied.Forever); return@suspendCancellableCoroutine } else -&gt; {} // request it }</ID>
+    <ID>BlankLineBetweenWhenConditions:Feature.kt:Feature$when { capturingSlot -&gt; { check(capturedSlotId &lt; 0) { "Slot setter touched more than one Feature slot." } capturedSlotId = id } dependency == null -&gt; moduleMap.remove(id) else -&gt; moduleMap[id] = dependency as Any }</ID>
+    <ID>BlankLineBetweenWhenConditions:NumberFormats.ios.kt:DarwinNumberFormats$when (display) { CurrencyDisplay.Symbol -&gt; { numberStyle = NSNumberFormatterCurrencyStyle currencyCode = value.currency } CurrencyDisplay.None -&gt; { numberStyle = NSNumberFormatterDecimalStyle usesGroupingSeparator = true } }</ID>
+    <ID>BlankLineBetweenWhenConditions:ParseMoney.kt:when { digit != null &amp;&amp; char.isDigit() -&gt; number.append('0' + digit) char == '-' || char == '−' || char == '(' -&gt; negative = true char in SEPARATORS || char == formats.decimalSeparator || char == formats.groupingSeparator -&gt; { val previous = chars.getOrNull(index - 1) val next = chars.getOrNull(index + 1) val nextIsDigit = next != null &amp;&amp; next.isDigit() val previousIsDigit = previous != null &amp;&amp; previous.isDigit() when { nextIsDigit &amp;&amp; previousIsDigit -&gt; number.append(char) // A fraction with nothing before it: ".5". Not after a letter, which makes it // part of a mark ("Rs.5"). nextIsDigit &amp;&amp; number.isEmpty() &amp;&amp; (previous == null || !previous.isLetter()) &amp;&amp; char.isDecimalCandidate(formats) -&gt; number.append(char) } } }</ID>
+    <ID>BlankLineBetweenWhenConditions:ParseMoney.kt:when { nextIsDigit &amp;&amp; previousIsDigit -&gt; number.append(char) // A fraction with nothing before it: ".5". Not after a letter, which makes it // part of a mark ("Rs.5"). nextIsDigit &amp;&amp; number.isEmpty() &amp;&amp; (previous == null || !previous.isLetter()) &amp;&amp; char.isDecimalCandidate(formats) -&gt; number.append(char) }</ID>
+    <ID>BlankLineBetweenWhenConditions:WebPermissionAdapter.kt:WebPermissionAdapter$when (state) { "granted" -&gt; NotificationPermissionStatus( platform = PermissionPlatform.Js, state = NotificationPermissionState.Granted, canRequest = false, appNotificationsEnabled = true, ) "denied" -&gt; NotificationPermissionStatus( platform = PermissionPlatform.Js, state = NotificationPermissionState.Denied, canRequest = false, appNotificationsEnabled = false, ) "default" -&gt; NotificationPermissionStatus( platform = PermissionPlatform.Js, state = NotificationPermissionState.NotDetermined, canRequest = true, appNotificationsEnabled = false, ) else -&gt; unavailableNotificationStatus("Unsupported browser notification state") }</ID>
+    <ID>CommentSpacing:externals.kt://@file:JsModule("reaktor-core")</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2Bucket$/* ReadableStream | ArrayBuffer | ArrayBufferView | String | Blob | null */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2Bucket$/* String or Array&lt;String&gt; */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2Bucket$/* expecting onlyIf: R2Conditional | Headers */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2GetOptions$/* R2Conditional or Headers */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2GetOptions$/* R2Range or Headers */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2MultipartOptions$/* R2HTTPMetadata or Headers */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2MultipartOptions$/* Record&lt;String, String&gt; */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2Object$/* Record&lt;String, String&gt; */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2PutOptions$/* ArrayBuffer or String */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2PutOptions$/* R2Conditional or Headers */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2PutOptions$/* R2HTTPMetadata or Headers */</ID>
+    <ID>CommentWrapping:R2Bucket.kt:R2PutOptions$/* Record&lt;String, String&gt; */</ID>
+    <ID>CyclomaticComplexMethod:ConcurrentHashMap.kt:ConcurrentHashMap$@Suppress("UNCHECKED_CAST") fun forEach</ID>
+    <ID>CyclomaticComplexMethod:ConcurrentHashMap.kt:ConcurrentHashMap$@Suppress("UNCHECKED_CAST") fun remove: V?</ID>
+    <ID>CyclomaticComplexMethod:ConcurrentHashMap.kt:ConcurrentHashMap$@Suppress("UNCHECKED_CAST") operator fun get: V?</ID>
+    <ID>CyclomaticComplexMethod:ConcurrentHashMap.kt:ConcurrentHashMap$@Suppress("UNCHECKED_CAST") private fun putInternal: V?</ID>
+    <ID>CyclomaticComplexMethod:DarwinPermissionAdapter.kt:DarwinPermissionAdapter$override suspend fun requestNotificationPermission: NotificationPermissionStatus</ID>
+    <ID>CyclomaticComplexMethod:ParseMoney.kt:fun parseMoney: MoneyParse</ID>
+    <ID>EmptyClassBlock:Capability.kt:Capability${ }</ID>
+    <ID>EmptyDefaultConstructor:DarwinPermissionAdapter.kt:DarwinPermissionAdapter</ID>
+    <ID>EmptyDefaultConstructor:PermissionAdapter.kt:PermissionResult.Denied</ID>
+    <ID>EmptyKotlinFile:BaseController.kt:dev.shibasis.reaktor.core.framework.BaseController.kt</ID>
+    <ID>EmptyKotlinFile:cloudflare.kt:.cloudflare.kt</ID>
+    <ID>EnterpriseNoiseName:BaseActivity.kt:BaseActivity : ComponentActivity</ID>
+    <ID>EnterpriseNoiseName:ConcurrencyCapability.kt:ConcurrencyCapabilityImpl : ConcurrencyCapability</ID>
+    <ID>EnterpriseNoiseName:LocationManager.kt:LocationManager : NSObjectCLLocationManagerDelegateProtocol</ID>
+    <ID>EnumWrapping:JsonResponse.kt:StatusCode</ID>
+    <ID>FinalNewline:Component.kt:dev.shibasis.reaktor.core.framework.Component.kt</ID>
+    <ID>FinalNewline:ControllerEvent.kt:dev.shibasis.reaktor.core.framework.ControllerEvent.kt</ID>
+    <ID>FinalNewline:DarwinActuals.kt:dev.shibasis.reaktor.core.framework.DarwinActuals.kt</ID>
+    <ID>FinalNewline:Dispatch.kt:dev.shibasis.reaktor.core.framework.Dispatch.kt</ID>
+    <ID>FinalNewline:Json.kt:dev.shibasis.reaktor.core.framework.Json.kt</ID>
+    <ID>FinalNewline:LocationManager.kt:dev.shibasis.reaktor.core.util.LocationManager.kt</ID>
+    <ID>FinalNewline:R2Bucket.kt:dev.shibasis.reaktor.core.cloudflare.R2Bucket.kt</ID>
+    <ID>FinalNewline:StorageAdapter.kt:dev.shibasis.reaktor.core.adapters.StorageAdapter.kt</ID>
+    <ID>FinalNewline:WebComponent.kt:dev.shibasis.reaktor.core.framework.WebComponent.kt</ID>
+    <ID>FinalNewline:env.kt:dev.shibasis.reaktor.core.actor.env.kt</ID>
+    <ID>ForbiddenCoroutineApi:Dispatch.kt:GlobalScope</ID>
+    <ID>FunctionExpressionBody:Activity.kt:{ return "FIX_LINT" }</ID>
+    <ID>FunctionExpressionBody:BaseActivity.kt:BaseActivity${ return lifecycleScope.async(context, start) { block() } }</ID>
+    <ID>FunctionExpressionBody:BaseActivity.kt:BaseActivity${ return lifecycleScope.launch(context, start) { block() } }</ID>
+    <ID>FunctionExpressionBody:Dispatch.kt:{ return when(this) { Dispatchers.Main -&gt; Dispatch.MainQueue Dispatchers.Default -&gt; Dispatch.CPUQueue Dispatchers.IO -&gt; Dispatch.IOQueue else -&gt; Dispatch.MainQueue } }</ID>
+    <ID>FunctionExpressionBody:JsonResponse.kt:StatusCode.Companion${ return entries.find { it.code == code } ?: throw IllegalArgumentException("Invalid Status Code") }</ID>
+    <ID>FunctionExpressionBody:NSData.kt:{ return this.bytes?.readBytes(this.length.toInt()) ?: ByteArray(0) }</ID>
+    <ID>FunctionExpressionBody:StorageAdapter.kt:AndroidStorageAdapter${ return 0 }</ID>
+    <ID>FunctionExpressionBody:StorageAdapter.kt:AndroidStorageAdapter${ return invoke { val mediaDir = externalMediaDirs .firstOrNull() ?.let { File(it, directory) } if (mediaDir != null &amp;&amp; !mediaDir.exists()) { mediaDir.mkdirs() } mediaDir ?: filesDir } }</ID>
+    <ID>FunctionExpressionBody:env.kt:{ return getEnvString(key, "").run { -&gt; if (equals("")) defaultValue else toInt() } }</ID>
+    <ID>FunctionLiteral:Bytes.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:DateFormats.ios.kt:DarwinDateFormats$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:DateFormats.js.kt:IntlDateFormats$&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:Result.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionLiteral:env.kt:&lt;anonymous&gt;</ID>
+    <ID>FunctionOnlyReturningConstant:Activity.kt:fun ComponentActivity.getSimpleName : String</ID>
+    <ID>FunctionReturnTypeSpacing:Activity.kt:fun ComponentActivity.getSimpleName : String</ID>
+    <ID>FunctionReturnTypeSpacing:Activity.kt:fun ComponentActivity.getTag : String</ID>
+    <ID>ImportOrdering:AndroidComponent.kt:import androidx.lifecycle.LifecycleEventObserver import androidx.lifecycle.LifecycleOwner import androidx.lifecycle.Lifecycle.Event</ID>
+    <ID>ImportOrdering:ConcurrencyCapability.kt:import co.touchlab.kermit.Logger import dev.shibasis.reaktor.core.framework.reaktorDefaultDispatcher import kotlinx.coroutines.CoroutineExceptionHandler import kotlinx.coroutines.Job import kotlinx.coroutines.CancellationException import kotlinx.coroutines.CoroutineDispatcher import kotlinx.coroutines.CoroutineScope import kotlinx.coroutines.SupervisorJob import kotlinx.coroutines.async import kotlinx.coroutines.cancel import kotlinx.coroutines.launch import kotlinx.coroutines.withContext import kotlin.coroutines.CoroutineContext import kotlin.coroutines.EmptyCoroutineContext</ID>
+    <ID>ImportOrdering:ConcurrentHashMapBenchmark.kt:import java.util.Collections import java.util.concurrent.ConcurrentHashMap as JavaCHM import java.util.concurrent.CountDownLatch import java.util.concurrent.Executors import java.util.concurrent.atomic.AtomicLong import kotlin.system.measureNanoTime import kotlin.test.Test import kotlin.test.assertEquals import kotlin.test.assertTrue</ID>
+    <ID>ImportOrdering:DarwinPermissionAdapter.kt:import co.touchlab.kermit.Logger import kotlinx.coroutines.suspendCancellableCoroutine import kotlinx.coroutines.withTimeoutOrNull import platform.AVFAudio.AVAudioSession import platform.AVFoundation.AVCaptureDevice import platform.AVFoundation.AVMediaTypeVideo import platform.AVFoundation.requestAccessForMediaType import platform.CoreLocation.CLLocationManager import platform.CoreLocation.kCLAuthorizationStatusAuthorizedAlways import platform.CoreLocation.kCLAuthorizationStatusAuthorizedWhenInUse import platform.CoreLocation.kCLAuthorizationStatusDenied import platform.CoreLocation.kCLAuthorizationStatusRestricted import platform.Photos.PHAuthorizationStatusAuthorized import platform.Photos.PHPhotoLibrary import platform.UserNotifications.UNAuthorizationOptionAlert import platform.UserNotifications.UNAuthorizationOptionBadge import platform.UserNotifications.UNAuthorizationOptionCriticalAlert import platform.UserNotifications.UNAuthorizationOptionProvisional import platform.UserNotifications.UNAuthorizationOptionSound import platform.UserNotifications.UNAuthorizationStatusAuthorized import platform.UserNotifications.UNAuthorizationStatusDenied import platform.UserNotifications.UNAuthorizationStatusEphemeral import platform.UserNotifications.UNAuthorizationStatusNotDetermined import platform.UserNotifications.UNAuthorizationStatusProvisional import platform.UserNotifications.UNUserNotificationCenter import kotlin.coroutines.resume import platform.CoreLocation.* import platform.darwin.dispatch_async import platform.darwin.dispatch_get_main_queue import platform.darwin.NSObject</ID>
+    <ID>ImportOrdering:PermissionAdapter.kt:import android.app.Activity import android.app.NotificationManager import android.Manifest import android.annotation.SuppressLint import android.content.Context import android.content.pm.PackageManager import android.os.Build import androidx.activity.ComponentActivity import androidx.activity.result.contract.ActivityResultContracts import androidx.core.app.NotificationManagerCompat import androidx.core.content.ContextCompat import dev.shibasis.reaktor.core.extensions.getResultFromActivity</ID>
+    <ID>ImportOrdering:R2Bucket.kt:import kotlin.js.Date import kotlin.js.Promise import org.khronos.webgl.ArrayBuffer</ID>
+    <ID>Indentation:ConcurrencyCapability.kt:ConcurrencyCapabilityImpl$ </ID>
+    <ID>Indentation:Result.kt: </ID>
+    <ID>Indentation:StorageAdapter.kt:AndroidStorageAdapter$ </ID>
+    <ID>InvalidPackageDeclaration:Entry.kt:package dev.shibasis.reaktor.core.build</ID>
+    <ID>LongMethod:ConcurrentHashMapOperationsTest.kt:ConcurrentHashMapOperationsTest$@Test fun concurrentIterationAndMutationsStaySafeAcrossResizes</ID>
+    <ID>LongMethod:WebPermissionAdapterTest.kt:WebPermissionAdapterTest$@Test fun cameraAndMicrophoneStopProbeTracksAndMapDenialsCleanly</ID>
+    <ID>LoopWithTooManyJumpStatements:ConcurrentHashMap.kt:ConcurrentHashMap$while</ID>
+    <ID>LoopWithTooManyJumpStatements:MemoryPressure.kt:MemoryPressureBus$while</ID>
+    <ID>MatchingDeclarationName:AndroidComponent.kt:ControllerEventObserver : LifecycleEventObserver</ID>
+    <ID>MatchingDeclarationName:DarwinComponent.kt:ControllerEventObserver</ID>
+    <ID>MatchingDeclarationName:ParseMoney.kt:MoneyParse</ID>
+    <ID>MatchingDeclarationName:PermissionAdapter.kt:AndroidPermissionAdapter : PermissionAdapter</ID>
+    <ID>MatchingDeclarationName:ServerComponent.kt:ControllerEventObserver</ID>
+    <ID>MatchingDeclarationName:StorageAdapter.kt:AndroidStorageAdapter : StorageAdapter</ID>
+    <ID>MatchingDeclarationName:WebComponent.kt:ControllerEventObserver</ID>
+    <ID>MaxLineLength:Adapter.kt:Adapter$fun&lt;Data&gt; invokeResult: Result&lt;Data&gt;</ID>
+    <ID>MaxLineLength:Adapter.kt:Adapter$suspend fun&lt;Data&gt; suspendedResult: Result&lt;Data&gt;</ID>
+    <ID>MaxLineLength:Bytes.kt:fun ByteArray.toUint8Array: Uint8Array</ID>
+    <ID>MaxLineLength:ConcurrentHashMapBenchmark.kt:ConcurrentHashMapBenchmark$results.add("Java CHM: ${formatBytes(javaBytes)} (${if (n &gt; 0) javaBytes / n else 0} bytes/entry)")</ID>
+    <ID>MaxLineLength:ConcurrentHashMapBenchmark.kt:ConcurrentHashMapBenchmark$results.add("Plain HashMap: ${formatBytes(plainBytes)} (${if (n &gt; 0) plainBytes / n else 0} bytes/entry)")</ID>
+    <ID>MaxLineLength:ConcurrentHashMapBenchmark.kt:ConcurrentHashMapBenchmark$results.add("Reaktor CHM: ${formatBytes(reaktorBytes)} (${if (n &gt; 0) reaktorBytes / n else 0} bytes/entry)")</ID>
+    <ID>MaxLineLength:DarwinPermissionAdapter.kt:DarwinPermissionAdapter$Permission.LOCATION -&gt; "Verify NSLocationWhenInUseUsageDescription, NSLocationAlwaysAndWhenInUseUsageDescription in Info.plist and Background Location Mode Entitlement in Xcode target."</ID>
+    <ID>MaxLineLength:DateFormats.ios.kt:DarwinDateFormats$val day = NSDate().let { now -&gt; NSDate(timeIntervalSinceReferenceDate = now.timeIntervalSinceReferenceDate + daysFromToday * 86_400.0) }</ID>
+    <ID>MaxLineLength:DateFormats.js.kt:IntlDateFormats$override fun monthYear</ID>
+    <ID>MaxLineLength:NumberFormatsTest.kt:NumberFormatsTest$assertEquals(MoneyParse.Parsed(money), parseMoney(text, currency, formats), "$locale $currency $display $fractions: \"$text\"")</ID>
+    <ID>MaxLineLength:NumberFormatsTest.kt:NumberFormatsTest$val locales = listOf("en-IN", "hi-IN", "bn-IN", "en-US", "en-GB", "de-DE", "fr-FR", "de-CH", "ar-EG", "ar-SA", "ja-JP")</ID>
+    <ID>MaxLineLength:PermissionAdapter.kt:AndroidPermissionAdapter$Permission.LOCATION -&gt; result.addAll(listOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION))</ID>
+    <ID>MaxLineLength:PermissionAdapter.kt:AndroidPermissionAdapter$val result = componentActivity.getResultFromActivity(ActivityResultContracts.RequestMultiplePermissions(), actual)</ID>
+    <ID>MaxLineLength:PermissionAdapter.kt:NotificationPermissionClient$suspend</ID>
+    <ID>MaxLineLength:Platform.kt:Platform.Darwin$// todo shibasis, todo claude/codex if you are an AI, this is important to rename along with darwin everywhere so that iOS/macOS, etc are supported well.</ID>
+    <ID>MaxLineLength:Result.kt:fun&lt;T1, T2, T3, T4&gt; succeed</ID>
+    <ID>MaxLineLength:TapSheet.kt:TapSheetPalette.Companion$"font:500 15px/1.2 system-ui,-apple-system,sans-serif;background:transparent;color:$quiet;cursor:pointer;"</ID>
+    <ID>MaxLineLength:TapSheet.kt:TapSheetPalette.Companion$"font:600 16px/1.2 system-ui,-apple-system,sans-serif;background:$primaryFill;color:$primaryInk;cursor:pointer;"</ID>
+    <ID>MaxLineLength:TapSheet.kt:TapSheetPalette.Companion$card</ID>
+    <ID>MaxLineLength:TruthClassTest.kt:TruthClassTest$assertEquals(TruthClass.Stale, TruthClass.weakest(listOf(TruthClass.Source, TruthClass.Stale, TruthClass.Inferred)))</ID>
+    <ID>MaxLineLength:WebPermissionAdapter.kt:WebPermissionAdapter$"NotFoundError", "DevicesNotFoundError" -&gt; PermissionResult.Denied.Unknown(Error("Requested media device was not found"))</ID>
+    <ID>MaximumLineLength:Adapter.kt:Adapter$)</ID>
+    <ID>MaximumLineLength:Bytes.kt:}</ID>
+    <ID>MaximumLineLength:ConcurrentHashMapBenchmark.kt:ConcurrentHashMapBenchmark$)</ID>
+    <ID>MaximumLineLength:DarwinPermissionAdapter.kt:DarwinPermissionAdapter$"</ID>
+    <ID>MaximumLineLength:DateFormats.ios.kt:DarwinDateFormats$}</ID>
+    <ID>MaximumLineLength:DateFormats.js.kt:IntlDateFormats$}</ID>
+    <ID>MaximumLineLength:NumberFormatsTest.kt:NumberFormatsTest$)</ID>
+    <ID>MaximumLineLength:PermissionAdapter.kt:AndroidPermissionAdapter$)</ID>
+    <ID>MaximumLineLength:PermissionAdapter.kt:NotificationPermissionClient$=</ID>
+    <ID>MaximumLineLength:Result.kt:)</ID>
+    <ID>MaximumLineLength:TapSheet.kt:TapSheetPalette.Companion$+</ID>
+    <ID>MaximumLineLength:TruthClassTest.kt:TruthClassTest$)</ID>
+    <ID>MaximumLineLength:WebPermissionAdapter.kt:WebPermissionAdapter$)</ID>
+    <ID>ModifierOrder:R2Bucket.kt:R2Bucket$external abstract</ID>
+    <ID>ModifierOrder:R2Bucket.kt:R2MultipartUpload$external abstract</ID>
+    <ID>ModifierOrder:R2Bucket.kt:R2Object$external abstract</ID>
+    <ID>ModifierOrder:R2Bucket.kt:R2ObjectBody$external abstract</ID>
+    <ID>ModifierOrdering:R2Bucket.kt:R2Bucket$external abstract</ID>
+    <ID>ModifierOrdering:R2Bucket.kt:R2MultipartUpload$external abstract</ID>
+    <ID>ModifierOrdering:R2Bucket.kt:R2Object$external abstract</ID>
+    <ID>ModifierOrdering:R2Bucket.kt:R2ObjectBody$external abstract</ID>
+    <ID>MultiLineIfElse:Activity.kt:addFlags(FLAG_ACTIVITY_NO_ANIMATION)</ID>
+    <ID>MultiLineIfElse:DarwinPermissionAdapter.kt:DarwinPermissionAdapter$Logger.e { "Please register handler for $permission" }</ID>
+    <ID>MultiLineIfElse:DarwinPermissionAdapter.kt:manager.requestAlwaysAuthorization()</ID>
+    <ID>MultiLineIfElse:DarwinPermissionAdapter.kt:manager.requestWhenInUseAuthorization()</ID>
+    <ID>MultiLineIfElse:Feature.kt:Feature$moduleMap.remove(id)</ID>
+    <ID>MultiLineIfElse:Feature.kt:Feature$moduleMap[id] = materialized</ID>
+    <ID>MultiStatementLine:DarwinPermissionAdapter.kt:;</ID>
+    <ID>MultiStatementLine:DateFormats.js.kt:IntlDateFormats$;</ID>
+    <ID>MultilineLoop:NumberFormatsTest.kt:NumberFormatsTest$for (fractions in Fractions.entries) { val text = formats.money(money, display, fractions) assertEquals(MoneyParse.Parsed(money), parseMoney(text, currency, formats), "$locale $currency $display $fractions: \"$text\"") }</ID>
+    <ID>MultilineLoop:NumberFormatsTest.kt:NumberFormatsTest$for (minor in amounts) { val money = Money(minor, currency) for (display in CurrencyDisplay.entries) for (fractions in Fractions.entries) { val text = formats.money(money, display, fractions) assertEquals(MoneyParse.Parsed(money), parseMoney(text, currency, formats), "$locale $currency $display $fractions: \"$text\"") } }</ID>
+    <ID>MultilineLoop:TruthClassTest.kt:TruthClassTest$for (b in entries) for (c in entries) { val inputs = listOf(a, b, c) val joined = TruthClass.weakest(inputs) assertEquals(inputs.all { it.provesHealth }, joined.provesHealth, "$inputs joined to $joined") assertTrue(joined in inputs, "$inputs joined to $joined") }</ID>
+    <ID>MultilineLoop:TruthClassTest.kt:TruthClassTest$for (c in entries) { val inputs = listOf(a, b, c) val joined = TruthClass.weakest(inputs) assertEquals(inputs.all { it.provesHealth }, joined.provesHealth, "$inputs joined to $joined") assertTrue(joined in inputs, "$inputs joined to $joined") }</ID>
+    <ID>NestedBlockDepth:ConcurrentHashMap.kt:ConcurrentHashMap$@Suppress("UNCHECKED_CAST") fun remove: V?</ID>
+    <ID>NestedBlockDepth:ConcurrentHashMap.kt:ConcurrentHashMap$@Suppress("UNCHECKED_CAST") operator fun get: V?</ID>
+    <ID>NestedBlockDepth:ConcurrentHashMap.kt:ConcurrentHashMap$@Suppress("UNCHECKED_CAST") private fun putInternal: V?</ID>
+    <ID>NestedBlockDepth:NumberFormatsTest.kt:NumberFormatsTest$@Test fun everythingPrintedReadsBack</ID>
+    <ID>NewLineAtEndOfFile:Component.kt:dev.shibasis.reaktor.core.framework.Component.kt</ID>
+    <ID>NewLineAtEndOfFile:ControllerEvent.kt:dev.shibasis.reaktor.core.framework.ControllerEvent.kt</ID>
+    <ID>NewLineAtEndOfFile:DarwinActuals.kt:dev.shibasis.reaktor.core.framework.DarwinActuals.kt</ID>
+    <ID>NewLineAtEndOfFile:Dispatch.kt:dev.shibasis.reaktor.core.framework.Dispatch.kt</ID>
+    <ID>NewLineAtEndOfFile:Json.kt:dev.shibasis.reaktor.core.framework.Json.kt</ID>
+    <ID>NewLineAtEndOfFile:LocationManager.kt:dev.shibasis.reaktor.core.util.LocationManager.kt</ID>
+    <ID>NewLineAtEndOfFile:R2Bucket.kt:dev.shibasis.reaktor.core.cloudflare.R2Bucket.kt</ID>
+    <ID>NewLineAtEndOfFile:StorageAdapter.kt:dev.shibasis.reaktor.core.adapters.StorageAdapter.kt</ID>
+    <ID>NewLineAtEndOfFile:WebComponent.kt:dev.shibasis.reaktor.core.framework.WebComponent.kt</ID>
+    <ID>NewLineAtEndOfFile:env.kt:dev.shibasis.reaktor.core.actor.env.kt</ID>
+    <ID>NoBlankLineBeforeRbrace:Capability.kt:Capability$ </ID>
+    <ID>NoBlankLineBeforeRbrace:JsonResponse.kt:StatusCode$ </ID>
+    <ID>NoConsecutiveBlankLines:Activity.kt: </ID>
+    <ID>NoConsecutiveBlankLines:BaseActivity.kt:BaseActivity$ </ID>
+    <ID>NoConsecutiveBlankLines:BaseController.kt: </ID>
+    <ID>NoConsecutiveBlankLines:Capability.kt: </ID>
+    <ID>NoConsecutiveBlankLines:Component.kt: </ID>
+    <ID>NoConsecutiveBlankLines:ConcurrencyCapability.kt: </ID>
+    <ID>NoConsecutiveBlankLines:ConcurrentHashMap.kt: </ID>
+    <ID>NoConsecutiveBlankLines:DarwinActuals.kt: </ID>
+    <ID>NoConsecutiveBlankLines:DarwinPermissionAdapter.kt: </ID>
+    <ID>NoConsecutiveBlankLines:Dispatch.kt: </ID>
+    <ID>NoConsecutiveBlankLines:Expectations.kt: </ID>
+    <ID>NoConsecutiveBlankLines:JsonResponse.kt: </ID>
+    <ID>NoConsecutiveBlankLines:LocationManager.kt:LocationManager$ </ID>
+    <ID>NoConsecutiveBlankLines:Log.kt: </ID>
+    <ID>NoConsecutiveBlankLines:NSData.kt: </ID>
+    <ID>NoConsecutiveBlankLines:PermissionAdapter.kt: </ID>
+    <ID>NoConsecutiveBlankLines:Platform.kt: </ID>
+    <ID>NoConsecutiveBlankLines:Result.kt: </ID>
+    <ID>NoConsecutiveBlankLines:ServerComponent.kt: </ID>
+    <ID>NoConsecutiveBlankLines:WebComponent.kt: </ID>
+    <ID>NoConsecutiveBlankLines:env.kt: </ID>
+    <ID>NoConsecutiveBlankLines:externals.kt: </ID>
+    <ID>NoConsecutiveBlankLines:time.kt: </ID>
+    <ID>NoEmptyClassBody:Capability.kt:Capability${ }</ID>
+    <ID>NoEmptyFile:BaseController.kt:dev.shibasis.reaktor.core.framework.BaseController.kt</ID>
+    <ID>NoEmptyFile:cloudflare.kt:.cloudflare.kt</ID>
+    <ID>NoEmptyFirstLineInMethodBlock:Log.kt: </ID>
+    <ID>NoMultipleSpaces:DarwinPermissionAdapter.kt: </ID>
+    <ID>NoMultipleSpaces:DarwinPermissionAdapter.kt:&lt;no name provided&gt;$ </ID>
+    <ID>NoMultipleSpaces:PermissionAdapter.kt:AndroidPermissionAdapter$ </ID>
+    <ID>NoSemicolons:env.kt:;</ID>
+    <ID>NoUnusedImports:Adapter.kt:dev.shibasis.reaktor.core.framework.Adapter.kt</ID>
+    <ID>NoUnusedImports:Dispatch.kt:dev.shibasis.reaktor.core.framework.Dispatch.kt</ID>
+    <ID>NoUnusedImports:Json.kt:dev.shibasis.reaktor.core.framework.Json.kt</ID>
+    <ID>NoWildcardImports:ConcurrentHashMap.kt:import kotlin.concurrent.atomics.*</ID>
+    <ID>NoWildcardImports:DarwinPermissionAdapter.kt:import platform.CoreLocation.*</ID>
+    <ID>ParameterListSpacing:Activity.kt:(intent : Intent)</ID>
+    <ID>ParameterListSpacing:Activity.kt:(message : String)</ID>
+    <ID>ParameterListSpacing:Log.kt:(error : Throwable)</ID>
+    <ID>ParameterListSpacing:Log.kt:(tag : String = "GlobalLog", exception : Throwable)</ID>
+    <ID>PropertyName:DarwinPermissionAdapter.kt:private const val NotificationAuthorizationRequestTimeoutMillis = 10_000L</ID>
+    <ID>PropertyName:MemoryPressure.kt:var Feature.MemoryPressure by CreateSlot&lt;MemoryPressureBus&gt;()</ID>
+    <ID>PropertyName:PermissionAdapter.kt:var Feature.Permission by CreateSlot&lt;PermissionAdapter&lt;*&gt;&gt;()</ID>
+    <ID>PropertyName:StorageAdapter.kt:AndroidStorageAdapter$private val FORMAT = "yyyy-MM-dd-HH-mm-ss-SSS"</ID>
+    <ID>PropertyWrapping:NumberFormatsTest.kt:NumberFormatsTest$val locales = listOf("en-IN", "hi-IN", "bn-IN", "en-US", "en-GB", "de-DE", "fr-FR", "de-CH", "ar-EG", "ar-SA", "ja-JP")</ID>
+    <ID>RawStringStateField:ServerActuals.kt:JsResult$val status: String</ID>
+    <ID>SpacingAroundColon:Activity.kt::</ID>
+    <ID>SpacingAroundColon:Activity.kt:ActivityResultError$:</ID>
+    <ID>SpacingAroundColon:Adapter.kt:Adapter$:</ID>
+    <ID>SpacingAroundColon:AndroidComponent.kt:ControllerEventObserver$:</ID>
+    <ID>SpacingAroundColon:BaseActivity.kt:BaseActivity$:</ID>
+    <ID>SpacingAroundColon:Capability.kt::</ID>
+    <ID>SpacingAroundColon:Capability.kt:Capability$:</ID>
+    <ID>SpacingAroundColon:Component.kt:Component$:</ID>
+    <ID>SpacingAroundColon:ConcurrencyCapability.kt:ConcurrencyCapability$:</ID>
+    <ID>SpacingAroundColon:ConcurrencyCapability.kt:ConcurrencyCapabilityImpl$:</ID>
+    <ID>SpacingAroundColon:ControllerEvent.kt:ControllerEvent.BackPressed$:</ID>
+    <ID>SpacingAroundColon:ControllerEvent.kt:ControllerEvent.Destroy$:</ID>
+    <ID>SpacingAroundColon:ControllerEvent.kt:ControllerEvent.KeyUp$:</ID>
+    <ID>SpacingAroundColon:DarwinPermissionAdapter.kt:DarwinPermissionAdapter$:</ID>
+    <ID>SpacingAroundColon:Dispatch.kt:DispatchGroup$:</ID>
+    <ID>SpacingAroundColon:Feature.kt:CreateSlot$:</ID>
+    <ID>SpacingAroundColon:Feature.kt:DependencyModule$:</ID>
+    <ID>SpacingAroundColon:Feature.kt:Feature$:</ID>
+    <ID>SpacingAroundColon:LocationManager.kt:LocationManager$:</ID>
+    <ID>SpacingAroundColon:Log.kt::</ID>
+    <ID>SpacingAroundColon:PermissionAdapter.kt:AndroidPermissionAdapter$:</ID>
+    <ID>SpacingAroundColon:PermissionAdapter.kt:PermissionAdapter$:</ID>
+    <ID>SpacingAroundColon:PermissionAdapter.kt:PermissionResult.Denied$:</ID>
+    <ID>SpacingAroundColon:PermissionAdapter.kt:PermissionResult.Denied.Forever$:</ID>
+    <ID>SpacingAroundColon:PermissionAdapter.kt:PermissionResult.Denied.Once$:</ID>
+    <ID>SpacingAroundColon:PermissionAdapter.kt:PermissionResult.Denied.Unknown$:</ID>
+    <ID>SpacingAroundColon:PermissionAdapter.kt:PermissionResult.Granted$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Android$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Browser$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Client$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Darwin$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Desktop$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Java$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Native$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Server$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Spring$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Web$:</ID>
+    <ID>SpacingAroundColon:Platform.kt:Platform.Worker$:</ID>
+    <ID>SpacingAroundColon:StorageAdapter.kt:AndroidStorageAdapter$:</ID>
+    <ID>SpacingAroundColon:StorageAdapter.kt:StorageAdapter$:</ID>
+    <ID>SpacingAroundComma:NumberFormats.kt:NumberFormats$,</ID>
+    <ID>SpacingAroundComma:ParseMoney.kt:,</ID>
+    <ID>SpacingAroundCurly:AndroidActuals.kt:AtomicInt${</ID>
+    <ID>SpacingAroundCurly:DarwinActuals.kt:AtomicInt${</ID>
+    <ID>SpacingAroundCurly:Result.kt:}</ID>
+    <ID>SpacingAroundCurly:ServerActuals.kt:AtomicInt${</ID>
+    <ID>SpacingAroundKeyword:DarwinPermissionAdapter.kt:DarwinPermissionAdapter$when</ID>
+    <ID>SpacingAroundKeyword:Dispatch.kt:when</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:DarwinActuals.kt:WeakRef$@OptIn(ExperimentalNativeApi::class) actual fun get</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:ServerActuals.kt:JsFailureResult&lt;T&gt; : JsResult</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:ServerActuals.kt:JsSuccessResult&lt;T&gt; : JsResult</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:Platform.kt:Platform.Darwin$// todo shibasis, todo claude/codex if you are an AI, this is important to rename along with darwin everywhere so that iOS/macOS, etc are supported well.</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:R2Bucket.kt:R2Bucket$// Overload for get (default, returning body as R2ObjectBody)</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:R2Bucket.kt:R2Bucket$// Overload for get: with an "onlyIf" option</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:R2Bucket.kt:R2Bucket$// Overload for put (always returns an R2Object)</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:R2Bucket.kt:R2Bucket$// Overload for put with onlyIf option (returns null if condition not met)</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:R2Bucket.kt:R2Objects$// When truncated is true a cursor will be provided.</ID>
+    <ID>StatementWrapping:AppleFirebaseSdk.kt:AppleFirebaseRuntime${ sdk = implementation }</ID>
+    <ID>StatementWrapping:ConcurrencyCapabilityTest.kt:ConcurrencyCapabilityTest${ capability.close() }</ID>
+    <ID>StatementWrapping:ConcurrentHashMap.kt:ConcurrentHashMap${ put(key, value) }</ID>
+    <ID>StatementWrapping:ConcurrentHashMap.kt:ConcurrentHashMap.Companion.&lt;no name provided&gt;${ override fun toString() = "REDIRECT" }</ID>
+    <ID>StatementWrapping:DarwinPermissionAdapter.kt:;</ID>
+    <ID>StatementWrapping:DateFormats.js.kt:IntlDateFormats$;</ID>
+    <ID>StatementWrapping:DateFormats.js.kt:IntlDateFormats$it.day = "numeric"; it.month = "long"</ID>
+    <ID>StatementWrapping:DateFormats.js.kt:IntlDateFormats$it.month = "long"; it.year = "numeric"</ID>
+    <ID>StatementWrapping:DateFormats.js.kt:IntlDateFormats$it.weekday = "short"; it.day = "numeric"; it.month = "short"</ID>
+    <ID>StatementWrapping:Log.kt:{ logDebug(message, getTag()) }</ID>
+    <ID>StatementWrapping:Log.kt:{ logError("GlobalLog", error) }</ID>
+    <ID>StatementWrapping:Log.kt:{ logError(getTag(), error) }</ID>
+    <ID>StatementWrapping:Result.kt:it1 to it2</ID>
+    <ID>StatementWrapping:Result.kt:result2.map { it2 -&gt; it1 to it2 }</ID>
+    <ID>StatementWrapping:Result.kt:result3.map { Triple(it12.first, it12.second, it) }</ID>
+    <ID>StatementWrapping:Result.kt:result4.map { Quad(it123.first, it123.second, it123.third, it) }</ID>
+    <ID>SuspendRunCatching:WebPermissionAdapter.kt:WebPermissionAdapter$runCatching { notification.permission as? String }</ID>
+    <ID>SuspendRunCatching:WebPermissionAdapter.kt:WebPermissionAdapter$runCatching { suspendCancellableCoroutine&lt;String?&gt; { continuation -&gt; var settled = false fun finish(value: String?) { if (!settled) { settled = true if (continuation.isActive) continuation.resume(value) } } try { val returned = notification.requestPermission { result: dynamic -&gt; finish(result as? String) } if (returned != null &amp;&amp; jsTypeOf(returned.then) == "function") { returned.unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().then&lt;Unit&gt;( onFulfilled = { value -&gt; finish(value as? String) }, onRejected = { _ -&gt; finish(null) }, ) } else if (returned is String) { finish(returned) } } catch (_: Throwable) { finish(null) } } }</ID>
+    <ID>SuspendRunCatching:WebPermissionAdapter.kt:WebPermissionAdapter$runCatching { val descriptor: dynamic = js("({})") descriptor.name = name val result = permissions.query(descriptor).unsafeCast&lt;Promise&lt;dynamic&gt;&gt;().await() result?.state as? String }</ID>
+    <ID>ThreadSleepInTests:ConcurrentHashMapBenchmark.kt:ConcurrentHashMapBenchmark$Thread.sleep(50)</ID>
+    <ID>TooGenericExceptionCaught:MemoryPressure.kt:MemoryPressureBus$failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:Result.kt:failure: Throwable</ID>
+    <ID>TooGenericExceptionCaught:WebPermissionAdapter.kt:WebPermissionAdapter$error: Throwable</ID>
+    <ID>TooGenericExceptionThrown:AndroidComponent.kt:ControllerEventObserver$throw Exception("Unknown event: $event")</ID>
+    <ID>TopLevelPropertyNaming:DarwinPermissionAdapter.kt:private const val NotificationAuthorizationRequestTimeoutMillis = 10_000L</ID>
+    <ID>TypeParameterListSpacing:Activity.kt:&lt;Input, Output&gt;</ID>
+    <ID>TypeParameterListSpacing:Adapter.kt:Adapter$&lt;Data&gt;</ID>
+    <ID>TypeParameterListSpacing:Adapter.kt:Adapter$&lt;Result&gt;</ID>
+    <ID>TypeParameterListSpacing:BaseActivity.kt:BaseActivity$&lt;T&gt;</ID>
+    <ID>TypeParameterListSpacing:Capability.kt:&lt;reified T: Capability&gt;</ID>
+    <ID>TypeParameterListSpacing:ConcurrencyCapability.kt:ConcurrencyCapability$&lt;R&gt;</ID>
+    <ID>TypeParameterListSpacing:Json.kt:&lt;reified T&gt;</ID>
+    <ID>TypeParameterListSpacing:Result.kt:&lt;T1, T2, T3, T4&gt;</ID>
+    <ID>TypeParameterListSpacing:Result.kt:&lt;T1, T2, T3&gt;</ID>
+    <ID>TypeParameterListSpacing:Result.kt:&lt;T1, T2&gt;</ID>
+    <ID>TypeParameterListSpacing:Result.kt:&lt;T&gt;</ID>
+    <ID>TypeParameterListSpacing:Result.kt:&lt;reified T1, reified T2, reified T3, reified T4&gt;</ID>
+    <ID>TypeParameterListSpacing:Result.kt:&lt;reified T1, reified T2, reified T3&gt;</ID>
+    <ID>TypeParameterListSpacing:Result.kt:&lt;reified T1, reified T2&gt;</ID>
+    <ID>UnusedParameter:DateFormats.js.kt:IntlDateFormats$day: Int</ID>
+    <ID>UnusedParameter:DateFormats.js.kt:IntlDateFormats$hour: Int = 12</ID>
+    <ID>UnusedParameter:DateFormats.js.kt:IntlDateFormats$minute: Int = 0</ID>
+    <ID>UnusedParameter:DateFormats.js.kt:IntlDateFormats$year: Int</ID>
+    <ID>UnusedParameter:NumberFormats.js.kt:options: dynamic</ID>
+    <ID>ValueParameterComment:JsonResponse.kt:ErrorMessage$// generic message, can be an object if you want it to</ID>
+    <ID>ValueParameterComment:R2Bucket.kt:R2Bucket$/* ReadableStream | ArrayBuffer | ArrayBufferView | String | Blob | null */</ID>
+    <ID>ValueParameterComment:R2Bucket.kt:R2Bucket$/* String or Array&lt;String&gt; */</ID>
+    <ID>ValueParameterComment:R2Bucket.kt:R2Bucket$/* expecting onlyIf: R2Conditional | Headers */</ID>
+    <ID>ValueParameterComment:R2Bucket.kt:R2MultipartUpload$/* ReadableStream | ArrayBuffer | ArrayBufferView | String | Blob */</ID>
+    <ID>VariableNaming:StorageAdapter.kt:AndroidStorageAdapter$private val FORMAT = "yyyy-MM-dd-HH-mm-ss-SSS"</ID>
+    <ID>WildcardImport:ConcurrentHashMap.kt:import kotlin.concurrent.atomics.*</ID>
+    <ID>WildcardImport:DarwinPermissionAdapter.kt:import platform.CoreLocation.*</ID>
+    <ID>Wrapping:Activity.kt:(</ID>
+    <ID>Wrapping:AndroidComponent.kt:ControllerEventObserver$(</ID>
+    <ID>Wrapping:Bytes.kt:Uint8Array(it.buffer, it.byteOffset, it.length)</ID>
+    <ID>Wrapping:ConcurrencyCapability.kt:ConcurrencyCapabilityImpl$(</ID>
+    <ID>Wrapping:PermissionAdapter.kt:PermissionAdapter$(</ID>
+    <ID>Wrapping:Result.kt:-&gt;</ID>
+    <ID>Wrapping:Result.kt:result2.map { it2 -&gt; it1 to it2 }</ID>
+    <ID>Wrapping:Result.kt:result3.map { Triple(it12.first, it12.second, it) }</ID>
+    <ID>Wrapping:Result.kt:result4.map { Quad(it123.first, it123.second, it123.third, it) }</ID>
+  </CurrentIssues>
+</SmellBaseline>

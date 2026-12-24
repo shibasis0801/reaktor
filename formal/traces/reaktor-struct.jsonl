@@ -1,0 +1,5 @@
+{"schemaVersion":"reaktor.formal.trace/v1","seq":0,"module":"reaktor-struct","spec":"SeqlockStripe","action":"Init","actor":"runtime","state":{"wordA":0,"wordB":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":1,"module":"reaktor-struct","spec":"SeqlockStripe","action":"WriterBegin","actor":"runtime","state":{"wordA":0,"wordB":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":2,"module":"reaktor-struct","spec":"SeqlockStripe","action":"WriterWriteA","actor":"runtime","state":{"wordA":1,"wordB":0}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":3,"module":"reaktor-struct","spec":"SeqlockStripe","action":"WriterWriteB","actor":"runtime","state":{"wordA":1,"wordB":1}}
+{"schemaVersion":"reaktor.formal.trace/v1","seq":4,"module":"reaktor-struct","spec":"SeqlockStripe","action":"WriterCommit","actor":"runtime","state":{"wordA":1,"wordB":1}}

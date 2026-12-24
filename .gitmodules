@@ -1,9 +1,12 @@
 [submodule "reaktor-security/cpp/external/mlspp"]
-	path = reaktor-security/cpp/external/mlspp
+	path = plane-identity/reaktor-security/cpp/external/mlspp
 	url = https://github.com/cisco/mlspp.git
 [submodule "reaktor-security/cpp/external/json"]
-	path = reaktor-security/cpp/external/json
+	path = plane-identity/reaktor-security/cpp/external/json
 	url = https://github.com/nlohmann/json.git
 [submodule "reaktor-security/cpp/external/googletest"]
-	path = reaktor-security/cpp/external/googletest
+	path = plane-identity/reaktor-security/cpp/external/googletest
 	url = https://github.com/google/googletest.git
+[submodule "reaktor-security/cpp/external/boringssl"]
+	path = plane-identity/reaktor-security/cpp/external/boringssl
+	url = https://boringssl.googlesource.com/boringssl

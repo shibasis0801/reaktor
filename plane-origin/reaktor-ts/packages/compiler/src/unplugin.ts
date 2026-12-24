@@ -1,0 +1,188 @@
+// @reaktor/compiler bundler & Static Hermes adapters (backed by TypeScript 7 Go compiler `tsgo`)
+// Plugs transformSourceFileWithTsGo into Vite, esbuild, Rollup, Wrangler (Cloudflare Workers), and Static Hermes (-typed).
+
+import fs from "node:fs";
+import path from "node:path";
+import { API, type Snapshot } from "typescript/unstable/sync";
+import { transformSourceFileWithTsGo, type ReaktorCompilerOptions } from "./index.ts";
+
+export interface TransformResult {
+  code: string;
+  map?: string;
+}
+
+/**
+ * Single-file transform helper for Vite / esbuild / Wrangler / Rollup plugins (`unplugin`-compatible shape),
+ * backed by a reusable TypeScript 7 Go (`tsgo`) compiler session with an in-memory virtual FS overlay
+ * so upstream bundler transforms and unsaved/virtual modules are always analyzed verbatim.
+ */
+export function createReaktorBundlerPlugin(options: ReaktorCompilerOptions & { cwd?: string } = {}) {
+  let api: API | undefined;
+  let snapshot: Snapshot | undefined;
+  const openedFiles = new Set<string>();
+  const virtualOverlays = new Map<string, string>();
+
+  function ensureApi(filePath: string): API {
+    if (!api) {
+      api = new API({
+        cwd: options.cwd ?? path.dirname(path.resolve(filePath)),
+        fs: {
+          readFile(fileName: string): string | undefined {
+            return virtualOverlays.get(path.resolve(fileName));
+          },
+          fileExists(fileName: string): boolean | undefined {
+            return virtualOverlays.has(path.resolve(fileName)) ? true : undefined;
+          },
+        },
+      });
+    }
+    return api;
+  }
+
+  function close(): void {
+    snapshot?.dispose();
+    snapshot = undefined;
+    api?.close();
+    api = undefined;
+    openedFiles.clear();
+    virtualOverlays.clear();
+  }
+
+  function invalidate(id?: string): void {
+    if (!id) {
+      virtualOverlays.clear();
+      if (api && snapshot) {
+        const prev = snapshot;
+        snapshot = api.updateSnapshot({ fileChanges: { invalidateAll: true } });
+        prev.dispose();
+      }
+      return;
+    }
+    const absId = path.resolve(id);
+    virtualOverlays.delete(absId);
+    if (api && snapshot) {
+      const prev = snapshot;
+      snapshot = api.updateSnapshot({ fileChanges: { changed: [absId] } });
+      prev.dispose();
+    }
+  }
+
+  return {
+    name: "@reaktor/compiler",
+    enforce: "pre" as const,
+    transformInclude(id: string): boolean {
+      return /\.(ts|tsx|mts)$/.test(id) && !id.endsWith(".d.ts");
+    },
+    transform(code: string, id: string): TransformResult | null {
+      if (
+        !code.includes("Struct.") &&
+        !code.includes("Service.") &&
+        !code.includes("@reaktor/struct") &&
+        !code.includes("@reaktor/ffi")
+      ) {
+        return null;
+      }
+      const absId = path.resolve(id);
+      const existedOnDisk = fs.existsSync(absId);
+      const hadOverlay = virtualOverlays.has(absId);
+      virtualOverlays.set(absId, code);
+
+      const client = ensureApi(absId);
+      const prev = snapshot;
+      const changeSummary = !existedOnDisk && !hadOverlay
+        ? { created: [absId] }
+        : { changed: [absId] };
+
+      if (options.tsconfig) {
+        const tsconfig = path.resolve(options.tsconfig);
+        snapshot = client.updateSnapshot(
+          prev
+            ? { fileChanges: changeSummary }
+            : { openProjects: [tsconfig], openFiles: [absId], fileChanges: changeSummary },
+        );
+      } else if (!openedFiles.has(absId)) {
+        openedFiles.add(absId);
+        snapshot = client.updateSnapshot(
+          prev
+            ? { openFiles: [absId], fileChanges: changeSummary }
+            : { openFiles: [absId] },
+        );
+      } else {
+        snapshot = client.updateSnapshot({ fileChanges: changeSummary });
+      }
+      prev?.dispose();
+
+      const project = options.tsconfig
+        ? snapshot.getProject(path.resolve(options.tsconfig)) ?? snapshot.getDefaultProjectForFile(absId)
+        : snapshot.getDefaultProjectForFile(absId);
+      if (!project) return null;
+      const sf = project.program.getSourceFile(absId);
+      if (!sf) return null;
+      if (sf.text !== code) {
+        throw new Error(
+          `@reaktor/compiler: virtual overlay mismatch for ${absId}; refusing to transform stale disk source`,
+        );
+      }
+      const res = transformSourceFileWithTsGo(project, sf, options);
+      return res.changed ? { code: res.code } : null;
+    },
+    watchChange(id: string): void {
+      invalidate(id);
+    },
+    invalidate,
+    buildEnd(): void {
+      close();
+    },
+    close,
+  };
+}
+
+/**
+ * Emits Static Hermes (`-typed`, `c_ptr`) zero-copy accessors from a TypeScript `Struct` interface.
+ */
+export function emitStaticHermesAccessors(
+  structName: string,
+  rowSize: number,
+  fields: ReadonlyArray<{ name: string; offset: number; kind: number }>,
+): string {
+  const upper = structName.toUpperCase();
+  const lines: string[] = [
+    `// Generated by @reaktor/compiler for Static Hermes (-typed c_ptr).`,
+    `const ${upper}_ROW_SIZE: number = ${rowSize};`,
+  ];
+  for (const f of fields) {
+    lines.push(`const ${upper}_OFF_${f.name.toUpperCase()}: number = ${f.offset};`);
+  }
+  lines.push("");
+  for (const f of fields) {
+    const off = `${upper}_OFF_${f.name.toUpperCase()}`;
+    if (f.kind === 1) {
+      lines.push(`export function ${structName}_get_${f.name}(rowPtr: c_ptr): boolean { return _sh_ptr_read_u8(rowPtr, ${off}) !== 0; }`);
+    } else if (f.kind === 2) {
+      lines.push(`export function ${structName}_get_${f.name}(rowPtr: c_ptr): number { return _sh_ptr_read_i8(rowPtr, ${off}); }`);
+    } else if (f.kind === 3) {
+      lines.push(`export function ${structName}_get_${f.name}(rowPtr: c_ptr): number { return _sh_ptr_read_i16(rowPtr, ${off}); }`);
+    } else if (f.kind === 4) {
+      lines.push(`export function ${structName}_get_${f.name}(rowPtr: c_ptr): number { return _sh_ptr_read_i32(rowPtr, ${off}); }`);
+    } else if (f.kind === 5) {
+      lines.push(`export function ${structName}_get_${f.name}_lo(rowPtr: c_ptr): number { return _sh_ptr_read_u32(rowPtr, ${off}); }`);
+      lines.push(`export function ${structName}_get_${f.name}_hi(rowPtr: c_ptr): number { return _sh_ptr_read_i32(rowPtr, ${off} + 4); }`);
+    } else if (f.kind === 6) {
+      lines.push(`export function ${structName}_get_${f.name}(rowPtr: c_ptr): number { return _sh_ptr_read_u8(rowPtr, ${off}); }`);
+    } else if (f.kind === 7) {
+      lines.push(`export function ${structName}_get_${f.name}(rowPtr: c_ptr): number { return _sh_ptr_read_u16(rowPtr, ${off}); }`);
+    } else if (f.kind === 8) {
+      lines.push(`export function ${structName}_get_${f.name}(rowPtr: c_ptr): number { return _sh_ptr_read_u32(rowPtr, ${off}); }`);
+    } else if (f.kind === 9) {
+      lines.push(`export function ${structName}_get_${f.name}_lo(rowPtr: c_ptr): number { return _sh_ptr_read_u32(rowPtr, ${off}); }`);
+      lines.push(`export function ${structName}_get_${f.name}_hi(rowPtr: c_ptr): number { return _sh_ptr_read_u32(rowPtr, ${off} + 4); }`);
+    } else if (f.kind === 10) {
+      lines.push(`export function ${structName}_get_${f.name}(rowPtr: c_ptr): number { return _sh_ptr_read_float(rowPtr, ${off}); }`);
+    } else if (f.kind === 11) {
+      lines.push(`export function ${structName}_get_${f.name}(rowPtr: c_ptr): number { return _sh_ptr_read_double(rowPtr, ${off}); }`);
+    } else if (f.kind === 12) {
+      lines.push(`export function ${structName}_get_${f.name}_len(rowPtr: c_ptr): number { return _sh_ptr_read_u32(rowPtr, ${off}); }`);
+    }
+  }
+  return lines.join("\n") + "\n";
+}

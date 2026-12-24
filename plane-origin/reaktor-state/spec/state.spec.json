@@ -1,0 +1,55 @@
+{
+  "kernel": "state",
+  "abiVersion": 1,
+  "library": "reaktor_state",
+  "symbolPrefix": "rstate",
+  "statusCodes": {
+    "Ok": 0,
+    "InvalidArgument": 1,
+    "Rejected": 2
+  },
+  "table": {
+    "closed": -1,
+    "choice": -2,
+    "any": 4294967295,
+    "maxWords": 16000000,
+    "layout": {
+      "bitSet": "ceil(states / 32) 32-bit words; state t is bit t mod 32 of word t div 32",
+      "target": "states x moves cells, row-major by state, each the target state, closed or choice",
+      "choice": "one bit set per cell, holding the states a choice cell may land in",
+      "reach": "one bit set per state, holding the states some move open from it may land in",
+      "finals": "one bit set"
+    },
+    "admission": [
+      "at least one state, and states x max(moves, 1) x words at most maxWords",
+      "every array as long as the shape makes it",
+      "every cell holds closed, choice or a state",
+      "a choice cell may land in at least one state, and every other cell's choice set is empty",
+      "no set holds a bit at or past the state count",
+      "each state's reach set is exactly the union of where its open moves may land",
+      "a final state has no open move"
+    ]
+  },
+  "queries": {
+    "next": "the cell of a state and a move",
+    "allows": "whether the cell of a state and a move may land in a state",
+    "reaches": "whether some move open from a state may land in another",
+    "step": "where a move lands: a deterministic cell lands on its target when asked for it or for any; a choice cell lands on an allowed state; everything else is rejected",
+    "final": "whether a state is final"
+  },
+  "inertialLifecycle": {
+    "phases": ["Inactive", "Activating", "Active", "Deactivating", "Failed"],
+    "signals": ["Activate", "Activated", "Deactivate", "Deactivated", "Fail", "Stall"],
+    "entry": ["Inactive"],
+    "finals": ["Failed"],
+    "inFlight": ["Activating", "Deactivating"],
+    "moves": [
+      {"signal": "Activate", "from": ["Inactive"], "into": "Activating"},
+      {"signal": "Activated", "from": ["Activating"], "into": "Active"},
+      {"signal": "Deactivate", "from": ["Active"], "into": "Deactivating"},
+      {"signal": "Deactivated", "from": ["Deactivating"], "into": "Inactive"},
+      {"signal": "Fail", "from": ["Activating", "Active", "Deactivating"], "into": "Failed"},
+      {"signal": "Stall", "from": ["Activating", "Deactivating"], "into": "Failed", "timed": true}
+    ]
+  }
+}

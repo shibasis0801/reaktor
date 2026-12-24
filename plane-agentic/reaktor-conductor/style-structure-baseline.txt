@@ -1,0 +1,7 @@
+# Pre-existing structural style debt ratcheted for reaktor-conductor.
+# Delete entries as packages are split into focused subpackages.
+PackageFileCeiling|dev.shibasis.reaktor.conductor
+PackageFileCeiling|dev.shibasis.reaktor.conductor.appserver
+PackageFileCeiling|dev.shibasis.reaktor.conductor.cli
+PackageFileCeiling|dev.shibasis.reaktor.conductor.worklog
+PackageFileCeiling|dev.shibasis.reaktor.conductor.workspace

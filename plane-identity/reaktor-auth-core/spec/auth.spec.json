@@ -1,0 +1,65 @@
+{
+  "kernel": "reaktor-auth-core",
+  "abiVersion": 1,
+  "canonicalSignature": "reaktor.auth.spec.v1|abi=1|max_act=4|fga_depth=25|kinds=USER,SERVICE,AGENT,DEVICE,ACTOR|levels=read,write,admin,*|max_fga=256|typed_objects|fail_closed_exclusion|scope_wire=nul|digest=sha256|err_internal=5|fga_memo_depth",
+  "specFingerprint": "6a6acd0c576c3f7d",
+  "specFingerprintDecimal": 7668166768441704317,
+  "statusCodes": {
+    "Ok": 0,
+    "InvalidArgument": 1,
+    "DepthExceeded": 2,
+    "CycleDetected": 3,
+    "BufferTooSmall": 4,
+    "Internal": 5
+  },
+  "principalKinds": [
+    "USER",
+    "SERVICE",
+    "AGENT",
+    "DEVICE",
+    "ACTOR"
+  ],
+  "denyReasons": [
+    "NONE",
+    "UNAUTHENTICATED",
+    "PRINCIPAL_KIND_DENIED",
+    "TENANT_MISMATCH",
+    "RESOURCE_MISMATCH",
+    "CAPABILITY_MISSING",
+    "CEILING_EXCEEDED",
+    "DELEGATION_DEPTH_EXCEEDED",
+    "MAY_ACT_DENIED",
+    "AUDIENCE_MISMATCH",
+    "EXPIRY_EXCEEDED"
+  ],
+  "capabilityLattice": {
+    "everything": "*",
+    "levels": ["read", "write", "admin"],
+    "invariants": {
+      "wildcardReadNeverImpliesWrite": true,
+      "wildcardReadNeverImpliesAdmin": true,
+      "wildcardReadNeverImpliesEverything": true,
+      "unboundedRequiresEmptyPathAndStarAction": true,
+      "ceilingNarrowingIsMonotone": true
+    }
+  },
+  "scopeSetEncoding": "NUL-terminated UTF-8 strings with no extra delimiter",
+  "policyDigest": "SHA-256 over canonical policy bytes",
+  "delegation": {
+    "maxActDepth": 4,
+    "enforceMayAct": true,
+    "enforceAudienceMatch": true,
+    "enforceParentExpiryCap": true,
+    "rejectAnonymousSubject": true
+  },
+  "fga": {
+    "defaultMaxDepth": 25,
+    "maxDepth": 256,
+    "typedObjectMatches": true,
+    "exclusionsRequireResolvedMembership": true,
+    "memoizationWithinDepthBudget": true,
+    "subjectKinds": ["OBJECT", "WILDCARD", "USERSET"],
+    "rewriteKinds": ["DIRECT", "COMPUTED", "FROM", "UNION", "INTERSECTION", "EXCLUSION"],
+    "verdicts": ["DENIED", "ALLOWED", "CYCLE", "DEPTH_EXCEEDED", "UNDEFINED"]
+  }
+}

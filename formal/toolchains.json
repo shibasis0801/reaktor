@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "policy": {
+    "allowedLanguages": ["tla+", "lean4"],
+    "retiredLanguages": ["bend2"],
+    "noMathlib": true,
+    "allowSorry": false,
+    "allowCustomAxioms": false,
+    "ciBudgetTotalSeconds": 15,
+    "ciBudgetPerSpecSeconds": 5
+  },
+  "toolchains": {
+    "lean4": {
+      "version": "4.36.0",
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "envVar": "LEAN_BIN",
+      "binary": "lean",
+      "notes": "Standalone Lean 4 core + Std.Tactic.BVDecide; zero external Lake/Mathlib dependencies."
+    },
+    "tlaPlus": {
+      "version": "2.19",
+      "artifact": "tla2tools.jar",
+      "envVar": "TLA2TOOLS_JAR",
+      "release": "v1.7.4",
+      "sha256": "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88",
+      "javaMinimum": 21,
+      "notes": "Run with `java -XX:+UseParallelGC -cp $TLA2TOOLS_JAR tlc2.TLC -workers 1 -seed 1`."
+    }
+  }
+}

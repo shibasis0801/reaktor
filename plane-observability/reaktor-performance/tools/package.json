@@ -1,0 +1,16 @@
+{
+  "name": "@reaktor/performance-lighthouse",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standard Lighthouse runner for reaktor-performance: config -> run -> map LHR -> ReaktorPerformanceReport -> budgets -> assert. Heavy node deps live here so @reaktor/performance (../ts) stays types-only.",
+  "bin": {
+    "reaktor-lighthouse": "./lighthouse-report.mjs"
+  },
+  "dependencies": {
+    "@reaktor/performance": "workspace:*",
+    "chrome-launcher": "^1.1.2",
+    "lighthouse": "^12.2.1"
+  },
+  "packageManager": "pnpm@12.10.1"
+}

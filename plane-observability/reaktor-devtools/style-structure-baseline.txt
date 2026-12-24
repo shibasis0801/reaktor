@@ -1,0 +1,2 @@
+# Pre-existing structural style debt ratcheted for reaktor-devtools.
+PackageFileCeiling|dev.shibasis.reaktor.devtools
