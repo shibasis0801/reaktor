@@ -527,6 +527,7 @@ private fun Project.registerMacNotarizeTask(
     tasks.register("notarizeMacDistribution", MacNotarizeTask::class.java) {
         group = "distribution"
         description = "Submits a signed macOS DMG distribution to Apple notarytool and staples the ticket."
+        mustRunAfter(tasks.matching { it.name == "packageSealedMacDmg" })
         distributionDirectory.set(application.nativeDistributions.outputBaseDir.dir("main/dmg"))
         appleId.set(resolveOption(notary.appleIdProperty, notary.appleIdEnv))
         password.set(resolveOption(notary.passwordProperty, notary.passwordEnv))
@@ -819,7 +820,7 @@ abstract class PackageSealedMacDmgTask : DefaultTask() {
                 Files.move(tempJar.toPath(), jar.toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING)
             } finally {
                 tempJar.delete()
-                scratch.deleteRecursively()
+                deleteTreeNoFollow(scratch.toPath())
             }
         }
         logger.lifecycle("Re-signed {} embedded Mach-O binaries inside {} runtime JARs", signedCount, jars.size)
@@ -919,7 +920,24 @@ abstract class MacNotarizeTask : DefaultTask() {
         if (staple.get()) {
             execOperations.exec { commandLine("/usr/bin/xcrun", "stapler", "staple", dmg.absolutePath) }
                 .assertNormalExitValue()
+            // Stapling appends the notarization ticket to the DMG, changing its digest; refresh SHA256SUMS.txt.
+            val checksum = sha256Hex(dmg)
+            File(dmg.parentFile, "SHA256SUMS.txt").writeText("$checksum  ${dmg.name}\n")
+            logger.lifecycle("Refreshed SHA256SUMS.txt after stapling: {} ({})", dmg.name, checksum)
         }
+    }
+
+    private fun sha256Hex(file: File): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        file.inputStream().use { input ->
+            val buf = ByteArray(8192)
+            while (true) {
+                val read = input.read(buf)
+                if (read <= 0) break
+                digest.update(buf, 0, read)
+            }
+        }
+        return digest.digest().joinToString("") { "%02x".format(it) }
     }
 
     private fun notaryCommand(artifact: File): List<String> {
